@@ -1,0 +1,118 @@
+{
+  "hnId": 50504373,
+  "title": "A Perfect SimCity",
+  "url": "https://www.jeffquast.com/post/a-perfect-simcity/",
+  "domain": "jeffquast.com",
+  "kind": "article",
+  "author": "mariuz",
+  "postedAt": "2026-11-15T05:54:22.000Z",
+  "points": 235,
+  "commentCount": 129,
+  "readingMinutes": 7,
+  "tldr": "Jeff Quast read the source of Micropolis, the open-source port of SimCity (1989), and built cities by algorithm. The top-scoring cities have 12k to 16k people and a 1% tax rate. They have few roads and no fire station. The engine, like Forrester's Urban Dynamics, rewards a city with fewer homes than jobs.",
+  "article": {
+    "keyPoints": [
+      "Quast used Python shims from gym-city to run Micropolis, Don Hopkins's faithful port of SimCity. His algorithms built five cities that score about 940 of 1000. They also built five cities of about 700k people.",
+      "Residential and industrial zones only check their twelve nearby tiles for a road or rail. Rails make no pollution and no traffic. So the best cities use a few short pieces of rail instead of a road network.",
+      "Police and fire departments must have full funding, or the score drops. A city with neither department can run on a 1% tax. Raising the tax to 2% costs almost 30 points.",
+      "Six of the seven score terms can only subtract. The unemployment term has no lower bound. When jobs outnumber residents, it adds about 128 points, more than any other factor.",
+      "The engine averages crime and pollution only over map squares that hold built tiles. Park fountains count as built tiles with no people, so they lower average crime. Too many parks in one block overflow a single byte and lower land value.",
+      "Forrester's Urban Dynamics (1969) and The Sumerian Game (1963) also reward housing shortages. In The Sumerian Game, Quast found the best strategy starves 3% of the population. He doubts anyone today would argue for those policies."
+    ],
+    "whyItMatters": "SimCity players who want the exact score formula should read the original. It has the tables for all ten cities, the tile IDs that count for scoring, and the charts for each penalty. The summary gives only the main findings."
+  },
+  "comments": {
+    "overview": "The thread spent little time on the score formula. The largest branch was a heated argument about US parking lots and car-dependent cities, started by a quote from a SimCity designer. Other threads asked whether a city built to a score is a dystopia, and whether optimizing is the point of the game.",
+    "themes": [
+      {
+        "title": "Parking lots and car-dependent cities",
+        "synthesis": "A SimCity 2013 designer said real cities have too many parking lots to model in proportion. Commenters blamed US minimum parking rules written without data. Europeans described shops a short walk away and town centres closed to cars. Defenders said most Americans like to drive and buy a week of groceries at once. Others answered that the long distances force the big trips.",
+        "quotes": [
+          {
+            "author": "schindlabua",
+            "text": "Minimum parking requirements in the US were basically vibe-legislated in the 40s without any sort of data to back up decisions.",
+            "commentId": 50548483
+          },
+          {
+            "author": "lostapathy",
+            "text": "This is a self-reinforcing feedback loop - since it's such a PITA to drive to all the way to costco, deal with parking and the crowds in the mega store, you gotta \"make the trip count\".",
+            "commentId": 50549295
+          }
+        ]
+      },
+      {
+        "title": "Optimizing a city treats people as numbers",
+        "synthesis": "Many readers found the results grim, mainly the housing shortage and the 3% starvation rate. A city-builder developer compared score-chasing to rulers who see citizens as numbers. Others said the cause is the top-down view of a manager who optimizes a society, not its people. A side branch argued about whether fighting inflation means keeping unemployment up.",
+        "quotes": [
+          {
+            "author": "phaser",
+            "text": "chaos, diversity, entropy, is what's intuitive about cities where people look free and happy, not order and perfect numbers.",
+            "commentId": 50546332
+          },
+          {
+            "author": "PowerElectronix",
+            "text": "Being the manager of a big society and optimizing it, instead of the lives of the people, is what causes this degenerate strategies to win.",
+            "commentId": 50547291
+          }
+        ]
+      },
+      {
+        "title": "Is optimizing the point of the game?",
+        "synthesis": "One camp said a fully optimized city means playing against the hidden code, not building a city. Another said SimCity asks to be optimized, and the player decides where realism ends. Some praised SimCity 2000 for removing the score, which made the game open-ended. One player said the old games gave too little feedback to learn the rules by play.",
+        "quotes": [
+          {
+            "author": "Waterluvian",
+            "text": "You're not laying out a city because it makes sense, you're placing things because you've essentially reverse engineered the code and know exactly how many police stations you need and stuff like that.",
+            "commentId": 50547138
+          },
+          {
+            "author": "jader201",
+            "text": "SimCity asks to be optimized. You want your city to flourish, which means finding ways to optimize your design.",
+            "commentId": 50548395
+          }
+        ]
+      },
+      {
+        "title": "Optimized cities in other games",
+        "synthesis": "Players shared their own extreme designs and how unpleasant they were. One Cities: Skylines player solved traffic with a one-way spiral. Another built sealed, entry-only pods to reach one million residents. Others recalled Magnasanti in SimCity 3000 and road-free rings of zones on the SNES.",
+        "quotes": [
+          {
+            "author": "robotmay",
+            "text": "Later I decided to travel on-board with a citizen and realised that this was a form of torture, turning slightly left for around an hour.",
+            "commentId": 50545936
+          },
+          {
+            "author": "fishtoaster",
+            "text": "My residents were going to live and die in their 15-minutes cities, goddamnit! :)",
+            "commentId": 50549710
+          }
+        ]
+      },
+      {
+        "title": "Housing costs in real cities",
+        "synthesis": "The line about reducing housing led to a short debate on city rents. One view said city housing should cost more because city jobs pay more. Replies asked where lower-paid workers would then live. Others asked how much of the price comes from limits on new building. One commenter said cheap rent frees income for everything else.",
+        "quotes": [
+          {
+            "author": "wat10000",
+            "text": "Cities do seem to be more expensive in reality, but how much of that is desirability beating efficiency, and how much is artificial supply constraints?",
+            "commentId": 50547189
+          },
+          {
+            "author": "tancop",
+            "text": "Lower rent will free up everyone's income so they can buy more things and increase their quality of life, or invest it and help the economy.",
+            "commentId": 50558365
+          }
+        ]
+      }
+    ],
+    "consensus": "Most commenters agreed that a city built for the top score would be a bad place to live. Many also agreed that US parking rules waste land.",
+    "dissent": "Some defended car-based life as a choice most Americans make freely. Others argued that optimizing is how SimCity is meant to be played, so strange results are part of the game.",
+    "contrarian": {
+      "author": "dsr_",
+      "text": "Every measurable proxy for your actual goal that becomes a target will be gamed, and thus becomes useless.",
+      "commentId": 50546228,
+      "why": "It reads the grim results as a score being gamed, not as a lesson the simulation teaches about real cities."
+    }
+  },
+  "digestedAt": "2026-12-02T12:19:39.000Z"
+}

@@ -1,0 +1,135 @@
+{
+  "number": 819,
+  "date": "2026-11-19",
+  "url": "https://buttondown.com/hacker-newsletter/archive/819/",
+  "posts": [
+    {
+      "post": "50516689",
+      "section": "Code",
+      "tier": "dontSkip",
+      "reason": "Uses an allegory about a bank's platform team forcing three product teams onto one stack to argue for shared interfaces and a few mandated standards over shared code, and practitioners in the thread add their own single-stack stories."
+    },
+    {
+      "post": "50538303",
+      "section": "Working",
+      "tier": "dontSkip",
+      "reason": "Works through a Harvard working paper on 718 firms, where AI agents raised code output about 30 percent with no measurable rise in finished work and a 49 percent longer wait from pull request to merge, including the paper's data sourcing and limits."
+    },
+    {
+      "post": "50520866",
+      "section": "Working",
+      "tier": "dontSkip",
+      "reason": "Ties a two-day Azure outage, a PHP exploit and the Shai Hulud npm attack to decades of dependency sprawl, cloud consolidation and complexity added faster than anyone understands it, and the thread brings operator accounts on both sides of self-hosting."
+    },
+    {
+      "post": "50554045",
+      "section": "Favorites",
+      "tier": "worthYourTime",
+      "reason": "Argues from the ACH payment network and recent outages that complex systems survive on people who understand and care about them, and a commenter's notion of comprehension debt anchors the thread."
+    },
+    {
+      "post": "50515151",
+      "section": "Design",
+      "tier": "worthYourTime",
+      "reason": "A worked survey of superellipses, Apple's and Figma's flat-sided variants and clothoid curves, compared by curvature continuity, ending with CSS corner-shape and a recipe for an Apple-like corner."
+    },
+    {
+      "post": "50524767",
+      "section": "Startup News",
+      "tier": "worthYourTime",
+      "reason": "A detailed incident report on malicious JavaScript served through Optimizely to 178 organisations, with a timeline, indicators of compromise and a content security policy analysis of 256 affected hosts."
+    },
+    {
+      "post": "50536813",
+      "section": "Learn",
+      "tier": "worthYourTime",
+      "reason": "Explains how Ole Rømer's 1676 prediction that Io would emerge ten minutes late showed light has a finite speed, and why Bradley's aberration later settled it, with commenters correcting a popular comic's version of the method."
+    },
+    {
+      "post": "50537290",
+      "section": "Books",
+      "tier": "ifYouHaveAMinute",
+      "reason": "A free book that builds a complete basic browser in a couple of thousand lines of Python, from loading and layout through scripting to compositing and accessibility, with the authors answering questions in the thread."
+    },
+    {
+      "post": "50532191",
+      "section": "Data",
+      "tier": "ifYouHaveAMinute",
+      "reason": "27,280 runs of 22 agent harnesses across 5 open models find that the cheapest harness depends on the model, cost tracks step count more than prompt size, and nearly two thirds of spend went to failed runs."
+    },
+    {
+      "post": "50499038",
+      "section": "Working",
+      "tier": "ifYouHaveAMinute",
+      "reason": "An interactive family tree of 104 software job titles since the 1940s, showing how roles split, merge and recycle names, with a side debate on whether software engineer should be a protected title."
+    },
+    {
+      "post": "50536950",
+      "section": "Books",
+      "tier": "ifYouHaveAMinute",
+      "reason": "A thread on one library's move from Dewey to a browsing-oriented scheme, where a public library shelver and others weigh serendipity against catalogue search and how classification scatters related subjects."
+    },
+    {
+      "post": "50504373",
+      "section": "Favorites",
+      "tier": "ifYouHaveAMinute",
+      "reason": "Generates SimCity cities algorithmically on the Micropolis engine and digs into the score formula to show that unemployment, crime-average tile rules and pollution averaging drive the results."
+    }
+  ],
+  "nearMisses": [
+    {
+      "title": "If AI tools are so good, why isn't your bug backlog empty?",
+      "section": "Ask HN",
+      "hnId": 50520076
+    },
+    {
+      "title": "LLM assisted reverse engineering",
+      "section": "Code",
+      "domain": "slowchronicle.com",
+      "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
+      "hnId": 50553225
+    },
+    {
+      "title": "Project Zero will disclose vulnerabilities 90 days after reporting",
+      "section": "Code",
+      "domain": "projectzero.google",
+      "url": "https://projectzero.google/2026/11/disclosure-policy.html",
+      "hnId": 50496051
+    },
+    {
+      "title": "Terminal borders that don't cost a cell",
+      "section": "Design",
+      "domain": "joshka.net",
+      "url": "https://www.joshka.net/cell-borders/",
+      "hnId": 50491423
+    },
+    {
+      "title": "AI is destroying the trust between writers and readers",
+      "section": "Books",
+      "domain": "theatlantic.com",
+      "url": "https://www.theatlantic.com/books/2026/11/ai-literary-scams-amazon/689391/",
+      "hnId": 50481870
+    },
+    {
+      "title": "New Evidence Shows School Phone Bans Are Gradually Improving Test Scores",
+      "section": "Learn",
+      "domain": "nytimes.com",
+      "url": "https://www.nytimes.com/2026/11/17/upshot/school-phone-bans-study-scores.html",
+      "hnId": 50530163
+    },
+    {
+      "title": "Jonathan Blow – If AI solved coding, why is my software still the same?",
+      "section": "Watching",
+      "domain": "youtube.com",
+      "url": "https://www.youtube.com/watch?v=IRK8h67ol7Q",
+      "hnId": 50484658
+    },
+    {
+      "title": "Should governments slow frontier AI? Jacob Coxon and Robin Hanson debate",
+      "section": "Watching",
+      "domain": "youtube.com",
+      "url": "https://www.youtube.com/watch?v=lwfewYL7X0o",
+      "hnId": 50564366
+    }
+  ]
+}

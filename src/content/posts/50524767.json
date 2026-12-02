@@ -1,0 +1,118 @@
+{
+  "hnId": 50524767,
+  "title": "Optimizely compromised, served malware on Zoom, GitLab",
+  "url": "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/",
+  "domain": "blog.report-uri.com",
+  "kind": "article",
+  "author": "kristjansson",
+  "postedAt": "2026-11-16T23:00:34.000Z",
+  "points": 715,
+  "commentCount": 279,
+  "readingMinutes": 15,
+  "tldr": "On 16 November 2026 an attacker wrote malicious code into the Optimizely Web snippets of 178 organisations, including Zoom, the BBC, CNN, GitLab and HSBC. Visitors got a script that swapped crypto addresses, skimmed cards, stole cookies and screenshots, and pushed iOS exploit kits. The attacker collected about $7,000 in crypto before the snippets were cleaned that evening. A strict CSP blocked the payload on only 15% of the affected sites checked.",
+  "article": {
+    "keyPoints": [
+      "Each Optimizely Web customer loads a snippet from Optimizely's CDN, which includes a Project JavaScript field the customer can edit.",
+      "The attacker added a loader to that field in 188 of the 1,611 snippets Report URI checked.",
+      "The file still came from cdn.optimizely.com with Optimizely's certificate, so this was not cache poisoning.",
+      "The payload swapped wallet addresses, sent card numbers typed into site forms to 1688360.cc, and stole cookies and screenshots.",
+      "On iPhones and iPads the payload loaded the Coruna and DarkSword exploit chains in a hidden iframe.",
+      "Of 159 affected organisations with a CSP result, 68 had no CSP and only 24 blocked the payload with a strict script-src."
+    ],
+    "whyItMatters": "Anyone who runs Optimizely Web or a similar tag-style vendor should read the original for the affected domains, the indicators of compromise and the cleanup checklist. Its CSP section shows which directives stopped which part of the attack, and why 'unsafe-eval', which Optimizely's docs recommend, let the payload run at HSBC. Expect a sales pitch for Report URI's products in the middle."
+  },
+  "comments": {
+    "overview": "The thread was angry, but mostly at the practice of loading third-party JavaScript, not at the attacker. Most of the argument was about whether CSP, SRI or self-hosting could have stopped this, and who should pay when a vendor gets hacked. A loud minority dismissed the post itself as an ad written by an LLM.",
+    "themes": [
+      {
+        "title": "Marketing tools that run any code on your site",
+        "synthesis": "The top thread blamed Google Tag Manager and A/B testing tools, which let marketing teams add scripts without engineering review. Commenters said a single compromised Optimizely account can run arbitrary code for millions of visitors. Some argued marketing chooses these tools because there are no controls. Others pushed back that engineers build the monetization machinery themselves, and that server-side A/B testing already exists.",
+        "quotes": [
+          {
+            "author": "stickfigure",
+            "text": "The whole concept of Google Tag Manager was that you could give marketing departments the ability to add \"tags\" to the website without having to involve engineering. That's how we got 10MB of javascript with every news article.",
+            "commentId": 50525348
+          },
+          {
+            "author": "CM30",
+            "text": "You're giving anyone with access to a third party service the ability to run any code they like on your website, and change any and all interface elements as they see fit.",
+            "commentId": 50530703
+          }
+        ]
+      },
+      {
+        "title": "CSP and SRI help less than you'd hope",
+        "synthesis": "Several people pointed to Subresource Integrity, and others replied that it cannot work here because Optimizely's script is meant to change all the time. CSP got more credit, and one commenter wanted Optimizely sued for telling customers to allow 'unsafe-eval'. A former Optimizely employee said script-src only helped because the attacker loaded an outside script. Code placed directly in ProjectJS would have passed. Suggested fixes were pulling vendor code in at build time, or loading no third-party JavaScript at all.",
+        "quotes": [
+          {
+            "author": "technion",
+            "text": "in practice the whole point of optimizely and similar tools it that it's expected the script will change.",
+            "commentId": 50525259
+          },
+          {
+            "author": "nchilada",
+            "text": "CSP script-src was *only* helpful here because the attacker used the Optimizely ProjectJS feature to delegate to a third-party script. It wouldn't do a thing if the dirty work had been done in e.g. ProjectJS itself.",
+            "commentId": 50550526
+          }
+        ]
+      },
+      {
+        "title": "Nobody pays for this",
+        "synthesis": "Many said nothing will change because the cost falls on users, not on the companies. Proposals ranged from criminal liability for serving malware to civil liability with a private right to sue. Critics asked how that would apply to open-source maintainers hit by supply-chain attacks like xz. One commenter thought customers would make Optimizely pay, and another noted CrowdStrike's share price more than doubled after its outage.",
+        "quotes": [
+          {
+            "author": "noir_lord",
+            "text": "It doesn't cost them anything but a \"whoops\" post when they fuck up, so the incentive is misaligned (as you noted under repercussions).",
+            "commentId": 50525865
+          },
+          {
+            "author": "gruez",
+            "text": "If it's criminal for sites to accidentally serve malware, what does it mean for open source projects to accidentally get hit by supply chain attacks, or for them to get compromised by a rogue contributor (eg. xz)?",
+            "commentId": 50525799
+          }
+        ]
+      },
+      {
+        "title": "Blocking scripts in your own browser",
+        "synthesis": "NoScript, uMatrix and uBlock Origin users said their setups would have stopped the payload, since common block lists already include optimizely.com. Skeptics said keeping allow lists working is tedious, and that bank and GitLab pages need JavaScript anyway. Long-time uMatrix users replied that most sites need only one or two domains allowed. Some customers proxy the snippet through their own domain, which defeats domain-level blocking.",
+        "quotes": [
+          {
+            "author": "usr1106",
+            "text": "It is infeasible to find the minimal necessary set, so you'll end up with a long allow list.",
+            "commentId": 50527509
+          },
+          {
+            "author": "fc417fc802",
+            "text": "On bloated sites there's typically only one or two key domains that need to be permitted.",
+            "commentId": 50528301
+          }
+        ]
+      },
+      {
+        "title": "Is the report an ad?",
+        "synthesis": "Many readers disliked that the post pitches Report URI's products near the top, and some called its phrasing LLM slop. One commenter preferred a merged article from another site on the same attack. Another replied that Report URI's post has far more detail and describes contacting the affected parties.",
+        "quotes": [
+          {
+            "author": "tempfile",
+            "text": "So is this article just an ad? It makes it hard to tell what's true and what's exaggerated.",
+            "commentId": 50529464
+          },
+          {
+            "author": "no-name-here",
+            "text": "The former seems to have a tiny fraction as much detail as the latter.",
+            "commentId": 50528627
+          }
+        ]
+      }
+    ],
+    "consensus": "Loading third-party JavaScript that a vendor can change at any time is unsafe, and Optimizely-style tools exist to do exactly that. A strict CSP limits the damage, but few large sites run one.",
+    "dissent": "Some argued the problem is not marketing but the whole ad-funded web, which engineers build. Others said telling businesses to drop these tools ignores what the businesses want.",
+    "contrarian": {
+      "author": "bertmuir",
+      "text": "These tools are oddly \"safe\" in the hands of Marketing and the like, because nobody trusts Marketing, so they stick a bunch of guardrails in place to stop anything stupid from doing serious damage.",
+      "commentId": 50540132,
+      "why": "The thread blamed marketing, and this comment notes that the real risk comes when engineers reuse the same tools inside secure product areas and add CSP exceptions for them."
+    }
+  },
+  "digestedAt": "2026-12-02T12:19:42.000Z"
+}

@@ -1,0 +1,113 @@
+{
+  "hnId": 50499038,
+  "title": "A family tree of software job titles",
+  "url": "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/",
+  "domain": "zwischenzugs.com",
+  "kind": "article",
+  "author": "umerf",
+  "postedAt": "2026-11-14T17:45:19.000Z",
+  "points": 468,
+  "commentCount": 220,
+  "readingMinutes": 5,
+  "tldr": "Ian Miell drew a family tree of 104 software job titles, from the 1940s human \"Computer\" to today's AI context engineer. Titles split apart and merge again under new names. Old jobs come back relabeled, as with the forward deployed engineer. In 1947 coding was clerical work, and the author notes the same claim is back with AI.",
+  "article": {
+    "keyPoints": [
+      "The tree places 104 titles in seven family columns and five-year rows, with solid arrows for direct descent and dashed arrows for influence or common career moves.",
+      "The dates mark when a title became common, and most are the author's estimates, not sourced citations.",
+      "In 1947 Goldstine and von Neumann split planning from coding, and coding was treated as low-status clerical work, often done by women.",
+      "The 1993 webmaster did everything, then split into web developer, sysadmin and editor; front-end and back-end later joined again as full-stack around 2008.",
+      "Prompt engineer and scrum master faded as their skills moved into other jobs, and the forward deployed engineer repeats IBM's 1960s systems engineer.",
+      "SRE, DevOps and platform engineering are new names for the same unresolved split between development and operations."
+    ],
+    "whyItMatters": "Worth opening for anyone who has to explain how DevOps, SRE and platform engineering differ. The interactive tree gives a history and connections for each title, which this summary does not reproduce. The Graphviz source is on GitHub and takes pull requests."
+  },
+  "comments": {
+    "overview": "The thread spent little time on the tree itself. Most of it went to two old arguments: who has the right to the word \"engineer\", now that people ship AI-written code, and whether DevOps is a job or a way to organize teams. The rest listed missing titles and agreed that titles mean little across companies.",
+    "themes": [
+      {
+        "title": "What to call someone who ships AI-written code",
+        "synthesis": "The top thread began with a person who wanted the title Software Engineer for releasing AI-built Python projects. Replies offered joke titles, then turned to whether \"engineer\" needs a license. Some said a degree or a professional body should gate it, as in Canada. Others answered that North America has no such body for software, so a degree proves nothing extra.",
+        "quotes": [
+          {
+            "author": "probably_wrong",
+            "text": "I'm always amazed at the cross-purpose impulse of arguing \"the title is not important\" while, simultaneously, *really* wanting to use the title.",
+            "commentId": 50501463
+          },
+          {
+            "author": "gremlinunderway",
+            "text": "Software \"engineers\" in North America don't have any actual professional board that licenses or oversees their work. Until governments actually regulate the profession through these bodies, no one can gatekeep software development job titles.",
+            "commentId": 50507496
+          }
+        ]
+      },
+      {
+        "title": "DevOps as a role or a culture",
+        "synthesis": "Many said a company with a DevOps team or title is not doing DevOps, since the idea was shared ownership between developers and operations. One side argued developers write better code when they carry the pager. The other side cited on-call burnout, high turnover and the plain fact that ops needs different skills. Several described DevOps staff reduced to the people responsible for everything.",
+        "quotes": [
+          {
+            "author": "jghn",
+            "text": "The way I've always phrased it is that if a company has \"DevOps\" teams or titles, they're not doing DevOps by definition",
+            "commentId": 50501874
+          },
+          {
+            "author": "makeitdouble",
+            "text": "We had data scientists, DBA and many specialized roles stay pretty long, where devops moved away at about twice the rate, and work life balance was mentionned in many exit interviews.",
+            "commentId": 50501814
+          }
+        ]
+      },
+      {
+        "title": "Is code the hard part or the trade part?",
+        "synthesis": "An accredited software engineer argued that writing code is like welding, a trade below design and requirements. Others pushed back: coding changes the design as you go, and good managers have done the hands-on work. A long exchange asked whether LLMs prove that good specs make coding mechanical. One reply said LLMs succeed despite poor requirements, not because of good ones.",
+        "quotes": [
+          {
+            "author": "dan_grec",
+            "text": "I remember a professor who used to say “If the requirements, design, test plan and acceptance criteria are done to a high enough standard, the code can be written by a monkey.”",
+            "commentId": 50505120
+          },
+          {
+            "author": "sverhagen",
+            "text": "LLMs don't work because of good requirements input, they work despite the poor requirements they're given.",
+            "commentId": 50512763
+          }
+        ]
+      },
+      {
+        "title": "Titles mean different things everywhere",
+        "synthesis": "Commenters listed their own career titles and called most of them meaningless. The Levels.fyi co-founder said the same title and level differ across companies, so their pay data merges and splits titles by hand. Others saw titles used for LinkedIn trend-chasing and for inflation at startups.",
+        "quotes": [
+          {
+            "author": "Zaheer",
+            "text": "One of the hardest things is that the same title (and level) can mean very different things across companies, industries and over time.",
+            "commentId": 50501000
+          },
+          {
+            "author": "pmg101",
+            "text": "every time I change jobs I find that the title has changed behind my back and everyone is acting like today's titles have existed forever with an immutable and universally agreed meaning and scope",
+            "commentId": 50505625
+          }
+        ]
+      },
+      {
+        "title": "Gaps in the tree",
+        "synthesis": "Many top-level replies named titles the tree lacks. The list included Member of Technical Staff, web designer and the whole design and UX family, compliance and IT audit, operations manager and systems analyst. One commenter said the AI-built chart looks nice but gives little insight, citing seniority levels on the timeline. Mobile readers could not zoom the main view and used the PNG instead.",
+        "quotes": [
+          {
+            "author": "janpeuker",
+            "text": "Odd that levels such as \"Senior Software Engineer\" are on a timescale (they should just be removed) but others such as \"Technical Lead\" are not even in the core. Classic Example why AI-generating this looks nice but doesn't actually offer much insight.",
+            "commentId": 50506585
+          }
+        ]
+      }
+    ],
+    "consensus": "Titles carry different duties at each company. The DevOps label in particular drifted far from its original meaning of shared ownership.",
+    "dissent": "Some readers rejected the idea that coding is a trade below design. They also rejected the claim that LLMs show good specs make coding mechanical. In their view, coders keep finding design problems that no spec caught.",
+    "contrarian": {
+      "author": "0xbadcafebee",
+      "text": "The \"Ops\" in DevOps was intended to mean the department itself, not the tasks they performed. The idea that devs should be learning or doing Systems Administration is the same as a building architect learning/doing concrete pours.",
+      "commentId": 50503184,
+      "why": "Most of the thread argued over how much ops work developers should do, but this comment says DevOps never asked them to do any."
+    }
+  },
+  "digestedAt": "2026-12-02T12:19:31.000Z"
+}

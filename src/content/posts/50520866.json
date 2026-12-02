@@ -1,0 +1,118 @@
+{
+  "hnId": 50520866,
+  "title": "Software is breaking down at a systemic level",
+  "url": "https://www.breck-mckye.com/blog/2026/11/software-is-breaking-down-at-a-systemic-level/",
+  "domain": "breck-mckye.com",
+  "kind": "article",
+  "author": "zero_shift",
+  "postedAt": "2026-11-16T18:17:17.000Z",
+  "points": 403,
+  "commentCount": 266,
+  "readingMinutes": 11,
+  "tldr": "A blog post argues that the outages and exploits of 2026 share one cause. Software is now a highly complex system built from low-quality parts. Cloud computing, open-source dependencies and generalist teams started this decay. AI speeds it up by producing incoherent changes faster than anyone can understand them.",
+  "article": {
+    "keyPoints": [
+      "The author lists recent failures. These are a two-day global Microsoft outage, an FAA ground stop, the PHP2Shell exploit and weak eMudhra keys behind thousands of SSL certificates.",
+      "The author says the failures have different causes but one shape. Each is a highly complex system of low-quality parts, where one error can break everything.",
+      "About a decade ago, cloud computing and package managers like NPM let teams stop knowing the details. Teams of specialists became generalists, and that moved power from workers to management.",
+      "AI adds what Kristen Maevyn calls decoherence. Changes that look valid on their own pile up until the system no longer makes sense as a whole.",
+      "Tickets, documents, prompts and code now all pass through Claude. The author says companies risk losing their \"organisational cognition\", so nobody in the system acts with intent.",
+      "The author expects incidents like those of 2026 to become normal. Society trusts software that is not legible enough for the load it carries."
+    ],
+    "whyItMatters": "Read the original for the author's history of how the industry lost control and for the quoted definition of decoherence. The thread disputes most of the dates, so read it next to the comments."
+  },
+  "comments": {
+    "overview": "The thread was mostly skeptical. Many commenters attacked the history, because cloud hosting and package managers are much older than ten years and software was always fragile. Others accepted the general direction and argued over whether AI makes systems worse or finally exposes and fixes old debt.",
+    "themes": [
+      {
+        "title": "Wrong timeline, maybe right direction",
+        "synthesis": "The most common reply was that the article's dates are wrong. AWS is 20 years old, CPAN 31, and Maven and RubyGems came long before NPM. Commenters listed Heartbleed, log4j and CrowdStrike to show that big failures are not new. Several still defended the direction of the argument. They said 20 years of consolidation, dependency-first habits and short job tenure made failures larger and shared across apps.",
+        "quotes": [
+          {
+            "author": "doug_durham",
+            "text": "We have the same problems in SWE as we had 40 years ago.",
+            "commentId": 50521157
+          },
+          {
+            "author": "swatcoder",
+            "text": "Software has never been in a pristine \"golden age\", but the last 20 years built almost everything on one giant, shared house of cards that's now teetering on the brink of collapse.",
+            "commentId": 50521616
+          }
+        ]
+      },
+      {
+        "title": "AI is exposing old debt",
+        "synthesis": "Many commenters said the PHP2Shell bug was over 15 years old and AI only found it. In their view the spike is detection bias, and it should fade once old bugs are fixed. Others said the danger is real anyway, because AI makes exploits cheap for anyone. A compiler author gave the hopeful side, with AI ports to new CPU architectures that pass the full test suite.",
+        "quotes": [
+          {
+            "author": "dreambigwrkhard",
+            "text": "A better way to put it is we've written a lot of code, and a lot of it had bugs hiding in plain sight. AI made the whole bill come due at once.",
+            "commentId": 50521742
+          },
+          {
+            "author": "mschuster91",
+            "text": "The major problem IMHO is that AI massively reduces the required skill to exploit.",
+            "commentId": 50524146
+          }
+        ]
+      },
+      {
+        "title": "Shared failure points in cloud and dependencies",
+        "synthesis": "A long subthread argued about cloud consolidation. One side said clouds give most companies reliability they could not build alone. Bare-metal operators replied that running servers is a skill companies lost, and they reported high uptime at a tenth of the AWS price. A separate fight covered dependencies. One commenter said libraries beat rewriting complex things like HTTP handling. Others said owning less code gives you control, and that NPM churn makes safe upkeep impossible.",
+        "quotes": [
+          {
+            "author": "dabinat",
+            "text": "The issue is not that a particular company’s services went down, but that 25% of the world was relying on it being up.",
+            "commentId": 50524680
+          },
+          {
+            "author": "narnarpapadaddy",
+            "text": "I can justify making the locally optimal decision (reimplement some functionality so I can truly own it) and that may result in a less than optimal global outcome. I can’t justify doing to the globally optimal thing at the expense of my company.",
+            "commentId": 50540150
+          }
+        ]
+      },
+      {
+        "title": "Can documentation keep agents coherent?",
+        "synthesis": "One commenter argued that AI fails because teams write poor technical documentation. In that view, agents follow written patterns and rules well. Critics said software grows through revisions of intent, not through a workflow that rules can automate. Others added that agents do not learn from mistakes, and that the hard part is judging output, not writing input. One commenter who agreed asked how to tell this belief from wishful thinking by people who already write well.",
+        "quotes": [
+          {
+            "author": "CharlieDigital",
+            "text": "A lot of devs still think their job is to produce code; it's actually to produce all of the guidance and structural scaffolding for the agents (\"the harness\") to guide its behavior and output.",
+            "commentId": 50521540
+          },
+          {
+            "author": "skydhash",
+            "text": "What you forget is that software are grown iteratively, not guided down some assembly line. Every patch is a revision of what the software should do, not the next step of a workflow.",
+            "commentId": 50523433
+          }
+        ]
+      },
+      {
+        "title": "Incentives reward speed over upkeep",
+        "synthesis": "Many blamed business incentives more than any technology. Engineers said maintenance work goes unrewarded and that management now expects ten times the output from AI. One commenter said slow development used to kill bad feature ideas before anyone built them. The remedies split the thread. Some predicted regulation after enough damage. A proposal for unions drew sharp replies that guilds would gatekeep the field.",
+        "quotes": [
+          {
+            "author": "asdfman123",
+            "text": "But the fact still remains that the industry grossly undervalues maintenance and optimization that doesn't lead to easily measurable numbers that impact the bottom line.",
+            "commentId": 50521572
+          },
+          {
+            "author": "rsyring",
+            "text": "We've lost the \"back pressure\" we used to have in software development which forced product teams to consider, then consider again, then consider again as each new sprint requires reevaluating priorities.",
+            "commentId": 50522150
+          }
+        ]
+      }
+    ],
+    "consensus": "Most agreed that software was always fragile and that the article's timeline is wrong. Many also agreed that companies reward shipping fast over maintenance, and that a few clouds and packages now carry a large share of everything.",
+    "dissent": "A minority backed the author. They said critics treat \"it was always broken\" as proof that nothing can get worse. Their view is that AI is making systems worse, because people ship code they no longer understand and reviews now come from AI.",
+    "contrarian": {
+      "author": "tflinton",
+      "text": "Problem is I’ve had 5x more incidents. AI is operating at 10x the speed of a human so even though it’s failing less, it’s causing more incidents per month.",
+      "commentId": 50521220,
+      "why": "AI can fail less often per task and still cause more breakage, so the argument over whether AI code is better misses the point."
+    }
+  },
+  "digestedAt": "2026-12-02T12:19:31.000Z"
+}

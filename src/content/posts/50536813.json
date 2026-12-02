@@ -1,0 +1,118 @@
+{
+  "hnId": 50536813,
+  "title": "350 years ago, Ole Rømer discovered that light has a finite speed",
+  "url": "https://www.sciencenorway.no/culture-history-history-of-science/350-years-ago-this-man-discovered-that-light-has-a-finite-speed/2737969",
+  "domain": "sciencenorway.no",
+  "kind": "article",
+  "author": "dxs",
+  "postedAt": "2026-11-17T19:25:27.000Z",
+  "points": 429,
+  "commentCount": 151,
+  "readingMinutes": 4,
+  "tldr": "In 1676 Ole Rømer predicted that Jupiter's moon Io would come out of Jupiter's shadow ten minutes late. He was right. The delay came from the extra distance light had to travel to Earth. This was the first evidence that light has a finite speed.",
+  "article": {
+    "keyPoints": [
+      "Astronomers at the Paris Observatory used Io's regular eclipses behind Jupiter as a clock, partly for navigation.",
+      "Rømer recorded the eclipses over many months. They came later than expected when Earth moved away from Jupiter, and earlier when it moved closer.",
+      "In September 1676 he told the Paris academy that Io would emerge ten minutes late on November 9. The observation confirmed it.",
+      "He estimated that light takes about 22 minutes to cross Earth's orbit. That gives about 225,000 km/s, roughly 25 per cent below the true 300,000 km/s.",
+      "The head of the observatory never fully accepted the result. Huygens and later Newton supported it.",
+      "James Bradley's discovery of stellar aberration, about 50 years later, gave independent proof that light has a finite speed."
+    ],
+    "whyItMatters": "The article is a short popular account built on one interview with an NTNU physicist. It skips the method's details. Readers who want to know how the timing worked should go to the Wikipedia page on Rømer's determination, which several commenters recommended."
+  },
+  "comments": {
+    "overview": "The thread was warm and curious, and much of it tried to explain what Rømer actually measured. Many found the article's wording confusing. Commenters worked out the mechanism, then moved on to 17th-century clocks and the one-way speed of light. A long side argument pitted one skeptic of relativity against several defenders.",
+    "themes": [
+      {
+        "title": "What Rømer measured",
+        "synthesis": "Several readers misread the article and a linked web comic as saying Io's orbit itself got longer. Others corrected this. Each orbit looks only seconds longer or shorter from Earth, and these small shifts add up to about 22 minutes over half a year. One commenter argued that textbooks turn this curve fitting over many observations into a misleading two-point story. The comic's author defended skipping the detail for readers with no physics background.",
+        "quotes": [
+          {
+            "author": "jstanley",
+            "text": "100 laps that are all a second too long makes a cumulative error of 100 seconds but there was no lap that was 100 seconds too long.",
+            "commentId": 50544231
+          },
+          {
+            "author": "kingstnap",
+            "text": "There are lots of these textbook simplifications that make a line fitting problem look like some magic 2 point measurement impossibility.",
+            "commentId": 50539140
+          }
+        ]
+      },
+      {
+        "title": "Clocks good enough for the job",
+        "synthesis": "Readers asked how a 1676 clock could time events months apart. The answer was that it did not need to. Huygens had invented the pendulum clock about 20 years earlier, and astronomers reset it each night from star transits. The clock only had to stay accurate for a few hours. One commenter repeated this point many times to a reader who still thought the clock drifted for six months.",
+        "quotes": [
+          {
+            "author": "dghlsakjg",
+            "text": "The clock only has to keep time between times when it can be accurately reset to true time. If you know your position on earth, there are several daily events that can tell you exactly what time it is.",
+            "commentId": 50540112
+          },
+          {
+            "author": "adrian_b",
+            "text": "It is likely that the recent availability of accurate pendulum clocks was essential for Rømer's measurements, so such a result about the speed of light would have been impossible for the previous generation of astronomers.",
+            "commentId": 50537809
+          }
+        ]
+      },
+      {
+        "title": "The one-way speed of light",
+        "synthesis": "A mention of a popular video started a debate about whether anyone can measure light's speed in one direction. One commenter proposed synchronized clocks moved apart slowly, citing GPS. Others replied that moving clocks changes their synchronization, and correcting for that already assumes a one-way speed. Most agreed it is a convention about clock synchronization. A side exchange rejected the claim that superposition proves light's speed is the same in all directions.",
+        "quotes": [
+          {
+            "author": "Maxatar",
+            "text": "The so called one-way speed of an object depends on a synchronization convention used for clocks at different locations. Different conventions can produce different one-way speeds while leaving all other observable physical phenomena unchanged.",
+            "commentId": 50538055
+          },
+          {
+            "author": "ndsipa_pomu",
+            "text": "e.g. if light travelled twice as fast to the moon and half the speed from the moon to the earth, there would be no experiment that we could do that would determine that.",
+            "commentId": 50544378
+          }
+        ]
+      },
+      {
+        "title": "Is spacetime real?",
+        "synthesis": "A comment that c converts between space and time drew a long reply from one skeptic. He called spacetime and time dilation paper tricks and said gravity simply changes how atomic clocks oscillate. Two commenters answered with GPS corrections, muon lifetimes and centimeter-scale clock comparisons. They argued that every kind of clock shows the same effect. Neither side moved.",
+        "quotes": [
+          {
+            "author": "Lum3",
+            "text": "In my completely unprofessional opinion these \"effects\" are just shims (or adaptor factors) to gloss over the contradictions arising from making the speed of light an absolute limit…",
+            "commentId": 50546940
+          },
+          {
+            "author": "Tor3",
+            "text": "People are constantly trying to come up with new ways to test this, and so far relativity passes with flying colours.",
+            "commentId": 50608893
+          }
+        ]
+      },
+      {
+        "title": "How the article labels earlier thinkers",
+        "synthesis": "One commenter objected that the article called Ibn al-Haytham and al-Biruni \"Muslim\" but called Roger Bacon \"English\". Replies said the label avoids a wrong ethnic one, since al-Biruni was Persian or Khwarezmian. Others said Norwegian readers know Europe better than the Middle East, which another commenter disputed.",
+        "quotes": [
+          {
+            "author": "kazinator",
+            "text": "Why are two Arabic scientists identified by their religion? Yet Roger Bacon is \"English\" rather than \"Christian?\"",
+            "commentId": 50538523
+          },
+          {
+            "author": "culebron21",
+            "text": "Biruni wasn't Arabic, but Persian (or Khwaresmian, depending on how you set the boundaries), and he was born and lived in Central Asia.",
+            "commentId": 50544676
+          }
+        ]
+      }
+    ],
+    "consensus": "The result was clever and impressive for its time. The article's phrasing makes it sound as if Io's orbit itself changed, when the delay builds up over many orbits. The Wikipedia page, a 3Blue1Brown video with Terence Tao and the book Lightspeed explain it better.",
+    "dissent": "A few readers stayed unconvinced that 17th-century clocks could support the measurement. One commenter rejected relativity outright and treated time dilation as an effect of gravity on atomic clocks.",
+    "contrarian": {
+      "author": "dguest",
+      "text": "There's a whole view of history in which the major advances aren't caused by great people but rather by incremental improvements to measurement, manufacturing, and the economic base that powers them.",
+      "commentId": 50544715,
+      "why": "The article credits one man's insight, but this comment points out that the new pendulum clock made the measurement possible at all."
+    }
+  },
+  "digestedAt": "2026-12-02T12:19:34Z"
+}

@@ -1,0 +1,113 @@
+{
+  "hnId": 50538303,
+  "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
+  "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
+  "domain": "complexdiscovery.com",
+  "kind": "article",
+  "author": "judahmeek",
+  "postedAt": "2026-11-17T21:16:12.000Z",
+  "points": 334,
+  "commentCount": 471,
+  "readingMinutes": 14,
+  "tldr": "A Harvard working paper studied 718 firms that adopted AI coding agents. Engineers added about 30 percent more code. Finished work did not measurably rise. Getting code through review took 49 percent longer.",
+  "article": {
+    "keyPoints": [
+      "Harvard Ph.D. candidates Fiona Chen and James Stratton used data from Jellyfish, an engineering analytics vendor. The sample covers 725,938 workers at 718 firms from January 2021 to March 2026.",
+      "The study compares early and late adopters month by month. The authors say procurement delays, not firm growth, set adoption dates.",
+      "Agents added 1,494 lines of code per worker-month on a baseline of 5,017, about 30 percent. Commits rose 20 percent and pull requests rose 23 percent.",
+      "Resolved Jira issues rose 0.12 per worker-month on a 3.67 baseline, a change indistinguishable from zero. Issue size and pull request size did not grow.",
+      "Time from pull request to merge rose 3.45 days on a 7.03-day baseline. The share of pull requests that got a change request nearly doubled from 13 percent.",
+      "AI review tools wrote only 23.3 percent of review comments. The authors read the jump in change requests as a sign of lower-quality drafts, not only more volume."
+    ],
+    "whyItMatters": "Read it for a careful account of the paper's numbers and limits, including Jellyfish's commercial ties to the authors. About a third of the piece applies the result to legal AI tools, which software readers can skip. The paper itself is at fion.ac/jellyfish.pdf, and a newer version may cite different sample figures."
+  },
+  "comments": {
+    "overview": "The thread was large and tired. Dozens of top-level replies said the finding was obvious, and others defended doing the research anyway. The real argument was over whether agent code is good enough to skip careful review, and what review should become if humans cannot keep up.",
+    "themes": [
+      {
+        "title": "Is agent code good or just plausible",
+        "synthesis": "The top comment, from an engineer with 25 years of experience, said agents now write and review code as well as he does. Critics answered that agents still make poor design choices and bloat codebases fast. One commenter said that calling the problem a review bottleneck hides the real cause, which is bad code. Supporters said the bloat is cheap to fix, because an agent can try five designs or simplify 10,000 lines on request.",
+        "quotes": [
+          {
+            "author": "trixn86",
+            "text": "Agents can now bloat a codebase 100 times faster and they don't feel any pain while doing it.",
+            "commentId": 50543927
+          },
+          {
+            "author": "alkonaut",
+            "text": "Then I can ask it \"Implement all of them, and tell me where it hurts\". An hour later, I have 5 competing designs, all of which would have been a week's worth of work.",
+            "commentId": 50544083
+          }
+        ]
+      },
+      {
+        "title": "Reviewing all day wears people out",
+        "synthesis": "Many reviewers said the job is now only decisions, with no stretches of coding to rest in between. They described oversized merge requests and authors who answer review comments with more generated code. Several said management deadlines leave no time to read the code, so they skim or hand the review to an agent. Some admitted they now approve AI pull requests they would once have blocked.",
+        "quotes": [
+          {
+            "author": "0x696C6961",
+            "text": "It's decision fatigue. The decisions used to broken up by stretches of coding, now it's the whole job. It's exhausting.",
+            "commentId": 50541202
+          },
+          {
+            "author": "Copernicron",
+            "text": "Just the other day I was given twenty minutes to review and understand 27 changed files adding a very complicated integration because it was \"time sensitive\".",
+            "commentId": 50554606
+          }
+        ]
+      },
+      {
+        "title": "Review should move, not vanish",
+        "synthesis": "A large group said line-by-line pull request review no longer fits the volume. Proposals included reviewing designs before coding, reviewing the whole system by risk, and stacking agent reviewers with humans checking only critical paths. Others warned that agent reviewers loop on trivial changes, and that review exists because failures are costly, not because code was. Some teams already ship with no human review at all.",
+        "quotes": [
+          {
+            "author": "Buttons840",
+            "text": "Currently we spend all effort reviewing individual changes and no effort reviewing the entire system, or the underlying dependencies.",
+            "commentId": 50541556
+          },
+          {
+            "author": "jpollock",
+            "text": "The cost of the code isn't why you reviewed it. The cost of the _failure_ is why you review it.",
+            "commentId": 50543902
+          }
+        ]
+      },
+      {
+        "title": "Nobody understands the code anymore",
+        "synthesis": "Commenters worried that review was also how teams learned their own systems. The top commenter said he is slowly losing touch with a codebase he has worked on for 20 years. Others said that approving small pull requests one at a time never built a picture of the system. One commenter said new hires suffer most, because learning the context now looks like slowness.",
+        "quotes": [
+          {
+            "author": "alkonaut",
+            "text": "But still, I'm slowly becoming less and less familiar with my own code base. In a few years, it would be foreign to me.",
+            "commentId": 50543695
+          },
+          {
+            "author": "stakhanov",
+            "text": "...yet, the culture has never been as dismissive as it is right now about the value of human beings learning stuff.",
+            "commentId": 50544333
+          }
+        ]
+      },
+      {
+        "title": "\"We knew that already\"",
+        "synthesis": "Over twenty short replies mocked Harvard for finding the obvious. Others called the research dated, since the first version appeared in January and models have changed since. Defenders said measuring an obvious effect is how anyone learns whether it is real. Two commenters complained that the article itself reads as AI-written.",
+        "quotes": [
+          {
+            "author": "ModernMech",
+            "text": "On the other hand, when researchers reproduce results, people say \"We knew that already, what was the point of doing the research?\" thus fueling the reproducibility crisis.",
+            "commentId": 50546531
+          }
+        ]
+      }
+    ],
+    "consensus": "Most commenters agreed that agents produce more code than humans can carefully review, and that this matched what they already saw at work. Few thought the current pull request process can absorb the volume.",
+    "dissent": "A sizable minority said review is already solved with agent reviewers, tests and design checks, and that line-level human review should end. Others said their agents write clean code and the complaints reflect poor prompting.",
+    "contrarian": {
+      "author": "alkonaut",
+      "text": "So that's why I'm cautiously optimistic that LLMs and very superficial reviews can still be beneficial to quality. We just didn't reject/rewrite PRs before, now we do.",
+      "commentId": 50543732,
+      "why": "Cheap code removes the sunk cost and hurt feelings that used to stop reviewers from sending a bad design back, so review can get stricter."
+    }
+  },
+  "digestedAt": "2026-12-02T12:19:34.000Z"
+}

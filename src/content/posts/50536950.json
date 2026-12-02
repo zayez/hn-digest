@@ -1,0 +1,107 @@
+{
+  "hnId": 50536950,
+  "title": "An Oregon library ditched Dewey Decimal and got people excited about books again",
+  "url": "https://www.fastcompany.com/91597520/oregon-library-ditched-dewey-decimal-wayfinding-system",
+  "domain": "fastcompany.com",
+  "kind": "unavailable",
+  "author": "bookofjoe",
+  "postedAt": "2026-11-17T19:35:12.000Z",
+  "points": 244,
+  "commentCount": 178,
+  "tldr": "The Deschutes Public Library in Bend, Oregon, shelved its books under a proprietary system called Wayfinder instead of Dewey Decimal. Wayfinder groups books into broad, bookstore-like categories and subcategories. The library's research found that most visitors come to browse. The change came with new buildings paid for by a $195 million bond passed in 2020.",
+  "articleNote": "The article could not be fetched. The tldr comes from passages that commenters quoted, and the digest covers the discussion.",
+  "comments": {
+    "overview": "The thread was mixed and mostly academic. Commenters argued that no single shelf order can classify every book, and asked whether search has made shelf order matter only for browsing. A large side thread complained that public libraries now hold fewer good books and act more like community centers.",
+    "themes": [
+      {
+        "title": "No single shelf order fits every book",
+        "synthesis": "The article claims that Wayfinder puts all gardening books in one place. Many commenters answered that this only moves the problem. A book on the history of gardening in England must still pick gardening or English history, and grouping one topic scatters the other. Some proposed tags, as on IMDb. jasperry called that dismissive of centuries of library science, and kflynn5 noted that books on shelves stay in a line whatever the catalog does.",
+        "quotes": [
+          {
+            "author": "teraflop",
+            "text": "If you choose to group all the gardening books together in one place, then you force the English history books to be scattered instead. This is just an inherent limitation of reducing a multi-dimensional \"topic\" space to a linear ordering.",
+            "commentId": 50563016
+          },
+          {
+            "author": "mmooss",
+            "text": "The idea that there is category tree that uniquely classifies all human knowledge is impossible, as anyone who has tried to classify even a small set of knowledge has discovered.",
+            "commentId": 50569750
+          }
+        ]
+      },
+      {
+        "title": "Libraries now hold fewer good books",
+        "synthesis": "The largest thread was off topic. It began with a complaint that library books seem weaker than they used to be. A former library worker explained why libraries sell donated books. A paperback survives only a few loans, and staff time is scarce, so buying new shelf-ready copies is cheaper. Others described libraries turned into community centers with maker spaces and warm rooms. Some saw that as a loss for readers, and some as a needed public service. fnordpiglet added that e-book licenses take money from paper books and leave no lasting copies.",
+        "quotes": [
+          {
+            "author": "kombookcha",
+            "text": "Hardback books can be lent out approximately 25 times before breaking and paperbacks much less - 5-8 times is normal.",
+            "commentId": 50559475
+          },
+          {
+            "author": "gib444",
+            "text": "Unsurprisingly the quality of the books has nosedived as the focus has shifted to a general third space of last resort.",
+            "commentId": 50560336
+          }
+        ]
+      },
+      {
+        "title": "Search finds books, shelves serve browsing",
+        "synthesis": "Many commenters said a catalog search tells you where any specific book is, so shelf order now matters mostly for browsing. jerf argued this frees libraries to copy the layouts that bookstores developed for showing people books. dsr_ answered that browsing a shelf finds related books you did not know existed, which a catalog or keyword search does not. ShakataGaNai gave a parent's view, a toddler who finds all the dinosaur books in one spot.",
+        "quotes": [
+          {
+            "author": "jerf",
+            "text": "In the 21st century we can use computers to sort on any number of dimensions and by any criteria we want and tell the user where the book is directly. Once we've embraced that, it frees the physical organization of the books being optimized for sheer findability by anyone, ever, into whatever other system we like.",
+            "commentId": 50560774
+          },
+          {
+            "author": "dsr_",
+            "text": "The problem is that it completely discards the other, also important, use of a library: discovering books that you did not know about which are slightly related to what you went looking for.",
+            "commentId": 50574178
+          }
+        ]
+      },
+      {
+        "title": "Dewey's own flaws",
+        "synthesis": "Several commenters listed old biases in Dewey. Most of the 200s cover Christianity, and Islam gets 297. LGBTQ topics once sat under abnormal psychology. Computers ended up next to UFOs in the 000s. WorldMaker pointed out that Dewey gives no numbers to fiction at all, so libraries already shelve fiction by genre and author. Others noted that colleges mostly use Library of Congress classification because Dewey works poorly for large collections.",
+        "quotes": [
+          {
+            "author": "WorldMaker",
+            "text": "Dewey assigned no numbers to the entirety of Fiction. Fiction is a huge part of the world of books.",
+            "commentId": 50562460
+          },
+          {
+            "author": "snailmailman",
+            "text": "And Islam specifically gets limited to 297-298, despite being the world’s second largest religion.",
+            "commentId": 50562655
+          }
+        ]
+      },
+      {
+        "title": "Doubts about Wayfinder and the article",
+        "synthesis": "Many disliked that Wayfinder is proprietary in a public library, though ksymph noted that Dewey is proprietary too. Arodex linked the library's own announcement, which says Dewey numbers remain under the new categories. jolt42 suspected the new buildings, not the new system, drew readers back. Bend residents were kinder. beej71 said books there are easy to find, and davidw liked the building but found the shelves sparse.",
+        "quotes": [
+          {
+            "author": "Arodex",
+            "text": "Where they say they still use the Dewey decimal system, just under a new 2-layer of categorization... As usual, FastCompany is all fluff and overselling.",
+            "commentId": 50560063
+          },
+          {
+            "author": "jolt42",
+            "text": "Seems there's a few variables in what they changed and I find it dubious that Dewey was the problem. Looks like new libraries and nice aesthetics could be what drove improvements.",
+            "commentId": 50566780
+          }
+        ]
+      }
+    ],
+    "consensus": "Any physical shelf order forces each book into one place, so no scheme can group every related book. A catalog search already finds specific books, so the real question is how well a layout supports browsing.",
+    "dissent": "Defenders of Dewey and Library of Congress said a fixed, universal order lets anyone find and reshelve a book in any library. They saw a proprietary local system as fragmentation that makes specific books harder to find.",
+    "contrarian": {
+      "author": "bradknowles",
+      "text": "What they don’t have is large signs above each section that say “Romance” or “Sci-Fi” or whatever, but functionally it’s the same.",
+      "commentId": 50570324,
+      "why": "It argues that Dewey already groups books by topic, so much of Wayfinder's gain may come from readable signs, not a new classification."
+    }
+  },
+  "digestedAt": "2026-12-02T12:19:42.000Z"
+}

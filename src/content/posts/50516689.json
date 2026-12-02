@@ -1,0 +1,113 @@
+{
+  "hnId": 50516689,
+  "title": "Do Repeat Yourself",
+  "url": "https://arcentry.com/blog/do-repeat-yourself/",
+  "domain": "arcentry.com",
+  "kind": "article",
+  "author": "max_sendfeld",
+  "postedAt": "2026-11-16T12:06:46.000Z",
+  "points": 159,
+  "commentCount": 51,
+  "readingMinutes": 6,
+  "tldr": "Forcing every team onto one stack and one shared component library can stop a company from shipping. Some duplicated code is the price of letting teams work independently. A central platform team should set boundaries and interfaces instead. Its job is container and API standards, shared CSS, the portal frame and common docs.",
+  "article": {
+    "keyPoints": [
+      "In the story, three bank teams build similar portals with lists, charts and CSV/PDF exports, each on its own stack, and all ship on time.",
+      "A new VP named Mike creates a platform team that mandates Go, React and Kubernetes and builds one shared component library.",
+      "The mandate fails in practice. The investment team needs Erlang and candlestick charts, and the credit card team struggles to port simple PHP to Go.",
+      "The platform team's backlog becomes the bottleneck, and none of the teams ships much that year.",
+      "The author proposes service-oriented architecture instead, where each team keeps its stack behind a common interface.",
+      "The platform team now standardizes Docker containers, static frontends on a CDN, documented REST APIs, a shared CSS framework, the portal frame and a shared documentation base."
+    ],
+    "whyItMatters": "Engineering leads planning a platform team or a stack consolidation can read the original in six minutes. It gives a concrete list of what to centralize and what to leave to teams. The fable itself is a useful thing to hand to management."
+  },
+  "comments": {
+    "overview": "The thread mostly agreed with the title and spent its energy refining when to deduplicate. Several commenters said DRY was never about identical-looking code. Others pushed back on the article's bank example, arguing that Go would work fine and that a fragmented UI hurts customers.",
+    "themes": [
+      {
+        "title": "DRY is about design, not similar-looking code",
+        "synthesis": "The top thread argued that DRY means each design element has one representation, and that textual duplication is only a hint. Others restated it as abstracting things together only when they change together. Some said DRY applies best to data, such as enums, mappings and validation, rather than to code. One commenter added that abstractions also exist to name things and give insight, not only to remove repetition.",
+        "quotes": [
+          {
+            "author": "pmg101",
+            "text": "DRY doesn't mean don't repeat a similar looking block of code, it means try to structure your code so that each element of the design has a single representation.",
+            "commentId": 50528629
+          },
+          {
+            "author": "hansvm",
+            "text": "The rule of thumb is that two things should be abstracted together iff they should change together.",
+            "commentId": 50531810
+          }
+        ]
+      },
+      {
+        "title": "Wrong abstractions cost more than copies",
+        "synthesis": "Many cited Sandi Metz and the Go proverb that a little copying beats a little dependency. One commenter argued that a forgotten copy is an easy bug to find, while a shared abstraction breaks distant code in ways that are hard to trace. Others replied that drifting copies cause just as many bugs, and that having one place to fix is strictly easier when the abstraction stays simple.",
+        "quotes": [
+          {
+            "author": "davnicwil",
+            "text": "Abstractions on the other hand introduce the risk of 'what random thing am I going to break by changing this?' bugs which are typically much harder and more time consuming to find and fix.",
+            "commentId": 50527493
+          },
+          {
+            "author": "joshmoody24",
+            "text": "Personally, I've seen just as many bugs from two implementations drifting.",
+            "commentId": 50526877
+          }
+        ]
+      },
+      {
+        "title": "Wait for the third copy",
+        "synthesis": "A long joke chain of acronyms (WET, HUMID, MOIST, DAMP) carried a real rule of thumb. Write the code twice, then consolidate at the third or fourth instance. Commenters said writing two versions shows the right level of abstraction. One added that past twenty copies, a fix needs wide testing and buy-in.",
+        "quotes": [
+          {
+            "author": "kijin",
+            "text": "Try to do it with only one instance in front of you, and you end up with all sorts of unnecessary abstractions \"just in case\".",
+            "commentId": 50527342
+          }
+        ]
+      },
+      {
+        "title": "Mandated platforms in real companies",
+        "synthesis": "One commenter described living the article's story after an acquisition spree, with management forcing PHP, Haskell and C# teams onto Go and React. He had waited six months for a platform team to change a repo setting. Another noted that company standards often freeze the most recent way of working before its problems are known.",
+        "quotes": [
+          {
+            "author": "donatj",
+            "text": "We have *thousands* of years of combined experience in our various technologies and we are to throw that away in the name of \"unity\" for a stack literally no one in the company was using but \"it should be good for AI\"",
+            "commentId": 50529828
+          },
+          {
+            "author": "nitwit005",
+            "text": "Which is to say, standard does not imply good. A lot of times companies just standardize around how they did things most recently, which means they haven't learned all the problems yet.",
+            "commentId": 50538203
+          }
+        ]
+      },
+      {
+        "title": "Pushback on the bank example and the UI",
+        "synthesis": "Some readers rejected the article's premises. They said Go handles both market feeds and simple MVC fine, and that teams often invent reasons not to migrate. Others objected to loading a new JS framework when a user switches tabs in one banking app. They argued for one shared design system and component library, built and adopted gradually.",
+        "quotes": [
+          {
+            "author": "kstenerud",
+            "text": "You build a standardized library incrementally, and you slowly migrate codebases over to use them. I've seen some pretty horrendous UI mish-mash in what should appear to be a single application",
+            "commentId": 50529294
+          },
+          {
+            "author": "gavmor",
+            "text": "I think the real problem in this scenario is that there's a bottleneck \"platform\" team. This takes the \"dev\" right out of devops.",
+            "commentId": 50526630
+          }
+        ]
+      }
+    ],
+    "consensus": "DRY is a guideline, not a rule. A premature or wrong abstraction usually costs more than a few copies, and a third instance is a reasonable point to consolidate.",
+    "dissent": "Several commenters defended standardization. They said drifting copies cause real bugs and that a shared UI library prevents a patchwork product. They also said the article's teams had weak reasons to avoid Go.",
+    "contrarian": {
+      "author": "phptogowasfinet",
+      "text": "I've seen this story many times, and most of them, these inefficiencies are kind of made up by the team not wanting to move.",
+      "commentId": 50526499,
+      "why": "It questions the article's premise that the teams really needed their own stacks, and cites two migrations a single engineer finished in three days."
+    }
+  },
+  "digestedAt": "2026-12-02T12:19:48.000Z"
+}

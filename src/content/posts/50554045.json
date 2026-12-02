@@ -1,0 +1,118 @@
+{
+  "hnId": 50554045,
+  "title": "We need smart people who give a shit",
+  "url": "https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit/",
+  "domain": "violetpixel.com",
+  "kind": "article",
+  "author": "ExMachina73",
+  "postedAt": "2026-11-18T23:53:49.000Z",
+  "points": 847,
+  "commentCount": 430,
+  "readingMinutes": 6,
+  "tldr": "A former Stripe engineer argues that complex systems survive because smart people who care keep patching them by hand. The ACH payment network is the main example. The author says leaders now replace those people with generative AI. A week of major outages is offered as the first sign of collapse.",
+  "article": {
+    "keyPoints": [
+      "ACH is old, flawed and fragile, yet in practice it is usually safe, cheap and reliable.",
+      "The author credits that gap to people who know the system deeply and are driven to force it to work.",
+      "The author links recent failures at Microsoft 365, air traffic control, United Airlines, banks and Apple to a shortage of such people.",
+      "Leaders who do not do the work cannot tell AI output apart from systems held up by human care.",
+      "Turning experts into LLM supervisors removes the struggle and ownership that made them understand and care about a system.",
+      "The author expects companies to learn only by failing, as a child learns a stove is hot by touching it."
+    ],
+    "whyItMatters": "The essay is short and argues from experience. The author admits having no inside information about the outages. Read it for the ACH example and the case that supervising AI erodes expertise. Skip it if you want evidence about what caused the failures."
+  },
+  "comments": {
+    "overview": "The thread was large and mostly agreed with the title, though not with the blame on AI. Most comments were stories of people who care being punished or ignored by management. A smaller group challenged the outage evidence, the capitalism framing and the claim that AI is not smart.",
+    "themes": [
+      {
+        "title": "Caring gets punished at work",
+        "synthesis": "The biggest share of the thread was firsthand stories of people sidelined, burned out or fired for caring. Commenters said prevention is invisible, while visible firefighting earns praise. Several said they now give only as much care as their pay buys. A minority said good companies do reward such people. GrumpyYoungMan argued that caring without a business case and allies only creates a rabble.",
+        "quotes": [
+          {
+            "author": "Balooga",
+            "text": "You are paid to solve problems. But if you work in such a way as to solve problems before they become problems, then you don't look like a problem solver. So you become the problem.",
+            "commentId": 50555720
+          },
+          {
+            "author": "stego-tech",
+            "text": "It’s not that we need smart people who give a shit; it’s that we need leaders to actually pay these smart people *to* give a shit.",
+            "commentId": 50554385
+          }
+        ]
+      },
+      {
+        "title": "AI erodes understanding of systems",
+        "synthesis": "george_max called the article's core worry comprehension debt. Building with AI skips the slow work that teaches an engineer how a system behaves. Others reported lost joy, orders to defer to the machine, and a QA team replaced by an AI that never flags anything. A Tesla Autopilot comparison described reviewers who stop looking once the agent is usually right. A few said AI lets people who care fix more, and critics answered that this holds only if they review the output.",
+        "quotes": [
+          {
+            "author": "george_max",
+            "text": "IMO, the issue is that AI is reducing the cost of building and modifying systems much faster than it's reducing the cost of understanding them.",
+            "commentId": 50554291
+          },
+          {
+            "author": "donatj",
+            "text": "We have been using this AI QA system for about a year and a half and it's literally never had anything to say about my work.",
+            "commentId": 50555185
+          }
+        ]
+      },
+      {
+        "title": "Weak evidence for the outage claim",
+        "synthesis": "Skeptics said the article offers no root-cause analysis for any of the failures it lists. hn_throwaway_99 noted that several posts now use the same outages to prove different pet theories. Others offered competing causes: more code shipping faster, rushed patches for AI-found vulnerabilities, and job hopping that predates AI. Defenders pointed to a longer decline instead, citing the Bell System's uptime record and today's centralised infrastructure.",
+        "quotes": [
+          {
+            "author": "hn_throwaway_99",
+            "text": "Step one would be to try to determine if the recent outages are more than what would be expected by random chance (which none of these articles ever do)",
+            "commentId": 50554440
+          },
+          {
+            "author": "Animats",
+            "text": "And yet, in the entire history of electromechanical switching in the Bell System, no central office was ever out of action for more than 30 minutes for any reason other than a natural disaster.",
+            "commentId": 50557059
+          }
+        ]
+      },
+      {
+        "title": "Capitalism, or bad management?",
+        "synthesis": "Many readers rejected capitalism as the cause. They blamed command-and-control management, private equity, metrics culture or MBA-led firms such as Boeing. roenxi argued that people who care are plentiful. In that view, the scarce thing is managers who can see the value of their work. Some replies called capitalism itself the hot stove, and a few dismissed the essay as virtue signaling.",
+        "quotes": [
+          {
+            "author": "roenxi",
+            "text": "There is a surplus of people who care, the limiting factor is the ability of the management class to value the outcomes.",
+            "commentId": 50554750
+          },
+          {
+            "author": "mancerayder",
+            "text": "But in a command and control organization, it's dangerous to question things.",
+            "commentId": 50559987
+          }
+        ]
+      },
+      {
+        "title": "Is generative AI smart?",
+        "synthesis": "The longest single exchange disputed the article's claim that AI only simulates intelligence. ElProlactin cited Geoffrey Hinton and new research on how models reason. amoss and black3r answered that the models imitate reasoning from training data. black3r pointed to wrong first guesses and over-engineered code as evidence. Neither side moved.",
+        "quotes": [
+          {
+            "author": "black3r",
+            "text": "For lots of coding tasks it produces 3-10x the amount of code needed, because it also thinks about \"edge cases\" that can't happen in the project, it assumes the project has much bigger scale than it does",
+            "commentId": 50557874
+          },
+          {
+            "author": "ElProlactin",
+            "text": "But this idea that the latest generative AI models are just black boxes of math that produce an illusion of intelligence is just weird and I don't know how an intellectually honest person using them could claim it's nothing more than that.",
+            "commentId": 50556206
+          }
+        ]
+      }
+    ],
+    "consensus": "Most agreed that organizations often fail to reward the people who prevent failures. Most also agreed that this problem began long before generative AI.",
+    "dissent": "Many doubted that one week of outages proves anything about AI. Many also rejected capitalism as the culprit and blamed specific management habits instead.",
+    "contrarian": {
+      "author": "2d8a875f-39a2-4",
+      "text": "Also, some of these \"smart people who give a shit\" have enabled this behaviour because they prefer being the \"irreplaceable SME\" who keep the Turk operating.",
+      "commentId": 50557201,
+      "why": "It notes that some experts who care keep manual work alive because it makes them irreplaceable, which complicates the article's heroes."
+    }
+  },
+  "digestedAt": "2026-12-02T12:19:41.000Z"
+}

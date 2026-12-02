@@ -1,0 +1,62 @@
+{
+  "hnId": 50537290,
+  "title": "Web Browser Engineering (2021)",
+  "url": "https://browser.engineering/",
+  "domain": "browser.engineering",
+  "kind": "article",
+  "author": "ibobev",
+  "postedAt": "2026-11-17T20:01:35.000Z",
+  "points": 203,
+  "commentCount": 29,
+  "readingMinutes": 1,
+  "tldr": "Web Browser Engineering is a free online book by Pavel Panchekha and Chris Harrelson. It explains how web browsers work. The reader builds a basic but complete browser in a couple thousand lines of Python. The book covers networking, HTML and CSS, JavaScript, security, GPU compositing and accessibility.",
+  "article": {
+    "keyPoints": [
+      "The book teaches how browsers work by having the reader build one, from networking to JavaScript, in a couple thousand lines of Python.",
+      "Part 1 downloads pages over HTTP, draws to a window canvas, and formats text with word wrapping and line spacing.",
+      "Part 2 builds an HTML tree from imperfect markup, lays out inline and block content, applies CSS, and handles links and browser chrome.",
+      "Part 3 adds form submission, a small web server, scripts that change the DOM and react to events, and cookies with XSS and CSRF defenses.",
+      "Part 4 covers modern browser work: visual effects, the event loop and threads, GPU animation, the accessibility tree, iframes, and invalidation to reuse earlier computation."
+    ],
+    "whyItMatters": "Read the full book if you want a working mental model of the rendering pipeline. Each chapter has the code and explains the design choices behind it. A table of contents cannot give you that."
+  },
+  "articleNote": "Landing page; key points describe the book's chapters as the table of contents presents them.",
+  "comments": {
+    "overview": "The thread is small and mostly warm, with readers thanking the authors and one author, pavpanchekha, answering questions. The one real argument came from a single line in the appendix. It says WebAssembly may one day be co-equal to JavaScript, and commenters disputed what WebAssembly is for.",
+    "themes": [
+      {
+        "title": "What WebAssembly is for",
+        "synthesis": "One commenter stopped reading at the appendix line about WebAssembly. In that commenter's view, WebAssembly is a compatibility layer for fast code paths, and its limited API access is deliberate. The author answered that the line only lists what the book leaves out and makes no prediction. Others argued the opposite way, that direct DOM access from WebAssembly would let whole sites run in Rust or C without a JavaScript bridge. A sarcastic reply compared WebAssembly-only front ends to Java applets and Flash.",
+        "quotes": [
+          { "author": "sublinear", "text": "This is not the point of wasm at all. Wasm is there as a compatibility layer and for squeezing extra performance out of critical sections of code. The decisions to restrict its API access are very sensible.", "commentId": 50537899 },
+          { "author": "tancop", "text": "Right now the only options are use canvas and draw everything from scratch, or have a JS layer that transfers messages between the code and browser. You have to choose bloated size and zero accessibility, or pure overhead from copying data back and forth.", "commentId": 50549593 }
+        ]
+      },
+      {
+        "title": "Readers who worked through the book",
+        "synthesis": "Several readers thanked the authors and said they had bought or finished the book. One reader said it started a move toward a career in browser work. Another said the book made clear why people call browsers more complex than operating systems. The author added that he and Chris Harrelson wrote it from 2019 to late 2024, before AI writing tools existed.",
+        "quotes": [
+          { "author": "callc", "text": "It's started me on a fun journey (and hopefully career change soon) into working on really hard problems in browsers.", "commentId": 50539097 },
+          { "author": "pavpanchekha", "text": "Chris and I wrote the book starting in 2019, and the book was largely done in late 2024, with publication in 2025. In case folks are wondering, literally none of it was AI-written, because the AIs didn't exist yet!", "commentId": 50537943 }
+        ]
+      },
+      {
+        "title": "Building a browser in C",
+        "synthesis": "One commenter is writing a browser from scratch as about 30 C libraries with roughly 780K lines so far. A reply warned that a browser runs untrusted code and must be among the most hardened software there is. That reply listed the move away from C and C++ in Servo, Ladybird, WebKit and Chrome.",
+        "quotes": [
+          { "author": "coreyp_1", "text": "So far (all C libraries), I can read multiple image formats, parse HTML/XML and CSS, rasterize text and just about anything that can be required by CSS or SVG.", "commentId": 50539181 },
+          { "author": "socalgal2", "text": "A browser needs to be one of the most hardened pieces of software there is since it runs untrusted code. All the browser makers are trying to figure out ways out of their C++ legacy use-after-free exploit hell.", "commentId": 50543522 }
+        ]
+      }
+    ],
+    "consensus": "Most commenters see the book as a valuable and well-made way to learn how browsers work, and several have bought or finished it.",
+    "dissent": "One reader distrusted the whole book because of its single remark about WebAssembly. Other commenters, and the author, said the remark was neutral and appears only in the appendix.",
+    "contrarian": {
+      "author": "tancop",
+      "text": "Direct DOM access would make it possible to build full sites in Rust or C. There is no real security tradeoff and very little complexity (expose an existing API to an existing runtime).",
+      "commentId": 50549593,
+      "why": "It argues the restriction on WebAssembly is a choice with real costs, not an obvious design truth, and names those costs."
+    }
+  },
+  "digestedAt": "2026-12-02T12:19:43.000Z"
+}

@@ -1,0 +1,113 @@
+{
+  "hnId": 50515151,
+  "title": "Squircles",
+  "url": "https://linebender.org/wiki/curves/squircle/",
+  "domain": "linebender.org",
+  "kind": "article",
+  "author": "raphlinus",
+  "postedAt": "2026-11-16T07:55:10.000Z",
+  "points": 232,
+  "commentCount": 58,
+  "readingMinutes": 6,
+  "tldr": "A squircle is a shape between a square and a circle, with no single formula. This Linebender wiki page compares the main squircle curves by smoothness and by one shared measure, the gauge. Only the clothoid and the superellipse have the G2 continuity that looks smooth. CSS now has a superellipse corner-shape property that can come close to Apple's icon shape.",
+  "article": {
+    "keyPoints": [
+      "The superellipse, |x|^n + |y|^n = 1, is the best-known squircle. It is a circle at n = 2 and approaches a square as n grows.",
+      "The article proposes one measure to compare all squircles, the gauge: the x coordinate of the quadrant midpoint, which is 0.5^(1/n) for a superellipse.",
+      "Apple's iOS 7 icon is a flat-sided squircle, not an exponent-5 superellipse. Its flaws are a stray straight segment and a lack of symmetry.",
+      "Figma's widely copied version uses three Bézier segments per quadrant and has curvature jumps where they meet the middle arc.",
+      "The CSS corner-shape property now specifies true superellipse corners, and Chromium draws them with a closed-form two-Bézier approximation.",
+      "A superellipse of exponent 3 with a matching flat side is close to Apple's shape; in CSS that is corner-shape: superellipse(1.585) with border-radius: 46.2%."
+    ],
+    "whyItMatters": "Read the original if you draw UI shapes or icons. It has an interactive tester to compare the variants, curvature plots, and links to every open-source Figma squircle port."
+  },
+  "comments": {
+    "overview": "A friendly, curious thread. A simple question, \"what is the difference from a rounded rectangle?\", drew the best answers, which moved from curvature math to railway track design. The rest split on taste, and many commenters dislike squircle icons whatever the math says.",
+    "themes": [
+      {
+        "title": "How a squircle differs from a rounded rectangle",
+        "synthesis": "Commenters agreed that the difference is curvature. A rounded rectangle jumps from zero curvature on the straight side to a fixed radius at the corner, and a squircle changes curvature gradually. Some called this G1 versus G2 continuity. The article's author said a rounded rectangle has a clear definition, straight lines joined to quarter circles, unlike the squircle.",
+        "quotes": [
+          {
+            "author": "alanbernstein",
+            "text": "On a rounded rectangle, the shape of the corner is continuous, but the curvature is not - it jumps from 0 to R. Rounded rectangles look fine, but if you're attuned to it, this subtle discontinuity can look just a little bit off.",
+            "commentId": 50523249
+          },
+          {
+            "author": "raphlinus",
+            "text": "I think a rounded rectangle is defined as 4 straight line segments joined with G1 continuity to quarter circle arcs. I'm unaware of any other definition.",
+            "commentId": 50523868
+          }
+        ]
+      },
+      {
+        "title": "Transition curves in roads, railways and physical objects",
+        "synthesis": "Several commenters tied squircles to engineering. Highways and railways use clothoid transition curves so that drivers and train parts feel no sudden jerk. Railways often approximate the clothoid with a cubic parabola, which is easier to compute. One commenter said the eye notices the same jumps in curvature on a screen.",
+        "quotes": [
+          {
+            "author": "Sharlin",
+            "text": "So transition curves are used that smoothly vary the curvature from zero to that of the circular segment and back to zero again. The typical transition curve in engineering is called a clothoid, which is one of the squircle types mentioned in the article.",
+            "commentId": 50524481
+          },
+          {
+            "author": "srean",
+            "text": "What is not so well known is that Markov (of Markov chains) worked on the problem of optimal curves for joining straight railway tracks constrained by steering dynamics of trains.",
+            "commentId": 50528219
+          }
+        ]
+      },
+      {
+        "title": "Many people dislike squircle icons",
+        "synthesis": "A loud group finds squircles ugly or uncanny, and some dislike rounded corners of any kind. One commenter wants back the era when each app icon had its own outline. A smaller group said squircles fix the harsh joins of plain rounded rectangles. One commenter thought the Apple shape was the least attractive option in the article's tester.",
+        "quotes": [
+          {
+            "author": "flowerlad",
+            "text": "Personally, I prefer regular old round rectangles. Squircles are ugly.",
+            "commentId": 50522429
+          },
+          {
+            "author": "apt-apt-apt-apt",
+            "text": "I find rounded rects to be jarring in their harsh edges, while squircles fix that.",
+            "commentId": 50524298
+          }
+        ]
+      },
+      {
+        "title": "Why Apple uses the shape",
+        "synthesis": "One commenter argued that Apple's squircle comes from its hardware design, where smooth G2 and G3 surfaces give better highlights and grip. Another commenter extracted Apple's Bézier points from a rounded rectangle path and found that Figma's version does not match. Another noted that Apple holds a design patent on its rounded corner style.",
+        "quotes": [
+          {
+            "author": "fiatpandas",
+            "text": "IMO it's more a nod to the importance of G2/G3 curvature and Class-A surfaces in Apple's industrial design and CNC process. Objects that are nicer to hold, with much more visually pleasing highlights, and arguably more efficient use of machine time.",
+            "commentId": 50524493
+          },
+          {
+            "author": "viktorcode",
+            "text": "One interesting detail I noticed: in Apple's squircles the rounded corners are slightly pushing outwards from the flatness of a side.",
+            "commentId": 50530055
+          }
+        ]
+      },
+      {
+        "title": "CSS corner-shape in practice",
+        "synthesis": "One commenter said corner-shape worked only in Chrome. Others replied that it is in Firefox nightly, the Safari tech preview and the Safari 27.3 beta. One blogger who switched found that superellipse corners look sharper at the same border-radius. That blogger needed about 1.84 times the radius for the same look.",
+        "quotes": [
+          {
+            "author": "SeraphicQAQ",
+            "text": "Turns out, keeping the same border-radius actually makes the corners look sharper because superellipses hug the edges more closely. I ended up bumping the radius up by about 1.84x to make it look the same as before.",
+            "commentId": 50597658
+          }
+        ]
+      }
+    ],
+    "consensus": "A squircle differs from a rounded rectangle in its curvature. The curvature changes gradually instead of jumping at the corner, and roads and railways use the same idea.",
+    "dissent": "Many commenters reject squircles on taste. They find them ugly or uncanny, or they dislike rounded corners of any kind.",
+    "contrarian": {
+      "author": "pampas",
+      "text": "I want to go back to the good old days where every icon could have it's own distinctive shape which makes that one app much easier to find. The human brain is great at quickly recognizing shapes and angles so why throw it away.",
+      "commentId": 50523642,
+      "why": "It judges squircle icons on how fast people find an app, which the curvature debate never measures."
+    }
+  },
+  "digestedAt": "2026-12-02T12:19:30.000Z"
+}

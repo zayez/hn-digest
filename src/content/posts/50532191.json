@@ -1,0 +1,113 @@
+{
+  "hnId": 50532191,
+  "title": "What is the best harness for each model?",
+  "url": "https://runta.com/blog/introducing-frontierharness-eval-v1-1/",
+  "domain": "runta.com",
+  "kind": "article",
+  "author": "Edward40",
+  "postedAt": "2026-11-17T14:53:43.000Z",
+  "points": 424,
+  "commentCount": 135,
+  "readingMinutes": 11,
+  "tldr": "Runta ran 22 coding-agent harnesses with 5 open models on 62 terminal tasks, for 27,280 runs in total. Each model had a different best-value harness. The model set 93% of the cost variation. Most of the spend, 64.5%, went to runs that failed.",
+  "article": {
+    "keyPoints": [
+      "The test ran each of 22 harness configurations with five open models on Baseten, at default settings and maximum reasoning effort.",
+      "Each model had a different best-value harness, for example Codex CLI with GLM-5.3 and Alma with Kimi-K3.",
+      "Codex CLI was the cheapest harness per task with GLM-5.3 and 16th of 22 with Kimi-K3.",
+      "The model explained 92.8% of the cost variance. With the model fixed, the most expensive harness cost 1.8 to 5.0 times as much per task as the cheapest.",
+      "A higher cost did not buy a higher pass rate. Steps per pass predicted cost per pass, because every step sends the whole context again.",
+      "Failed runs took 64.5% of the spend. About three in four failed runs ended with a confident final answer, not at the time limit."
+    ],
+    "whyItMatters": "Read the original if you choose or build a harness for open models. It has the per-model charts, the cost rank of each harness, and the cache and step data that the summary only names. The numbers cover open models on one provider, so they may not hold for Claude or GPT."
+  },
+  "comments": {
+    "overview": "The thread was skeptical of the benchmark and of the people who posted it. Many commenters questioned the task selection, the editorialized original title and the promotional history of the submitter. The largest subthread left the benchmark and argued about how much freedom to give a coding agent.",
+    "themes": [
+      {
+        "title": "Doubts about the method and the messenger",
+        "synthesis": "Commenters asked why the eval used 17 Terminal-Bench 4 tasks and 45 Terminal-Bench 2.1 tasks, and how they were picked. The Runta replies said the mix covered every domain and kept costs down. Critics called the steps finding nearly circular, since steps drive token use, and doubted the results would hold on a second sample. Moderators flagged replies from the Runta accounts as AI-generated text, and one commenter flagged the post as self-promotion.",
+        "quotes": [
+          {
+            "author": "seizethecheese",
+            "text": "A serious effort here would use a specific set of terminal bench questions. Instead these look like cherry picked questions. How were they picked and why?",
+            "commentId": 50534140
+          },
+          {
+            "author": "Majromax",
+            "text": "Saying that 'steps per pass' explains cost seems nearly tautological.  Run costs are proportional to the number of tokens produced, and the number of tokens is strongly correlated to the number of steps.",
+            "commentId": 50533354
+          }
+        ]
+      },
+      {
+        "title": "Short leash or let it cook",
+        "synthesis": "One commenter asked whether close supervision of an agent wastes what it could do alone. Others said the answer depends on how long the code must live, because unsupervised agents produce tangled code that gets slower to change. One commenter applied Conway's law and said a free agent builds a monolith unless the prompt defines clear interfaces. Another said agents copy patterns already in the repo, so the codebase itself can steer them.",
+        "quotes": [
+          {
+            "author": "dcss_gardener",
+            "text": "If you put an empty docs/ dir in your repo agents will put documentation there without being told. If you put one inline test, they'll write every test inline.",
+            "commentId": 50536011
+          },
+          {
+            "author": "embedding-shape",
+            "text": "Are you planning to maintain the produced code for more than a year? No, then wave away. But if you're expecting others to depend on it, and you want to be able to continue evolving what it is, then a tight leash and full understanding of how it actually works, is very much needed",
+            "commentId": 50533575
+          }
+        ]
+      },
+      {
+        "title": "How much the harness matters",
+        "synthesis": "Some users said the harness barely changes results, since most harnesses are a simple loop around model calls. Others said a small custom harness with few tools and a budget beats the mainstream ones on their own tasks. Several pointed to Pi as a good base to customize. Commenters also noted that labs now train models on many harnesses, and that one prompt line can change how a model behaves in a given harness.",
+        "quotes": [
+          {
+            "author": "cpeth",
+            "text": "As someone who regularly uses Claude Opus 5.5 from Claude Code and from Copilot, I would say harness barely matters in terms overall performance and behavior. Opus is nearly identical in both harness.",
+            "commentId": 50537810
+          },
+          {
+            "author": "xyzzy_plugh",
+            "text": "This bespoke, specialized harness absolutely smokes any other mainstream harness for these tasks. Significantly faster, cheaper, more correct.",
+            "commentId": 50535332
+          }
+        ]
+      },
+      {
+        "title": "Passing tests is not real work",
+        "synthesis": "Several commenters said single tasks with a pass or fail verifier do not measure project work. That work includes steering, code review and memory across days. One commenter tested models on a real pull request and found that none produced an acceptable result. Others asked for frontier closed models, subagent-heavy workflows and non-coding harnesses.",
+        "quotes": [
+          {
+            "author": "visarga",
+            "text": "This pretended equivalence is like claiming good LeetCode score means good engineering.",
+            "commentId": 50542074
+          },
+          {
+            "author": "bisonbear",
+            "text": "agents can write dumb code that passes tests, and write smart code that fails tests",
+            "commentId": 50534120
+          }
+        ]
+      },
+      {
+        "title": "Failed runs are expected",
+        "synthesis": "Many commenters found the 64% spend on failed runs unsurprising. They said human developers also fail often and build several prototypes before one works. Others said a passing run stops early, so failures will always consume more tokens.",
+        "quotes": [
+          {
+            "author": "SAI_Peregrinus",
+            "text": "When a task passes all tests, it's done. More tokens should be spent on failing runs, because most runs where tokens are used should fail.",
+            "commentId": 50535508
+          }
+        ]
+      }
+    ],
+    "consensus": "Most commenters agreed the benchmark is too narrow to choose a harness by. It covers 62 tasks, open models only and default settings, and no human steering.",
+    "dissent": "A minority found the work useful and wanted more runs of the same kind. Some users also said a custom harness matters a great deal, against those who said harnesses barely matter.",
+    "contrarian": {
+      "author": "seizethecheese",
+      "text": "The upshot: there's not a lot of harness x model interactions. OpenAI models do seem to have a preference.",
+      "commentId": 50533954,
+      "why": "This commenter tested the article's main claim with 927k agent runs of their own and found little support for it."
+    }
+  },
+  "digestedAt": "2026-12-02T12:19:37.000Z"
+}
