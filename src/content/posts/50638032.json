@@ -1,0 +1,112 @@
+{
+  "hnId": 50638032,
+  "title": "Button Sounds – collection of professionally-recorded button clicks and presses",
+  "url": "https://buttons.joshwcomeau.com/",
+  "domain": "buttons.joshwcomeau.com",
+  "kind": "article",
+  "author": "gaurang_tandon",
+  "postedAt": "2026-11-25T03:23:07.000Z",
+  "points": 918,
+  "commentCount": 138,
+  "readingMinutes": 5,
+  "tldr": "Josh Comeau released Button Sounds, a free library of more than 50 recorded button clicks for web interfaces. Each sound has several recorded samples. The library plays a random one on every press and release. He argues this variation makes repeated clicks sound real instead of monotonous.",
+  "article": {
+    "keyPoints": [
+      "Most sound effects are one-shots, a single recording of the sound. Comeau says a one-shot played on every click soon sounds monotonous and artificial, because real buttons never sound the same twice.",
+      "He recorded buttons, keyboards and mice around his home. Each of the 50+ sounds keeps at least 8 samples, 4 for the press and 4 for the release. Some sounds have up to 16.",
+      "The NPM package `button-sounds` adds about 3 kB gzipped to a bundle. It loads Howler, a 10 kB audio library, asynchronously. By default it fetches only the selected sounds from the JSDelivr CDN.",
+      "The high-level `wireUp` function preloads the audio and attaches pointer handlers. It also makes the release sound fire correctly wherever the cursor ends up. A lower-level API exposes `load`, `press` and `release` for custom triggers.",
+      "Options add random pitch variation and a lo-fi bitcrusher with set bit depth and downsampling, for NES-style sounds. React hooks wrap both the high-level and the low-level API."
+    ],
+    "whyItMatters": "Front-end developers who want tactile sound in a UI should open the site to hear the samples, since a summary cannot reproduce them. The GitHub docs cover self-hosting and the raw audio files."
+  },
+  "comments": {
+    "overview": "The thread was warm toward Comeau and his work. The longest discussion left the library and turned to sound as product feedback, mostly car doors and turn signals. The main complaint was the demo site itself, which overheated laptops and flickered in Safari.",
+    "themes": [
+      {
+        "title": "Sound as feedback and brand",
+        "synthesis": "A long side thread described carmakers who test the sound of every door and handle as a mark of quality. Commenters traded stories of satisfying Golf and Mercedes doors and cheap-sounding Audi handles. One commenter argued that sound tells people about their environment, so interfaces should give it back. Others blamed silent VW door locks and touch controls on cost-cutting that ignores known usability research.",
+        "quotes": [
+          {
+            "author": "talkingtab",
+            "text": "My conjecture is that we drastically underestimate the importance of using \"sensory complete\" interfaces.",
+            "commentId": 50643313
+          },
+          {
+            "author": "onli",
+            "text": "A few years later VW went all-in on touch controls - despite people hating them, despite there being court decisions in Germany about which controls can't be used while driving when they are touch controls",
+            "commentId": 50641462
+          }
+        ]
+      },
+      {
+        "title": "The demo site is too heavy",
+        "synthesis": "Many readers said the page used half their CPU, spun up fans and lagged on phones. Several called the result ironic for a project about the feel of a UI. One commenter blamed large CSS blur effects for the CRT look, which have no fallback without GPU acceleration. Comeau said the Safari flicker comes from a bug in the Safari 27.3 beta. Others pointed to the GitHub repo as a way to get the sounds without the site.",
+        "quotes": [
+          {
+            "author": "jllyhill",
+            "text": "It is ironic that the page is dedicated to the fine tuning of user experience and the main button is lagging almost half a second after a press.",
+            "commentId": 50641211
+          },
+          {
+            "author": "beatbrokedown",
+            "text": "If your browser is not GPU accelerated it will be horrifically slow and laggy and there is no fallback.",
+            "commentId": 50646617
+          }
+        ]
+      },
+      {
+        "title": "Recording craft: pitch and stereo",
+        "synthesis": "Audio-minded commenters praised the multi-sample idea but faulted the pitch shifts between samples. A button's fundamental pitch comes from its size, they said, so only the noisy parts of the sound should vary. Sampled instruments already solve this with round-robin playback of natural takes. A film sound engineer added that mono suits such sources better than stereo, and that room and mic position matter more than gear.",
+        "quotes": [
+          {
+            "author": "hunter2_",
+            "text": "Many aspects of the sound would change based on things like how quickly the button is pushed or how much dampening the finger pushing it imparts, but *the fundamental pitch* is not one of them.",
+            "commentId": 50639450
+          },
+          {
+            "author": "geraldmcboing",
+            "text": "Repitching is not an option for round robin variation, as the ear is very sensitive to pitch change.",
+            "commentId": 50683076
+          }
+        ]
+      },
+      {
+        "title": "iOS blocks web audio",
+        "synthesis": "The site tells iOS users to try a desktop, and commenters offered fixes. Turning off silent mode works. A developer can also set `navigator.audioSession.type` to playback, or play a silent clip on a first tap. Some users want web audio to obey the silent switch. Others say the switch should only mute the ringer. One commenter noted that the unmute trick defeats the purpose of the restriction.",
+        "quotes": [
+          {
+            "author": "hn-aarvin",
+            "text": "FYI, setting `navigator.audioSession.type` to `\"playback\"` will allow the sounds to play on iOS even when silent mode is on.",
+            "commentId": 50638749
+          },
+          {
+            "author": "josephg",
+            "text": "After a lot of trial and error, I've taken to putting a button on any page I make that uses audio with the label \"Click here to unmute\". Have it play a silent audio clip when it's pressed.",
+            "commentId": 50638727
+          }
+        ]
+      },
+      {
+        "title": "Reuse under the MIT license",
+        "synthesis": "Because the audio is MIT-licensed, people built on it within days. One commenter made Mechvibes keyboard packs, and another made a typing ASMR player. A commenter objected to shipping sounds as an NPM package. Comeau replied that the repo also documents how to download the raw files.",
+        "quotes": [
+          {
+            "author": "DimitriBouriez",
+            "text": "I made Mechvibes sound packs (the app that plays keyboard sounds when you type) from these, since the audio is under MIT",
+            "commentId": 50641271
+          }
+        ]
+      }
+    ],
+    "consensus": "Most commenters liked the sounds and the random-sample approach, and many praised Comeau's past work. They agreed that physical feedback such as a click makes an interface feel better made.",
+    "dissent": "The main pushback was the site's performance, which some readers called unusable. A few called it LLM-made, and others answered that the repo and Comeau's record show otherwise. A smaller group questioned the pitch shifts and the stereo recordings.",
+    "contrarian": {
+      "author": "awesome_dude",
+      "text": "The counter point is that the original cause of the sound trained people to use its existence, so when it was no longer organically produced car makers had to artificially generate it to placate people used to it.",
+      "commentId": 50646058,
+      "why": "It treats the turn-signal click as a learned habit, not a need, and points out that deaf drivers manage without it."
+    }
+  },
+  "digestedAt": "2026-12-08T12:56:13.000Z"
+}

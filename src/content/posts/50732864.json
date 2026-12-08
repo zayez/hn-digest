@@ -1,0 +1,118 @@
+{
+  "hnId": 50732864,
+  "title": "The end of freelance web development",
+  "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+  "domain": "marcarea.com",
+  "kind": "article",
+  "author": "vishnugupta",
+  "postedAt": "2026-12-02T18:00:41.000Z",
+  "points": 632,
+  "commentCount": 530,
+  "readingMinutes": 3,
+  "tldr": "A web developer who has freelanced for 17 years says he will probably close his business. He argues that clients now get better results from cheap AI tokens than from hiring him. He calls work with coding agents micromanagement, because a human must still read every line. He also says he has rarely had more fun building things.",
+  "article": {
+    "keyPoints": [
+      "The author says freelance web development stopped being viable within a few months.",
+      "He argues that a customer now gets better results from a few AI tokens, at a fraction of his price.",
+      "In his view the job is now managing coding agents, and that management is really micromanagement.",
+      "He says a developer must read everything an LLM writes, so the work feels like one endless code review.",
+      "He describes personal projects built with Claude Code in days, such as two macOS dictionaries, one reverse-engineered from an old PowerPC app.",
+      "He ends unsure of his career but says he has rarely enjoyed building things this much."
+    ],
+    "whyItMatters": "The post is three minutes long and mostly personal. Developers curious about LLM side projects get the most from it. The dictionary and subtitle sections name the exact tools used. Readers who want evidence about the freelance market will find only the author's own case."
+  },
+  "comments": {
+    "overview": "The thread is large and mostly disagrees with the headline, though it stays sympathetic to the author. Freelancers traded opposite field reports: some have no gigs left, others have never been busier. The core argument was whether clients ever paid for code, or for someone else to own the problem.",
+    "themes": [
+      {
+        "title": "Clients pay for responsibility, not code",
+        "synthesis": "The largest camp says small businesses never wanted to build sites, even when Wix and WordPress made it easy. They pay to hand off hosting, upkeep and blame. Long side threads compared this to plumbing, haircuts and restaurants. Critics answered that the analogy fails once the tool does the work almost for free, and that it waves away real lost income.",
+        "quotes": [
+          {
+            "author": "joshstrange",
+            "text": "I maintain that many of us are paid to do what we do as a way of making it someone else's responsibility. We are paid to care so someone else doesn't have to.",
+            "commentId": 50733966
+          },
+          {
+            "author": "mikeleeorg",
+            "text": "It's not enough to vibe-code a site or app in Codex or Claude. There's still hosting, deployment, maintenance, security, integration with 3rd-party services, etc that non-technical business owners don't have time or energy to deal with.",
+            "commentId": 50735051
+          }
+        ]
+      },
+      {
+        "title": "The work survives, the rates do not",
+        "synthesis": "Many who agreed that demand will remain still expect the money to drain out. Clients know freelancers use AI and refuse to pay old hourly rates for work they think Claude did in an hour. AI also raises the supply of cheap providers, so prices fall as they did for translators. A few blamed budget cuts and the wider economy more than AI.",
+        "quotes": [
+          {
+            "author": "ElProlactin",
+            "text": "Yes, there are concerns about code quality but the reality is that very, very few people are going to pay $2,000 (say $200/hour for 10 hours) for something that they know Claude could have knocked out in an hour.",
+            "commentId": 50737687
+          },
+          {
+            "author": "insane_dreamer",
+            "text": "the fact that it takes you 10x as fast to create a website doesn't mean that your client base increases 10x, and it puts downward pressure on rates",
+            "commentId": 50739738
+          }
+        ]
+      },
+      {
+        "title": "Owners now build it themselves, and it shows",
+        "synthesis": "Business owners described rebuilding their own stores, booking systems and company sites with Claude. Several said the real choice was AI or no site at all, not AI or a freelancer. Others replied that these sites share one recognizable generic look. They expect that look to read as cheap once everyone uses it.",
+        "quotes": [
+          {
+            "author": "idopmstuff",
+            "text": "That's what I think a lot of the \"you should use a human for this\" arguments miss - the choice on most of the stuff I do with AI isn't AI vs. human, it's AI vs. nothing.",
+            "commentId": 50735120
+          },
+          {
+            "author": "Gormo",
+            "text": "Almost every combination of model, harness, and prompt produces an indistinguishably generic site layout, with the only difference being color palettes and generated copy.",
+            "commentId": 50735053
+          }
+        ]
+      },
+      {
+        "title": "More work for some, cleaning up vibe-coded apps",
+        "synthesis": "A steady stream of freelancers reported more clients than ever. Some take on more projects at once with AI. Others are hired to finish, secure or maintain apps that clients started with AI. Others reported the opposite: platform gigs vanished, and course sales and inbound traffic collapsed.",
+        "quotes": [
+          {
+            "author": "lisenKaci",
+            "text": "Many people start projects themselves and then get lost in the complexity and struggle to finish the last 10% (which often takes the longest). With AI I can take on 4-5 simultaneous projects and still hit all deliverables.",
+            "commentId": 50735006
+          },
+          {
+            "author": "0xpgm",
+            "text": "It's already happening. I see weekly postings for senior engineers to 'take ownership' of code review and security of heavily vibe coded apps.",
+            "commentId": 50740456
+          }
+        ]
+      },
+      {
+        "title": "Do you still need to read every line?",
+        "synthesis": "The author's micromanagement claim split the thread. Several said current models make line-by-line review a waste of time, at least for web apps, and some stopped reading the post at that line. Others described frontier models that over-engineered a refactor, or hardware code that still breaks. A few pointed out a contradiction: agents cannot be both good enough to replace him and too error-prone to trust.",
+        "quotes": [
+          {
+            "author": "hannesfostie",
+            "text": "The way I see it agents mostly get things wrong on a fairly high level, misinterpreting a requirement or missing an edge case. But when is the last time you had to look at a particular method and go \"whoa this has a bug in it\"?",
+            "commentId": 50743474
+          },
+          {
+            "author": "KronisLV",
+            "text": "They both introduced unnecessary resiliency patterns and additional PostgreSQL tables that weren’t asked for, increased the DB writes like 3x as well and overall the process latency in the local load test harness jumped like 5x.",
+            "commentId": 50739073
+          }
+        ]
+      }
+    ],
+    "consensus": "The low end of the market is gone. Simple brochure sites and template setups no longer pay. Work that involves strategy, integrations, upkeep or owning the result still has buyers.",
+    "dissent": "A sizable minority says the decline is real and wider than the low end. They point to empty freelance platforms, lost course income and senior people taking lower rates. Some say \"people pay for service\" ignores how much less they now pay.",
+    "contrarian": {
+      "author": "humblefly",
+      "text": "Similarly, if you were a freelance web designer, maybe your addressable market was 100 companies, and 80 of these would choose templates, but that still left you with enough one-off projects to pay your bills. Now, that's going away.",
+      "commentId": 50734871,
+      "why": "It answers the common claim that site builders already took this market. Losing the last few clients ends a business, even if most clients left long ago."
+    }
+  },
+  "digestedAt": "2026-12-08T12:56:10.000Z"
+}

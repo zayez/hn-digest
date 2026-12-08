@@ -1,0 +1,108 @@
+{
+  "hnId": 50732761,
+  "title": "Subminute CI",
+  "url": "https://engineering.moab.com/posts/subminute-ci/",
+  "domain": "engineering.moab.com",
+  "kind": "article",
+  "author": "tamentis",
+  "postedAt": "2026-12-02T17:54:06.000Z",
+  "points": 171,
+  "commentCount": 76,
+  "readingMinutes": 4,
+  "tldr": "Moab, an ERP vendor, says its median CI time is under one minute on a Python codebase of millions of lines. The old pytest and xdist setup timed out after three hours. The speed comes from parallelism, caching, fast runners and removing waste. Moab still runs every unit test on every PR.",
+  "article": {
+    "keyPoints": [
+      "Moab replayed its original pytest and xdist setup on GitHub Actions, and the run timed out after three hours.",
+      "The team treats CI time as a proxy for engineering culture, because one engineer can slow everyone down with a few slow tests.",
+      "The test process initializes the app, freezes it, and forks one copy per vCPU in the runner pool.",
+      "Tests are spread across runners using execution times from earlier runs.",
+      "A persistent disk on each runner holds a git mirror and the Docker data root, which removes most checkout and image build time.",
+      "In Moab's measurements, two 16 vCPU runners started faster than one 32 vCPU runner."
+    ],
+    "whyItMatters": "Python teams with slow test suites get a concrete checklist. It includes lazy imports, skipped garbage collection, deferred Pydantic compilation and FactoryBoy flushes instead of commits. The post gives no test count, CPU totals or monthly cost, so you cannot judge the price of the speed."
+  },
+  "comments": {
+    "overview": "The thread was friendly and practical. Few people disputed the techniques. Most comments compared other stacks, argued about what makes tests slow, and questioned the median as the headline number.",
+    "themes": [
+      {
+        "title": "Slow tests are a writing problem",
+        "synthesis": "teiferer said CI is slow mostly because people write end-to-end tests where unit tests would do. shoo defended large random-input runs, having seen graph bugs appear only after 100,000 inputs. shoo suggested running them by hand and keeping the failing cases for CI. teiferer called random inputs a way of giving up on deterministic coverage. jillesvangurp listed rules for parallel tests: no shared fixtures, no cleanup between tests, and fixing every flaky test.",
+        "quotes": [
+          {
+            "author": "shoo",
+            "text": "the broken code may succeed for 10,000 random inputs but only start to fail & give you a clue that the defect exists once you throw 100,000+ inputs at it.",
+            "commentId": 50736618
+          },
+          {
+            "author": "jillesvangurp",
+            "text": "Deal with any flakiness. You want to find the flakiness this exposes. Those are real bugs that you needed to find.",
+            "commentId": 50742063
+          }
+        ]
+      },
+      {
+        "title": "Caching and real build systems",
+        "synthesis": "iveqy warned that CI caches are easy to poison when you cannot trust every change that starts a run. IshKebab called a git-trailer trick janky and said the correct answer is a sandboxed build graph like Bazel or Buck2. uaksom described Rust caching in detail. Tarred Cargo caches grow to hundreds of gigabytes, and sccache helps but still misses. Some crates spend over a minute in the compiler anyway. rockwotj doubted a large Rust codebase could reach a minute without remote caching and selective test runs.",
+        "quotes": [
+          {
+            "author": "uaksom",
+            "text": "Naive attempts like tar+gzipping the Cargo registry and workspace target folders (which the popular GHA rust-cache action does) will only lead to misery as your caches bloat to tens or even hundreds of gigabytes, which need to be downloaded and uploaded in full in every run.",
+            "commentId": 50738626
+          },
+          {
+            "author": "IshKebab",
+            "text": "The way it should really work is you have an accurate build graph with sandboxing and cache the results. Basically Bazel, Buck2, etc.",
+            "commentId": 50736021
+          }
+        ]
+      },
+      {
+        "title": "Hardware and cost",
+        "synthesis": "bobjordan runs 75,000 pytest tests on a ten-year-old 22-core Xeon workstation because cloud VMs of that size cost too much. alexgandy did the same with a mini PC. tamentis, the submitter, said the goal is to reach the point where you can add cores to the problem. K3UL noted that GitHub bills the first minute in full, and guhidalg answered that developer time is not free. Several vendors promoted runner and CI-analysis products.",
+        "quotes": [
+          {
+            "author": "bobjordan",
+            "text": "Paying for a VM with similar compute is priced nuts right now while this system can be built for hundreds of dollars.",
+            "commentId": 50734424
+          },
+          {
+            "author": "tamentis",
+            "text": "You need to get to a place where you can throw money at it and add more cores to the problem.",
+            "commentId": 50746052
+          }
+        ]
+      },
+      {
+        "title": "Is the median the right number?",
+        "synthesis": "Kinrany asked why the post reports the median. jayyhk, a post author, said it is the P50 of the time for all required checks, and that P90 and P95 are usually the same. sbysb suspected the median was picked because it fits a catchy title. anon7000 said run times vary a lot in a monorepo that only tests affected projects. Moab avoids that case because it runs every unit test.",
+        "quotes": [
+          {
+            "author": "jayyhk",
+            "text": "P50 is a good metric, because CI time varies little between runs. In practice, P50, P90, and P95 often end up being the same.",
+            "commentId": 50735599
+          }
+        ]
+      },
+      {
+        "title": "Agents as the source of tests and load",
+        "synthesis": "joe-esquibel limits how fast new coding agents start by watching his CI backlog. colek42 and philipp-gayret want agents to run and attest their own checks, so no separate CI pipeline is needed. falcor84 did not see what AI changes, since human tests also need review. yunyu answered that models write many low-value tests that copy implementation details.",
+        "quotes": [
+          {
+            "author": "yunyu",
+            "text": "I think human programmers are more judicious about the tests they write, vs models that have been PTSDed into writing a bunch of low-value checks that basically duplicate implementation details.",
+            "commentId": 50733306
+          }
+        ]
+      }
+    ],
+    "consensus": "Fast CI pays off, and others reported similar cuts, such as 11 minutes to 70 seconds. Most agreed the hard part is keeping CI fast as the test suite grows.",
+    "dissent": "Some readers said a one-minute median is easier in Python than in compiled languages like Rust or in iOS builds. Others said the post hides cost and test counts.",
+    "contrarian": {
+      "author": "teiferer",
+      "text": "In my experience, a major reason for CI slowness is that people are just terrible at writing tests. End-to-end style tests that could just be super fast unit tests.",
+      "commentId": 50734324,
+      "why": "The post speeds up a fixed test suite with infrastructure, and teiferer asks whether many of those tests should exist in their current form."
+    }
+  },
+  "digestedAt": "2026-12-08T12:56:11.000Z"
+}

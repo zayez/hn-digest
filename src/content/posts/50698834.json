@@ -1,0 +1,118 @@
+{
+  "hnId": 50698834,
+  "title": "Roc version 0.1.0, eight years in the making",
+  "url": "https://rtfeldman.com/roc-0.1.0",
+  "domain": "rtfeldman.com",
+  "kind": "article",
+  "author": "DrDeadCrash",
+  "postedAt": "2026-11-30T12:15:41.000Z",
+  "points": 487,
+  "commentCount": 134,
+  "readingMinutes": 30,
+  "tldr": "Roc, a functional language inspired by Elm, has shipped its first numbered release after eight years. Community benchmarks put Roc code within a few percent of Rust and C on several workloads. Type checks on real code bases of up to 66,000 lines finish in under one second. It runs on a new compiler, rewritten from scratch in Zig and finished in 2026.",
+  "article": {
+    "keyPoints": [
+      "Richard Feldman started Roc in 2018 to bring an Elm-like experience to many more kinds of programs.",
+      "An architectural problem forced a full compiler rewrite in 2025, and the new compiler is written in Zig.",
+      "A pure-Roc DEFLATE library had a median slowdown of 2.6% to 8.9% against C's libdeflate across 144 benchmarks.",
+      "A Roc Redis client reached 91% to 96% of the Rust client's throughput.",
+      "The roux web server, built on a Zig server, beat Rust's axum on four of six throughput tests.",
+      "Cold type checks of real code bases took 874 ms or less, and warm checks often took under 20 ms."
+    ],
+    "whyItMatters": "Read the original for the full benchmark charts and the community showcase of about 15 projects. It also lists the less common language features and the 2027 roadmap. Note that the performance numbers come from community projects, not a controlled study."
+  },
+  "comments": {
+    "overview": "The thread was warm toward Roc and full of congratulations. The longest arguments were about whether new languages still matter when LLMs write code, and what Roc's platform concept is for. A smaller, heated branch reopened old complaints about Elm's community and Feldman's part in it.",
+    "themes": [
+      {
+        "title": "Do new languages matter after LLMs?",
+        "synthesis": "Several commenters said LLMs make language design less relevant, and some former enthusiasts said their interest in type systems now feels wasted. Others argued the opposite. They said LLMs lower the cost of trying a new language and work well with strict types and good error messages. One Gleam user reported that AI writes slower but more solid code in such languages. Ashkankiani warned that letting an LLM design a language leaves holes the designer cannot fix.",
+        "quotes": [
+          {
+            "author": "ordinaryradical",
+            "text": "LLMs make adoption much more about developer preferences than familiarity. LLMs can help with the learning curve of new language paradigms.",
+            "commentId": 50701969
+          },
+          {
+            "author": "GortashWasRight",
+            "text": "With the rise of LLMs, it feels like none of that matters anymore, almost as if I poured a chunk of my life into something that lost its value overnight.",
+            "commentId": 50704463
+          }
+        ]
+      },
+      {
+        "title": "What platforms are for",
+        "synthesis": "A long subthread started with a reader who saw platforms as a way to push the hard work into another language. Defenders compared a platform to Node or the browser for JavaScript. They said most Roc users pick an existing platform and never touch its host language. Grayrest gave the deeper reason: Roc code can only perform the effects its platform offers, which allows aggressive inlining and strong design guarantees. The skeptic still worried about trust and about debugging a platform written in an unfamiliar language.",
+        "quotes": [
+          {
+            "author": "ifh-hn",
+            "text": "Platforms just seem to mean using another programming language to do the hard bits. Might as well just use those languages to finish it off.",
+            "commentId": 50706115
+          },
+          {
+            "author": "grayrest",
+            "text": "Roc cannot perform any side effects outside the ones provided by the platform and has no provision for unsafe behavior. This allows for very aggressive inlining at the language level",
+            "commentId": 50706305
+          }
+        ]
+      },
+      {
+        "title": "Effects, async and errors",
+        "synthesis": "Readers probed Roc's design choices. Feldman said effectful functions can be silently nonblocking, as in Go. Roc thus avoids marking functions as async. Others said the docs barely explain how platforms handle deferred results. Some functional programmers wanted full typed algebraic effects instead of a pure versus effectful split. Roc's error handling, which merges propagated errors into one union type, drew praise, and one reply asked how it differs from exceptions.",
+        "quotes": [
+          {
+            "author": "rtfeldman",
+            "text": "Roc's effectful functions can be \"silently nonblocking,\" so they can have the runtime characteristics of async without having to label functions as async (or call them with await).",
+            "commentId": 50700146
+          },
+          {
+            "author": "cptmurphy",
+            "text": "They are not tracked in types. I don't see how you can define a custom effect, you have only pure and not pure functions, how to type a specific side effect?",
+            "commentId": 50700284
+          }
+        ]
+      },
+      {
+        "title": "Elm's history follows Roc",
+        "synthesis": "A reader still upset about Elm asked whether to try Roc. Boxed said Feldman took part in the bans and double standards of Elm's community, and he linked past posts as evidence. Others called the claims unsupported or said Feldman seems a good person. Boxed replied that he has seen no sign that Feldman changed his views. A long-time Elm user said Roc brought back his joy in programming.",
+        "quotes": [
+          {
+            "author": "boxed",
+            "text": "If it's the personality cult, the banning, the gaslighting, and the double standards? Then I would be hesitant about Roc since Feldman was doing a lot of the gaslighting and double standards.",
+            "commentId": 50700576
+          },
+          {
+            "author": "christophilus",
+            "text": "I think Roc is going well, and don’t think Elm’s history should influence anyone’s opinions about Roc.",
+            "commentId": 50702998
+          }
+        ]
+      },
+      {
+        "title": "Roc in real use",
+        "synthesis": "Two developers reported using Roc for paying work. Niclas Åhdén has built billing and business systems for clients for two years. The author of a screenwriting app said plain Roc code runs fast without tuning. Grayrest described a GUI platform that runs on Mac and Android. One tester found the compiler binary is 275 MB, and Feldman said that is almost all LLVM.",
+        "quotes": [
+          {
+            "author": "niclas-ahden",
+            "text": "I've built billing systems, business systems, marketing automation etc. for businesses I'd already worked with for a long time and who trust me to deliver.",
+            "commentId": 50706745
+          },
+          {
+            "author": "oDot",
+            "text": "I basically enforce software design and architecture that allow for speed, and I don't have to worry about finagling the language into running fast.",
+            "commentId": 50699252
+          }
+        ]
+      }
+    ],
+    "consensus": "Most commenters found 0.1.0 a large release for a first version. They liked the combination of fast builds, near-Rust speed and a pure functional style.",
+    "dissent": "Skeptics questioned the platform model, the lack of full algebraic effects and the value of any new language once LLMs write most code. A few would avoid Roc because of Feldman's past role in Elm.",
+    "contrarian": {
+      "author": "grayrest",
+      "text": "Most if not all the examples in the community section of the post are LLM authored. A large part of the reason is because there's been breaking changes most weeks for months.",
+      "commentId": 50703253,
+      "why": "It shows that the showcase also measures how well LLMs write Roc, which matters for anyone judging the ecosystem from it."
+    }
+  },
+  "digestedAt": "2026-12-08T12:56:05.000Z"
+}

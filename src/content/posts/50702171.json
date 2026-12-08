@@ -1,0 +1,113 @@
+{
+  "hnId": 50702171,
+  "title": "A Visual Guide to Agent Harnesses",
+  "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+  "domain": "newsletter.maartengrootendorst.com",
+  "kind": "article",
+  "author": "mariuz",
+  "postedAt": "2026-11-30T16:45:17.000Z",
+  "points": 463,
+  "commentCount": 81,
+  "readingMinutes": 17,
+  "tldr": "Maarten Grootendorst read the source of four open-source agent harnesses: Pi, OpenCode, Hermes and OpenClaw. He argues the harness shapes an agent's output as much as the model does. All four run the same ReAct loop. They differ in compaction, session storage, memory, subagents and chat channels.",
+  "article": {
+    "keyPoints": [
+      "An LLM is stateless and only turns text into text. The harness builds the prompts, runs the tools, stores sessions and enforces guardrails.",
+      "The author's teaching harness, TinyAgent, runs its ReAct loop in fewer than 20 lines of Python. Every harness in the guide still uses this loop.",
+      "Pi has about 100K lines of code and four default tools. It compacts history at 184k tokens and keeps the newest 20k tokens unchanged.",
+      "Pi saves each turn to a JSONL tree, so a user can branch from an earlier turn. It also returns only the last 2,000 lines of a long tool log to the model.",
+      "OpenCode puts an HTTP server and a SQLite session store in front of the loop, so a web client can continue a terminal session. Its Plan Mode only blocks edits to every file except plan.md.",
+      "Hermes and OpenClaw add a personal-assistant layer. Hermes writes new skills after sessions with more than 10 tool calls. OpenClaw wakes every 30 minutes and consolidates daily logs into MEMORY.md each night."
+    ],
+    "whyItMatters": "Read the original for its 30-plus diagrams and the side-by-side tables of system-prompt size, compaction thresholds and memory storage. It pins exact versions, so the numbers stay checkable. It does not cover Claude Code or Codex, and it describes Hermes in one configuration only."
+  },
+  "comments": {
+    "overview": "The thread was friendly to the article and spent most of its energy on Pi. Pi users traded extensions they had asked the agent to build. Others said Pi's extension points break under real pressure and asked why a minimal harness needs 100K lines. Smaller threads asked what a harness even is, and how agents should handle memory that goes stale.",
+    "themes": [
+      {
+        "title": "Pi's self-editing: real power or overstated",
+        "synthesis": "PaulKeeble said Pi's main strength is that the agent can extend Pi itself, because the system prompt points it at docs for skills and extensions. Users gave examples. chriswarbo added a permission gate for every Bash call and swapped the file tools for ones that drive Emacs. Others built a jump-to-last-message button and a voice dictation button just by asking. saagarjha and miki123211 pushed back that Pi bends only at the points it exposes. They named hardcoded find and grep tools, default commands you cannot override, and TUI behavior that screen-reader users cannot change.",
+        "quotes": [
+          {
+            "author": "chriswarbo",
+            "text": "The first thing I did with pi was have it write an extension that asks for permission for each Bash invocation.",
+            "commentId": 50714321
+          },
+          {
+            "author": "saagarjha",
+            "text": "Basically if you push it hard you will constantly run into issues where the interfaces that are provided are clearly not being tested–the core design is quite good but it's not being extended",
+            "commentId": 50712849
+          }
+        ]
+      },
+      {
+        "title": "How a harness should be built",
+        "synthesis": "Several harness authors described the design they want. miki123211 asked for a small, composable harness with no settings, where configuration means asking the LLM to edit the code. He proposed four separate parts, the UI, the model, the tools and a persistent loop with memory. Maverick073 said the article skipped the important part, which is building every piece as a plugin. He also gave a custom harness setup about three months of shelf life before models absorb it.",
+        "quotes": [
+          {
+            "author": "miki123211",
+            "text": "Give me a top-level ~1000loc harness.py that just connects the major components together, letting me replace any of them as I see fit. No settings or configurability whatsoever, configuration just means asking the LLM to edit the harness.",
+            "commentId": 50712747
+          },
+          {
+            "author": "Maverick073",
+            "text": "Every primitive of the harness will evolve over time - will also get eaten up by the llm itself imo.",
+            "commentId": 50713574
+          }
+        ]
+      },
+      {
+        "title": "What a harness is, and whether tuning it matters",
+        "synthesis": "esikich said he never saw the point of harnesses, since Codex ported an old Apple ROM with no setup. Several replies pointed out that Codex is a harness, and that an LLM alone cannot touch files. esikich then narrowed his point to custom harnesses. juraj336 said tuning helps small local models, which still need guidance that frontier models no longer need. dz0707 asked whether ReAct still matters, since tool calls now come built into the model API.",
+        "quotes": [
+          {
+            "author": "PaulKeeble",
+            "text": "An LLM can't do anything other than Text to text through a web interface. The harness connects it to the file system and everything else.",
+            "commentId": 50708479
+          },
+          {
+            "author": "juraj336",
+            "text": "Making these tools, memories etc via these extensible harnesses helps these local llms to perform better by guiding them.",
+            "commentId": 50715999
+          }
+        ]
+      },
+      {
+        "title": "A 100K-line minimal harness",
+        "synthesis": "Readers were surprised that Pi, sold as minimal, has about 100K lines in its core. They noted that much smaller harnesses already include subagents. 1broseidon explained that Pi gives people a core loop to build on, not a full product. In his account, OpenClaw grew on top of that small core. Another commenter's answer was that Pi is vibecoded.",
+        "quotes": [
+          {
+            "author": "slopinthebag",
+            "text": "it lacks basic features like subagents which people have fit into harnesses which are an order of magnitude smaller, so I'm not sure what they're doing over there...",
+            "commentId": 50706033
+          },
+          {
+            "author": "1broseidon",
+            "text": "OpenClaw is built on top of Pi's core, and became the thing it is today because the core was so small so they could just build the giant automated agent framework they built and not have to build a core agent coding system.",
+            "commentId": 50706383
+          }
+        ]
+      },
+      {
+        "title": "Memory that goes stale",
+        "synthesis": "AyishikD asked whether any harness handles outdated facts, after a test agent kept a bus commute that a later message had changed to the metro. PaulKeeble said models anchor on early facts, so he starts a new context when facts change. Another reader asked for selective memory per subagent. Answers were practical. One said a clear directory structure does most of the work, and another shared a maildir-style shared message store between projects.",
+        "quotes": [
+          {
+            "author": "PaulKeeble",
+            "text": "I just assume that if the facts change its time for a new context. I haven't played much with the long running contexts for this reason, the anchoring and tendency to bring up now out of date things just isn't worth it yet.",
+            "commentId": 50716260
+          }
+        ]
+      }
+    ],
+    "consensus": "The harness matters as much as the model, and the article explains it clearly. Many said it reads better than AI-written explainers. Pi is the harness people most like to customize.",
+    "dissent": "Pi's critics said its extensibility stops at the hooks the authors chose, and that 100K lines is not minimal. A smaller group doubted that tuning a harness is worth the effort with frontier models.",
+    "contrarian": {
+      "author": "julesrms",
+      "text": "Everything works great, but over the last year building it, the models grew so capable that those custom plugins I thought I would write just aren't needed. The models just don't need extra tools for specific projects or tasks.",
+      "commentId": 50714947,
+      "why": "While the thread praised extensible harnesses, a harness author found that better models made most custom plugins unnecessary, and kept plugins only to contain code sprawl."
+    }
+  },
+  "digestedAt": "2026-12-08T12:56:11Z"
+}

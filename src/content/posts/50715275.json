@@ -1,0 +1,119 @@
+{
+  "hnId": 50715275,
+  "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+  "url": "https://hugo0.com/micromorts",
+  "domain": "hugo0.com",
+  "kind": "article",
+  "author": "montenegrohugo",
+  "postedAt": "2026-12-01T14:13:59.000Z",
+  "points": 430,
+  "commentCount": 219,
+  "readingMinutes": 3,
+  "tldr": "An interactive page ranks 177 everyday and extreme risks in micromorts. A micromort is a one-in-a-million chance of dying. Each number comes from a quoted primary source and has a 90% range. The yardstick is one day of being an average 30-year-old American, which carries 3.48 micromorts.",
+  "articleNote": "Interactive page with dice rolls and porcelain figurines. The extracted text is the methodology section, so the key points describe the method, not the individual risks.",
+  "article": {
+    "keyPoints": [
+      "Ronald Howard proposed the micromort in the 1970s to compare small risks, and driving 1,000 km in Britain carries about one.",
+      "Each figure is one million times deaths divided by exposures, with both counts taken from the same population and period.",
+      "Rows with no direct count, such as a tourist's day on a Bali scooter or a soldier's day in Ukraine, are marked as low-confidence estimates.",
+      "The 90% range combines exact Poisson counting noise with a model-doubt factor, and an airliner crash counts as one event.",
+      "The numbers cover only acute risk in a stated window, so the 311 micromorts for kidney donation exclude later kidney failure.",
+      "A validator recomputes every row from its quoted inputs, and a manual review caught errors such as a roulette citation with 5-in-6 odds."
+    ],
+    "whyItMatters": "Worth a visit for anyone who wants to compare risks across activities. The page has the per-row sources, the population each number describes, and a CC BY 4.0 dataset this summary cannot reproduce."
+  },
+  "comments": {
+    "overview": "The thread liked the page and then argued with its numbers. Most substantive comments asked whose risk an average describes, with rock climbing and general anaesthesia as the main test cases. A second strand debated the dice metaphor, the log scale and the AI-generated figurines and copy.",
+    "themes": [
+      {
+        "title": "An average hides whose risk it is",
+        "synthesis": "Commenters said one number lumps together very different people and activities. Climbers pointed out that the rock climbing row came from the Austrian Alps, ice climbing included, and that gym top roping is far safer. Others noted that age drives many rows, since heart attacks dominate skiing and bathing deaths. jefftk replied that the denominator here counts only people doing the risky version, so the figure is not diluted.",
+        "quotes": [
+          {
+            "author": "cortesoft",
+            "text": "This is the problem with any risk analysis; you have to choose how to group things, and common sense will tell you that not all members of the group have the same risk.",
+            "commentId": 50722716
+          },
+          {
+            "author": "annzabelle",
+            "text": "That was one thing that I realized with climbing is that it's not like you wake up one day and decide to do an extremely risky style of climbing. It sneaks up on you.",
+            "commentId": 50722865
+          }
+        ]
+      },
+      {
+        "title": "Anaesthesia and other doubted numbers",
+        "synthesis": "The general anaesthesia row, at about 1,176 micromorts, drew the most doubt, since Wikipedia gives 1 to 4 per million. The row's own note explains that the anaesthetic accounts for about 34 of those, and the rest comes from the surgeries and sick patients. Readers still found the headline misleading and cited a dental review at 3 deaths per million. Other rows were challenged too, and the author fixed the climbing label and the Ukraine estimate during the discussion.",
+        "quotes": [
+          {
+            "author": "sandworm101",
+            "text": "The real killer is the *need* for having the surgery. People going under the knife are, as a cohort of the population, generally not in the best health.",
+            "commentId": 50717596
+          },
+          {
+            "author": "Aachen",
+            "text": "I wonder how many people even suspected \"planned general anaesthesia on a healthy person is far safer than 34 µmort\" after reading that entry's title with a 1137-µmort figure...",
+            "commentId": 50718678
+          }
+        ]
+      },
+      {
+        "title": "Dice, scales and the \"costs\" framing",
+        "synthesis": "Several readers found the die confusing. It fails only on a one, even for a 1-in-2 event, and the page says later dice are not loaded when they must be. Suggestions included counting how many coins must all land heads. Others said the log scale undercuts the point of micromorts, though the page has a linear toggle. One reader also objected to saying one activity \"costs\" a fraction of another.",
+        "quotes": [
+          {
+            "author": "baoooooooooooo",
+            "text": "super pretty, but using a die loaded to not fall on \"one\" doesn't seem like the right metaphor to make small probabilities intuitive?",
+            "commentId": 50716880
+          },
+          {
+            "author": "NooneAtAll5",
+            "text": "if you use log scale, then you have no reason to multiply by a million",
+            "commentId": 50727655
+          }
+        ]
+      },
+      {
+        "title": "AI-made figurines and prose",
+        "synthesis": "The Delftware figurines that shatter on death got real praise. The author explained that each is a single image-generated PNG with a 2D Voronoi fracture, so it runs on a phone. Critics listed visual errors, such as a police officer holding a detached car door. Others objected to LLM phrasing in the copy, quoting \"moving on breaks what you leave\".",
+        "quotes": [
+          {
+            "author": "montenegrohugo",
+            "text": "Each figurine is a single transparent PNG; the shatter is a Voronoi fracture animated with 2D physics. The 3D effect is fake, i wanted it to run easily on a phone even if you swipe quickly.",
+            "commentId": 50717104
+          },
+          {
+            "author": "ixtli",
+            "text": "This is really cool and would be better if it wasn’t suffused with LLM-speak.",
+            "commentId": 50717064
+          }
+        ]
+      },
+      {
+        "title": "Childbirth before modern medicine",
+        "synthesis": "The rows for pregnancy in Nigeria and in the US in 1900 started a long tangent on people who romanticize pre-industrial life. Commenters traded an ancient Greek line about childbirth being worse than battle. Some argued the big gains came from basics like clean water and hand washing. Others said cutting industry need not cost modern health care.",
+        "quotes": [
+          {
+            "author": "api",
+            "text": "Any time somebody romanticizes pre-industrial times show them infant, maternal, and child mortality data.",
+            "commentId": 50715616
+          },
+          {
+            "author": "somenameforme",
+            "text": "The main improvements didn't come from anything particularly technologically advanced but just stuff like clean water, milk pasteurization, clean areas/doctors/midwives when delivering, and other simple factors.",
+            "commentId": 50716043
+          }
+        ]
+      }
+    ],
+    "consensus": "The page is well made and fun to use. Its averages describe a specific population, and a reader's own risk can differ a lot from the headline number.",
+    "dissent": "A minority called the page engagement bait or AI slop. Others said population averages say almost nothing about an individual's risk on a given day.",
+    "contrarian": {
+      "author": "GuB-42",
+      "text": "Micromorts don't have this problem because the category is clearly defined. Skydiving is 3.7 micromorts per jump by accident, made by dividing the number of fatal accidents by the number of skydives.",
+      "commentId": 50717092,
+      "why": "It explains why micromorts count deaths per event and so avoid the correlation-as-causation trap of units like the microlife."
+    }
+  },
+  "digestedAt": "2026-12-08T12:56:13.000Z"
+}

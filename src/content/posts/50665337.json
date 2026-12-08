@@ -1,0 +1,108 @@
+{
+  "hnId": 50665337,
+  "title": "The Math Behind Counter-Strike Surfing",
+  "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+  "domain": "healeycodes.com",
+  "kind": "article",
+  "author": "v3gas",
+  "postedAt": "2026-11-27T10:47:20.000Z",
+  "points": 432,
+  "commentCount": 78,
+  "readingMinutes": 12,
+  "tldr": "Counter-Strike surfing works because of a few movement rules inherited from Quake. Air control caps only the speed in the direction you press, so strafing while turning keeps adding speed. Ramps steeper than about 45 degrees count as air, so gravity turns into forward speed along them. The author also built a search-based bot that runs a surf map 1.3 seconds off the world record.",
+  "article": {
+    "keyPoints": [
+      "The Source engine's Accelerate() caps how much of your speed points in the pressed direction, not your total speed.",
+      "In the air there is no friction and the wish speed drops to 30 u/s, but turning the mouse with a strafe key held gives a fresh 30 u/s to draw from every tick.",
+      "A surface whose normal has a height (n.z) below 0.7, about 45.57 degrees, is not ground, so a surfer on a ramp is falling the whole time and the ramp redirects gravity into speed along its face.",
+      "The steepest ramp a player can hold is about 68 degrees at 66 tick and about 75 degrees at 100 tick, because more ticks give more 30 u/s pushes into the ramp.",
+      "The sv_maxvelocity limit of 3500 u/s applies per axis, so a ramp at 45 degrees to the map grid allows about 4950 u/s of horizontal speed.",
+      "The author's bot runs 120 simulated players with a beam search at 10 times real speed and reached a 19.47 s run on surf_leet_xl_beta7z."
+    ],
+    "whyItMatters": "Read the original for the live-rendered maps and tick-by-tick animations, which show the vectors far better than text. It also has the scoring formula for the bot and Carmack's 1999 note calling strafe jumping a bug."
+  },
+  "comments": {
+    "overview": "A warm, nostalgic thread with almost no pushback on the article. Most comments trade memories of movement tricks in other games and praise the visuals. The few technical exchanges ask whether Quake's movement was designed or accidental, and correct one gravity value.",
+    "themes": [
+      {
+        "title": "The same trick in other games",
+        "synthesis": "Commenters listed close relatives of surfing. Tribes skiing got the most love, along with Descent trichording, Call of Duty jump maps that switched frame rate limits, TFC concussion-grenade maps and kz climb maps. Several said no newer game matches Tribes. The common thread is speed gained from an engine quirk that players turned into a skill.",
+        "quotes": [
+          {
+            "author": "ahendy",
+            "text": "The hilarious part was toggling between 125, 250, and 333 FPS, to abuse an engine bug giving horizontal, balanced, vertical distance respectively.",
+            "commentId": 50690599
+          },
+          {
+            "author": "wes-k",
+            "text": "This spawned an entire sub culture of conc maps, conc servers, and concing clans. Similar to surfing, they required a ton of skill juggling the grenades and strafing though the stages.",
+            "commentId": 50694479
+          }
+        ]
+      },
+      {
+        "title": "Designed feel or happy accident",
+        "synthesis": "One commenter asked whether id tuned this movement on purpose. bob1029 answered that a good character controller takes a lot of tuning and human playtesting. theokrueger replied that the base feel is intentional but the famous tricks were not, and sequels sometimes removed them. sph suggested writing a controller in Godot to feel how hard the balance is.",
+        "quotes": [
+          {
+            "author": "bob1029",
+            "text": "It takes an incredible amount of fine tuning to make a character controller feel good. The acceleration constants have to be dialed in just right.",
+            "commentId": 50689014
+          },
+          {
+            "author": "sph",
+            "text": "It's basic tutorial stuff to make a character move, but making it feel smooth and fun is a whole art of balancing acceleration, friction, momentum, inertia, and maybe breaking the rules of physics.",
+            "commentId": 50706328
+          }
+        ]
+      },
+      {
+        "title": "Visuals made with agents, and light pages",
+        "synthesis": "Many readers praised the animations and noted that the page did not heat their devices, which the author had asked about. qoez called it a good use of agents, because the author used them for the diagrams and wrote the text himself. morningsam argued the text was clearly human because it was easy to read.",
+        "quotes": [
+          {
+            "author": "qoez",
+            "text": "The text is probably not AI generated, but they were able to get much higher quality visualizations into it using agents that wouldn't have made sense to invest time into without them.",
+            "commentId": 50689186
+          },
+          {
+            "author": "foltik",
+            "text": "Before I even read that, I was already thinking to myself how refreshing it was that I couldn’t feel the back of my phone heating up yet.",
+            "commentId": 50691300
+          }
+        ]
+      },
+      {
+        "title": "How to start surfing today",
+        "synthesis": "Readers shared ways to try surfing without Counter-Strike: surfd.net in the browser, Momentum Mod and SurfsUp. They argued a little over which is best and whether Momentum Mod is open to everyone. Two players gave beginner advice: hold the strafe key toward the ramp and steer with the mouse, not W.",
+        "quotes": [
+          {
+            "author": "samdjstephens",
+            "text": "Always hold D on planes that are up and to the right, and A on planes that are up and to the left. Do the rest with your mouse.",
+            "commentId": 50691233
+          }
+        ]
+      },
+      {
+        "title": "Engine details and corrections",
+        "synthesis": "GranPC remembered gravity as 600, not 800. The author replied that Counter-Strike uses 800 and Half-Life 2 uses 600, and edited the post. Another commenter took the per-axis speed cap one step further as a level design trick.",
+        "quotes": [
+          {
+            "author": "lnxsxu",
+            "text": "a long north-south ramp could end in a gap that's just out of reach. rotate the entire map 45 degrees and the higher speed limit might let you clear the same gap.",
+            "commentId": 50689141
+          }
+        ]
+      }
+    ],
+    "consensus": "The article is clear and well made, and the live-rendered visuals helped. Quake-style movement quirks gave players years of fun across many games.",
+    "dissent": "There was little real disagreement. A few players said Tribes skiing was faster and better than CS surfing, and players disputed which free surf game to recommend.",
+    "contrarian": {
+      "author": "theokrueger",
+      "text": "generally true, but the best parts of quake and source movement are presumably unintentional. airstrafing, bunnyhopping, surfing, boosting, crouchjumping, rocketjumping, to name a few.",
+      "commentId": 50689219,
+      "why": "It separates the tuned base feel from the emergent tricks, which matches Carmack's own note in the article that strafe jumping was a bug."
+    }
+  },
+  "digestedAt": "2026-12-08T12:56:06.000Z"
+}

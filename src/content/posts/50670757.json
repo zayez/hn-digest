@@ -1,0 +1,118 @@
+{
+  "hnId": 50670757,
+  "title": "Michael Nielsen took down his book on neural nets",
+  "url": "https://neuralnetworksanddeeplearning.com/",
+  "domain": "neuralnetworksanddeeplearning.com",
+  "kind": "article",
+  "author": "brandonb",
+  "postedAt": "2026-11-27T19:31:01.000Z",
+  "points": 686,
+  "commentCount": 555,
+  "readingMinutes": 13,
+  "tldr": "Michael Nielsen took his free deep learning textbook offline in protest. He says frontier AI labs are racing recklessly and knowingly endangering humanity. His core worry is that AI will uncover cheap, catastrophic technologies faster than society can build defenses. He urges people not to work at frontier labs.",
+  "article": {
+    "keyPoints": [
+      "Nielsen wrote the book between 2011 and 2015, when he expected AGI to be many decades away. He now replaces the book with a statement that he no longer wants to train people for frontier AI work.",
+      "He says his timeline was wrong because he misjudged capital. He expected hundreds of millions to billions of dollars for AI, and trillions arrived. By his estimate, that brought AGI 15 to 20 years closer.",
+      "His core threat is cheap, catastrophic technologies latent in nature. A one-cent match already costs hundreds of billions of dollars a year to defend against. He expects AI to enable technologies far more destructive than fire.",
+      "He asks readers to imagine every danger of the 20th century arriving in 1901, then a new set each year. He believes a 100-fold speed-up in technology would make the world unstable enough to collapse.",
+      "He argues that aligning individual AI systems does not solve this problem. Alignment mostly makes the systems more acceptable to customers and governments. That speeds the race and leaves less time to adapt.",
+      "He rejects the lab argument that someone else would build AI anyway. The labs carry the burden of proof that they reduce risk. He cites Anthropic dropping its 2023 pledge to pause as evidence that their promises fail."
+    ],
+    "whyItMatters": "Read the original for the full ethical case against working at a frontier lab. It includes the expected-deaths arithmetic behind the labs' own risk estimates and the named examples of broken lab promises. The footnote on why his 2015 timeline was wrong is also worth the time."
+  },
+  "comments": {
+    "overview": "The thread was large, heated and split. Many commenters called the takedown symbolic, since archived copies appeared within hours. The larger fight was over the essay itself. Commenters argued over whether \"someone else will build it\" excuses lab work, and whether any treaty could slow AI.",
+    "themes": [
+      {
+        "title": "Does \"someone else will build it\" excuse the labs?",
+        "synthesis": "The longest exchange started from a commenter who called Nielsen naive. If nobody can stop everyone, he argued, one person quitting adds no safety. Critics answered that the inevitability claim has no evidence behind it. They also said that building the thing makes harm certain, while abstaining only makes it likely. Defenders said AI is a race with one finish line, so one lab dropping out changes nothing. Others compared the logic to the tragedy of the commons and to toxic waste dumping.",
+        "quotes": [
+          {
+            "author": "socksy",
+            "text": "the probability that something happens if you do it is 1, the probability that it happens if you don't surely has to be less than 1.",
+            "commentId": 50679334
+          },
+          {
+            "author": "csallen",
+            "text": "But AI development is substitutive, rather than independent. One party developing superintelligence substitutes for any other doing it.",
+            "commentId": 50677576
+          }
+        ]
+      },
+      {
+        "title": "Protest, performance or a loss of knowledge",
+        "synthesis": "Commenters agreed the takedown stops nobody, because the book is archived, cloned and already in model weights. Supporters read it as a deliberate Streisand effect that pulled readers to the essay. Critics called it performative and pointed out that the book only taught beginners to classify handwritten digits. A third group said removing teaching material leaves understanding to the labs and to the models.",
+        "quotes": [
+          {
+            "author": "georgemcbay",
+            "text": "Not to draw attention to the book that he removed (the removal of which has no real practical impact, and I assume he knows this), but to draw eyeballs to his arguments on why rushing ahead with AI is dangerous for reasons beyond simplistic SkyNet scenarios.",
+            "commentId": 50671240
+          },
+          {
+            "author": "jadar",
+            "text": "So now it's in the model weights, but I can't use it to grow my understanding, so I'm more dependent on the model?",
+            "commentId": 50670851
+          }
+        ]
+      },
+      {
+        "title": "Can AI be controlled like nuclear weapons?",
+        "synthesis": "One side said frontier training needs huge datacenters and a chip supply chain with few chokepoints, so treaties could be verified. The other side said datacenters look like ordinary commercial buildings. They added that China already has enough compute and that no rival signs until it is ahead. One commenter wanted a US ban on training new large models. Opponents called that unconstitutional, unworkable and a path to tyranny.",
+        "quotes": [
+          {
+            "author": "reasonableklout",
+            "text": "The AI chip supply chain is perhaps the most complex supply chain ever and has a few chokepoints (HBM, which is made by 3 companies, fabs ~1 company, EUV 1 company) which we already monitor for export control purposes.",
+            "commentId": 50685942
+          },
+          {
+            "author": "tourmalinetaco",
+            "text": "Additionally, any GPU datacenters just looks like standard commercial equipment, unlike centrifuges which can be seen from space.",
+            "commentId": 50715923
+          }
+        ]
+      },
+      {
+        "title": "The latent-power argument",
+        "synthesis": "Several readers found Nielsen's central idea new and persuasive. In their reading, the danger is fast discovery of destructive technology, not a rogue machine. Skeptics called it unfalsifiable, because Nielsen admits he cannot name the threats. Others said the same reasoning would have predicted our ruin before AI, or that fire-making hunter-gatherers do not need fire departments.",
+        "quotes": [
+          {
+            "author": "bambax",
+            "text": "But the productivity of LLMs could very well discover new powerful technologies at a rate we would not be able to cope with.",
+            "commentId": 50676086
+          },
+          {
+            "author": "bigyabai",
+            "text": "Without a crystal ball, nobody can refute or defend his fear. It's rhetoric that relies heavily on his authority and emotions moreso than a from-A-to-B correlation that you can reason around.",
+            "commentId": 50671915
+          }
+        ]
+      },
+      {
+        "title": "Is current AI already superintelligent?",
+        "synthesis": "A side argument grew from one commenter's claim that ASI is already here, because AI now solves problems that stumped mathematicians for centuries. Others replied that by that definition a chess engine or a calculator counts too. They described models as strong at search with a verifier and still weak at basic reasoning. One user described a model that admitted an overgeneralization and then offered to keep it.",
+        "quotes": [
+          {
+            "author": "K0balt",
+            "text": "We are toppling problems every week that have stumped humanity’s best minds for centuries.",
+            "commentId": 50672632
+          },
+          {
+            "author": "airstrike",
+            "text": "LLMs are just great at search, and fantastic at it when armed with a good verifier.",
+            "commentId": 50673976
+          }
+        ]
+      }
+    ],
+    "consensus": "Most commenters agreed the takedown has no practical effect on AI development, because copies of the book are everywhere. Most also read it as a deliberate move to draw attention to the essay, and many said the essay deserved the attention.",
+    "dissent": "A large minority rejected the essay's framing of risk. They said the real dangers are ordinary ones already here, such as wealth concentration, job losses, surveillance and profit-driven companies. To them, speculative extinction distracts from those harms.",
+    "contrarian": {
+      "author": "GrollingGrakbor",
+      "text": "Society has developed the necessary institutions to guard against nuclear threat that wide knowledge of such information poses. Today, spreading this information is no problem. 70 years ago it was.",
+      "commentId": 50676188,
+      "why": "It shows that the popular rebuttal, that nuclear secrets are now public and harmless, supports Nielsen's point that the danger lies in speed, not knowledge."
+    }
+  },
+  "digestedAt": "2026-12-08T12:56:43.000Z"
+}

@@ -1,0 +1,118 @@
+{
+  "hnId": 50682381,
+  "title": "The importance of understanding what is going on",
+  "url": "https://blog.jsbarretto.com/post/understanding",
+  "domain": "blog.jsbarretto.com",
+  "kind": "article",
+  "author": "notfried",
+  "postedAt": "2026-11-28T21:41:36.000Z",
+  "points": 564,
+  "commentCount": 423,
+  "readingMinutes": 5,
+  "tldr": "A tech lead argues that a real engineer investigates the unexpected instead of accepting it. The author tells junior engineers to resist handing problems to Claude. The author fears a world too complex for its people to understand. A senior colleague's five-minute fix of an obscure linker bug is the closing example.",
+  "article": {
+    "keyPoints": [
+      "The author leads a project built on a large, undocumented codebase that spans hardware, kernel and JavaScript layers.",
+      "The author says the line between a programmer and an engineer is how each reacts to the unexpected.",
+      "A programmer treats a bug that vanishes after an unrelated change as luck and moves on. An engineer treats it as a clue worth investigating.",
+      "The author tells junior engineers that their boss wants fast answers. Their careers need learning. They must fight for time to learn.",
+      "The author warns that a system its users cannot understand leaves them only prayer, and calls this a risk to democracy.",
+      "A senior colleague traced a crash to a dynamic linker bug from one kernel log line, recalling a five-year-old investigation. The patch worked."
+    ],
+    "whyItMatters": "The post is a short personal essay with one technical story, and the author obscured its details for NDA reasons. Read it for the programmer-versus-engineer test and the advice to juniors. It offers no data on how AI use affects skill."
+  },
+  "comments": {
+    "overview": "The thread was large and mostly took the author's fear seriously, then argued about whether it is new. Many commenters said the world has been beyond any one person's grasp for centuries. Others said AI changes the scale. A sharp minority said the closing story shows exactly what LLMs now do well.",
+    "themes": [
+      {
+        "title": "Too complex to repair",
+        "synthesis": "The top thread recast the fear as a world too complex to repair. It cited recent FAA, Delta and Microsoft outages and E. M. Forster's story The Machine Stops. Some said bad choices self-correct when systems fail. Others answered that the correction may be a crash with no recovery. A large group blamed underinvestment and managers who trust black boxes, not complexity itself.",
+        "quotes": [
+          {
+            "author": "Animats",
+            "text": "Too complex to repair but not critical to society means a company goes bust. Centralized but repairable means a temporary outage.",
+            "commentId": 50685467
+          },
+          {
+            "author": "coldtea",
+            "text": "Some things are not self-correcting, except in the sense that the problematic behavior stops.",
+            "commentId": 50688696
+          }
+        ]
+      },
+      {
+        "title": "Was the world ever understandable?",
+        "synthesis": "Many commenters said no single person has understood society since roughly 1700, citing the essay I, Pencil and specialization. Others accepted this but drew a different line. Their fear is not one person missing the whole, but parts that no expert at all understands. Commenters said that breaks the chain of knowledge from a shovel to a CPU and makes audits impossible.",
+        "quotes": [
+          {
+            "author": "crabmusket",
+            "text": "I think, for me, the fear is not that one person can't understand everything. It's that we will end up in a place were most things are understood by no person.",
+            "commentId": 50684218
+          },
+          {
+            "author": "deepwoods",
+            "text": "We talk about AI making the world incredibly complex as though it is not already complicated beyond the ability of any mind to grasp at once.",
+            "commentId": 50684298
+          }
+        ]
+      },
+      {
+        "title": "AI code is readable line by line, not in bulk",
+        "synthesis": "One engineer said they had never seen AI-written code they could not understand. Replies agreed for single lines but said the volume defeats review. One commenter described months of prompting that left a coupled mess slower to change than pre-AI code. Skeptics said enterprise CRUD apps were already like this. Others said the difference is the speed of decay.",
+        "quotes": [
+          {
+            "author": "teiferer",
+            "text": "Of course each statement in that code, in isolation, is understandable by a human. But by sheer volume, the thing just eventually becomes too big to be comprehended by a human.",
+            "commentId": 50686127
+          },
+          {
+            "author": "memjay",
+            "text": "Future engineers working on those projects will have no chance at all to ever understand what is happening. They can only prompt and pray.",
+            "commentId": 50685991
+          }
+        ]
+      },
+      {
+        "title": "Does AI teach or only answer?",
+        "synthesis": "One commenter said AI taught him to repair an inherited rainwater system. Critics called that the illusion of understanding and pointed to Gell-Mann amnesia. Defenders said most people learn by trying things, and the repair is the practice. Several described AI as an amplifier for curious people. Others said the tools are built for people who want answers without effort.",
+        "quotes": [
+          {
+            "author": "stagger87",
+            "text": "It wasn't until you bashed your head against the exercises that you truly understood something. Something about interacting with LLMs makes people think that reading the output of Claude somehow means you truly learned anything.",
+            "commentId": 50685082
+          },
+          {
+            "author": "senderista",
+            "text": "The tools want to be a \"taxi for the mind\" and you have to fight them to use them as a \"bicycle for the mind\" instead.",
+            "commentId": 50684809
+          }
+        ]
+      },
+      {
+        "title": "The closing story backfires",
+        "synthesis": "Several readers expected the senior engineer to turn out to be Claude. They said LLMs now find obscure bugs like this one quickly. One systems engineer said debugging no longer gives him an edge. Another commenter said the author just asked an oracle who happened to be human. Some suggested a split, with AI hunting bugs while people own design decisions.",
+        "quotes": [
+          {
+            "author": "simscitizen",
+            "text": "I for one don't think I have any technical moat left in terms of debugging even though less than a year ago I'd regard it as one of my calling cards.",
+            "commentId": 50684847
+          },
+          {
+            "author": "ericyd",
+            "text": "Ok, so you asked Claude, except this Claude happened to be a human coworker.",
+            "commentId": 50688656
+          }
+        ]
+      }
+    ],
+    "consensus": "Most commenters agreed that understanding matters and that critical systems need people who can repair them. Many also agreed that management incentives, more than AI alone, push engineers away from deep learning.",
+    "dissent": "A sizable group said the fear is old. They pointed to past fights over who counts as a real developer. They said AI explains code and bugs better than most seniors, so juniors should use it.",
+    "contrarian": {
+      "author": "jmillikin",
+      "text": "Each time something unexpected happens due to memory corruption, the goal should not be to understand that particulars of that bug, it should be to mechanically eliminate the possibility of memory corruption in that subsystem.",
+      "commentId": 50684439,
+      "why": "It says that knowing one bug in depth becomes worthless once the bug is fixed, and that removing whole classes of bugs pays more."
+    }
+  },
+  "digestedAt": "2026-12-08T12:56:49.000Z"
+}

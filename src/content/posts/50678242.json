@@ -1,0 +1,97 @@
+{
+  "hnId": 50678242,
+  "title": "An exhaustive review of design tool hover areas",
+  "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+  "domain": "tldraw.dev",
+  "kind": "article",
+  "author": "bpierre",
+  "postedAt": "2026-11-28T14:49:00.000Z",
+  "points": 224,
+  "commentCount": 27,
+  "readingMinutes": 5,
+  "tldr": "Steve Ruiz of tldraw mapped the invisible hover areas of selection boxes in 16 design tools. A script moved the mouse over a 50x50 grid and recorded the cursor at each point. No two tools agree on where the edge, corner and rotation areas start or how they overlap. Some tools have clear bugs, such as overlapping edges.",
+  "article": {
+    "keyPoints": [
+      "A selection box has separate hit areas to move, resize along one axis, resize along both axes, and rotate. Users cannot see where these areas are.",
+      "In 2021 Steve Ruiz could only find the areas by moving the mouse slowly and watching the cursor change.",
+      "For this review, a Hammerspoon script written with Claude Code moved the mouse over a 50x50 grid and drew a PNG of the cursor at each point.",
+      "Figma, Sketch, Framer, Paper and others use different sizes and shapes for corners and edges. The shapes include squares, circles, wrapping arcs and a teardrop.",
+      "Excalidraw, Pencil, Mural and Canva use one size for edges and corners. Miro and Framer have overlapping edges. Rive's rotation arc looks turned by -4.5° where -45° seems intended.",
+      "Steve Ruiz plans to make tldraw's areas more regular. Thousands of apps built on the tldraw SDK will then share one design, which may become the next convention."
+    ],
+    "whyItMatters": "Read the original for the 16 hit-area images, which carry most of the content. Anyone who builds canvas or selection tools gets a ready survey of how others solved the same geometry problem."
+  },
+  "comments": {
+    "overview": "A small, friendly thread that liked the visual method. Most replies left the hover areas behind. They argued about convention against invention in UI design and about which pointing device gives the most precision.",
+    "themes": [
+      {
+        "title": "Conventional design is intuitive design",
+        "synthesis": "The largest thread took up the author's goal of staying conventional. Commenters cited Jakob's Law and the idea that \"intuitive\" only means familiar. A team rule was to be different only when the change is much better. One user said they would like each site to work its own way, and others called that a niche view.",
+        "quotes": [
+          {
+            "author": "vintagedave",
+            "text": "Some UI wisdom I heard many years ago (I wish I could remember and credit the source) is that intuitive design is often conventional design. Because people are familiar, don’t think, and find your software easy.",
+            "commentId": 50691644
+          },
+          {
+            "author": "cco",
+            "text": "A product principle we have as a team at work and one that I espouse almost weekly is, \"Be different only when better\". And better be _a lot_ better, not just incremental.",
+            "commentId": 50693248
+          }
+        ]
+      },
+      {
+        "title": "Pointing precision and input devices",
+        "synthesis": "One commenter said precise mouse work is hard for them, even placing a text cursor. Replies proposed other devices. One user said a Wacom tablet in relative mode beats any mouse. The original commenter prefers a touch screen for eyesight and wrist reasons. Others defended light, high-sensitivity mice and disliked smudges on screens.",
+        "quotes": [
+          {
+            "author": "adrian_b",
+            "text": "Because the stylus is much lighter than a mouse and it does not touch the tablet, you can position it on any point of the screen practically instantaneously and with a precision much better than you can with a mouse.",
+            "commentId": 50690118
+          },
+          {
+            "author": "alpaca128",
+            "text": "I'm used to my high sensitivity mouse to a point where drawing tablets for that purpose feel too slow and cumbersome, and clicking is difficult without accidentally moving the cursor.",
+            "commentId": 50703053
+          }
+        ]
+      },
+      {
+        "title": "Invisible UX work needs a working product",
+        "synthesis": "Several commenters said this kind of detail never shows in static mockups. Designers must use the real product to tune it. One developer met the same problem with hit zones on a hand of playing cards. Others wanted the same survey for touch input and for LibreOffice against Microsoft Office.",
+        "quotes": [
+          {
+            "author": "snide",
+            "text": "This is a perfect example of what strong UX designers do and why it's imperative to move beyond the pixels and the flat \"design\" of whatever the designer is giving you. So much of this work is invisible.",
+            "commentId": 50688287
+          },
+          {
+            "author": "psadri",
+            "text": "The problem with pixel design is that by definition it’s static and can’t be actually used.  Designers worth their salt work on the actual product so they can use and refine it.",
+            "commentId": 50688722
+          }
+        ]
+      },
+      {
+        "title": "Hammerspoon as a Mac automation tool",
+        "synthesis": "The script tool got its own thread. Users said Hammerspoon can do anything you can script, while launchers like Alfred offer a fixed set of actions. One commenter noted that Hammerspoon has used Lua so far, and JavaScript arrives only in the v2 beta.",
+        "quotes": [
+          {
+            "author": "philsnow",
+            "text": "Hammerspoon is very much \"if you can think it, you can do it\" whereas the spotlight-enhancers like alfred etc seem to be \"here's a (large) collection of things that you can now do very effectively\"",
+            "commentId": 50692971
+          }
+        ]
+      }
+    ],
+    "consensus": "Most commenters agreed that hover areas are real, unseen design work. They also agreed that following conventions makes software easier to use.",
+    "dissent": "One user called the review overengineering and said they would prefer sites to do things their own way. Another asked for a color legend, because the images were hard to read without one.",
+    "contrarian": {
+      "author": "proc0",
+      "text": "Having handles that move things and are always active can be frustrating at times for me. I would rather these controls have a toggle and when its active it becomes very easy to handle.",
+      "commentId": 50691636,
+      "why": "It questions the shared premise that handles should always be active, and proposes explicit tool states that make each hit area large."
+    }
+  },
+  "digestedAt": "2026-12-08T12:56:05.000Z"
+}

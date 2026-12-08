@@ -1,0 +1,129 @@
+{
+  "number": 820,
+  "date": "2026-12-04",
+  "url": "https://buttondown.com/hacker-newsletter/archive/820/",
+  "posts": [
+    {
+      "post": "50682381",
+      "section": "Favorites",
+      "tier": "dontSkip",
+      "reason": "A newly appointed tech lead on a large, undocumented codebase argues for chasing down the unexpected instead of handing hard problems to AI, anchored by a senior colleague who traced a crash to a dynamic linker bug from one kernel log line."
+    },
+    {
+      "post": "50702171",
+      "section": "Favorites",
+      "tier": "dontSkip",
+      "reason": "Compares four open-source agent harnesses by reading their pinned source, covering the loop, compaction, subagents, memory files and tool counts with over 30 diagrams, and harness authors in the thread disagree from first-hand experience about extension limits."
+    },
+    {
+      "post": "50698834",
+      "section": "Code",
+      "tier": "worthYourTime",
+      "reason": "The first numbered release of a functional language after eight years, with its design rationale, purity and error-message examples, compile-time benchmarks and community packages, and production users reporting in the thread."
+    },
+    {
+      "post": "50638032",
+      "section": "Design",
+      "tier": "worthYourTime",
+      "reason": "A library of multi-sampled button sounds shipped as an npm package with React hooks, and the thread adds round-robin sampling from instrument playback, iOS Safari audio limits and recording advice."
+    },
+    {
+      "post": "50715275",
+      "section": "Fun",
+      "tier": "worthYourTime",
+      "reason": "Converts 177 everyday activities into micromorts, each recomputed from quoted primary-source deaths and exposures with a 90 percent range, and the thread tests the denominators until the author fixes a row."
+    },
+    {
+      "post": "50678242",
+      "section": "Design",
+      "tier": "worthYourTime",
+      "reason": "Maps the hover and hit areas of selection handles across 16 design tools with a scripted mouse-grid probe, then plans tldraw's own fix, with a thread on convention versus invention and touch hit-zone sizing."
+    },
+    {
+      "post": "50670757",
+      "section": "Books",
+      "tier": "ifYouHaveAMinute",
+      "reason": "A long, footnoted essay explaining why the author withdrew his well-known neural networks book, setting out a threat model and rebutting the case for working at frontier labs, and a large thread contests it point by point."
+    },
+    {
+      "post": "50732864",
+      "section": "Working",
+      "tier": "ifYouHaveAMinute",
+      "reason": "A web freelancer of 17 years explains why he is closing shop and what his work now looks like, and practitioners in a long thread argue whether the work disappears or moves to harder jobs."
+    },
+    {
+      "post": "50732761",
+      "section": "Code",
+      "tier": "ifYouHaveAMinute",
+      "reason": "How one team got its monorepo's full CI run under a minute median while adding tests, through sharding, persistent caches, faster runners and many small removals, with readers comparing their own setups."
+    },
+    {
+      "post": "50688360",
+      "section": "Favorites",
+      "tier": "ifYouHaveAMinute",
+      "reason": "Argues that hard problems teach taste and judgement more than their solutions do, built around a schema-change system that captures snapshots inside the transaction that made them."
+    },
+    {
+      "post": "50665337",
+      "section": "Favorites",
+      "tier": "ifYouHaveAMinute",
+      "reason": "Works through the movement physics behind surfing with real numbers, then builds a beam-search bot that finishes a map about 1.3 seconds off the world record."
+    }
+  ],
+  "nearMisses": [
+    {
+      "title": "Bob's Company",
+      "section": "Favorites",
+      "domain": "lucumr.pocoo.org",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "hnId": 50712373
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "section": "Favorites",
+      "domain": "simonwillison.net",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "hnId": 50724017
+    },
+    {
+      "title": "What to Make of the NSA Advisory",
+      "section": "Featured",
+      "domain": "words.filippo.io",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "hnId": 50734452
+    },
+    {
+      "title": "Should kids today learn programming or jump to directing agents",
+      "section": "Ask HN",
+      "hnId": 50734479
+    },
+    {
+      "title": "Don't Trust People Who Talk Like This",
+      "section": "Design",
+      "domain": "honest-broker.com",
+      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "hnId": 50728302
+    },
+    {
+      "title": "Moratorium",
+      "section": "Books",
+      "domain": "www-cs-faculty.stanford.edu",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "hnId": 50674452
+    },
+    {
+      "title": "A 5090 has more transistors than existed on the planet in 1972",
+      "section": "Learn",
+      "domain": "piyh.github.io",
+      "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+      "hnId": 50703799
+    },
+    {
+      "title": "Economist finds locking up students' phones adds 1–2 weeks of learning a year",
+      "section": "Learn",
+      "domain": "cepr.harvard.edu",
+      "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
+      "hnId": 50728799
+    }
+  ]
+}

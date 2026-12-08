@@ -1,0 +1,108 @@
+{
+  "hnId": 50688360,
+  "title": "I like working on hard problems",
+  "url": "https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems",
+  "domain": "riccardobusetti.me",
+  "kind": "article",
+  "author": "HipstaJules",
+  "postedAt": "2026-11-29T14:43:03.000Z",
+  "points": 97,
+  "commentCount": 65,
+  "readingMinutes": 8,
+  "tldr": "A Supabase engineer lists why he seeks out hard problems. The work teaches more than the answer does. It sharpens reasoning and builds taste for which problems deserve the effort. He worries that AI takes a direct path and skips the detours where people learn most.",
+  "article": {
+    "keyPoints": [
+      "The author calls a problem hard when reaching a trusted solution needs a step he does not yet know how to take.",
+      "He argues that the tools built along the way can matter more than the solution, as calculus did.",
+      "He fears AI goes straight to answers and skips the detours that lead to unplanned discoveries.",
+      "His example is a schema change system for Supabase ETL that writes schema snapshots into the PostgreSQL write-ahead log in the same transaction.",
+      "That reframing turned schema changes into a diff between versions, which also made crash recovery and replay safe.",
+      "He says only practice teaches you to tell a problem that is hard by nature from one made hard by its surrounding system."
+    ],
+    "whyItMatters": "Most of the essay is reflection that the key points cover. Engineers who build change-data-capture or replication pipelines should read the Supabase ETL section for the schema-versioning design and its crash-replay reasoning."
+  },
+  "comments": {
+    "overview": "The thread barely discusses the essay. Most of it is one long, sad argument about what AI does to the pride of building things. Commenters asked whether \"I made this\" still means anything and whether prompting an LLM counts as making.",
+    "themes": [
+      {
+        "title": "Nobody believes you made it yourself",
+        "synthesis": "The top comment says \"just use AI\" replies now greet every hand-built project, and this drains the maker's pride. Others say the reverse hurts more, because people assume any shared work came from an AI. Some answered that using AI is the right default for engineering now. Users like pmoriarty said only the final product matters, and jacquesm said that view ignores who maintains the result.",
+        "quotes": [
+          {
+            "author": "schneems",
+            "text": "It just sucks to say \"I made this\" (or a variation) and have the default assumption be \"well I COULD have done it with AI but chose not to.\"",
+            "commentId": 50690515
+          },
+          {
+            "author": "jacquesm",
+            "text": "Now I could implement each and every one of them but there is only so much attention to spread across whoever would end up become the users that the opposite happens: I release nothing at all.",
+            "commentId": 50692208
+          }
+        ]
+      },
+      {
+        "title": "Is an LLM just the next compiler?",
+        "synthesis": "Several developers described an empty feeling when they ship code an LLM wrote. They feel no ownership and learn nothing they can keep. kstenerud compared the shift to moving from assembler to C and said he still owns the design. foltik replied that a compiler has a spec, while a prompt leaves most details to chance. bigstrat2003 went further and said an LLM user made nothing at all.",
+        "quotes": [
+          {
+            "author": "dimator",
+            "text": "I don't feel the ownership, I don't feel like I'm taking anything with me (new knowledge, battle experience of solving a deep tricky puzzle), and on top of that, I've given some shitty rent seeker more pie.",
+            "commentId": 50690941
+          },
+          {
+            "author": "foltik",
+            "text": "It’s really nothing like any other software abstraction, let alone a compiler. It’s more in the realm of messy analog human abstractions, such aa asking a friend, or hiring a consulting firm.",
+            "commentId": 50707764
+          }
+        ]
+      },
+      {
+        "title": "Supercharged makers, lonelier community",
+        "synthesis": "abound argued that AI lets ambitious makers build bigger projects. schneems answered that this framing makes output at the old scale look unimpressive. He hoped AI would earn respect the way CNC machining did in woodworking. When blinkbat called AI a shared \"we\" achievement, schneems said new open-source projects now go unadopted and sharing feels lonelier.",
+        "quotes": [
+          {
+            "author": "schneems",
+            "text": "Before \"I made this thing\" felt like I was giving the community a gift. And it felt welcomed and appreciated.",
+            "commentId": 50691194
+          },
+          {
+            "author": "CoolestBeans",
+            "text": "Ambition is nice but I wanna see what someone is actually capable of. That actually turns my head.",
+            "commentId": 50691197
+          }
+        ]
+      },
+      {
+        "title": "Elegance as what AI cannot do",
+        "synthesis": "pmg101 claimed AI has no taste and could not have invented Lisp or QuickDraw. For him, building elegant things replaces shipping features as the reward. nly said elegance has never paid the bills. pmg101 replied that elegant systems do more with less and resist bugs. markus_zhang asked how anyone learns elegance without years of experience, The only answer was to consume and write a lot, then reflect.",
+        "quotes": [
+          {
+            "author": "pmg101",
+            "text": "One way in which elegant systems win is by achieving more with less. That's the QuickDraw example.",
+            "commentId": 50697452
+          }
+        ]
+      },
+      {
+        "title": "The hard problems engineers actually get",
+        "synthesis": "A few comments questioned the essay's picture of hard problems. One said people, not tech, are the hard part. markus_zhang said engineers mostly get messy organizational problems, such as dashboards that disagree. Few engineers love that kind of work, he said.",
+        "quotes": [
+          {
+            "author": "markus_zhang",
+            "text": "But most of the time we have to deal with hard problems not suited for engineers but more suited for other teams -- but since it is so messy they throw them to us.",
+            "commentId": 50692331
+          }
+        ]
+      }
+    ],
+    "consensus": "Most commenters agreed that AI has changed how people value hand-built work. Credit and the sense of ownership feel weaker now, even for people who use LLMs every day.",
+    "dissent": "A minority said the product is all that matters and the worry will fade, as it did with word processors. Others said skilled engineers who use AI still make things worth respect.",
+    "contrarian": {
+      "author": "throe830309003",
+      "text": "What \"unstuck\" really means? Perhaps you just learn to implement half arsed solution, that passes bare minimum, so you can finally move on!",
+      "commentId": 50690864,
+      "why": "It doubts the essay's main virtue and suggests the struggle often produces weak fixes, which LLMs might help replace with real ones."
+    }
+  },
+  "digestedAt": "2026-12-08T12:56:10.000Z"
+}
