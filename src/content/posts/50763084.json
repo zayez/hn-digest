@@ -1,0 +1,118 @@
+{
+  "hnId": 50763084,
+  "title": "The spectrum between coding and vibe coding",
+  "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+  "domain": "dmitryfrank.com",
+  "kind": "article",
+  "author": "dimonomid",
+  "postedAt": "2026-12-04T16:33:53.000Z",
+  "points": 245,
+  "commentCount": 139,
+  "readingMinutes": 11,
+  "tldr": "Dmitry Frank names five levels of LLM use in coding, from vibezero (no LLM) to vibefull (nobody reads the code). Frank's default is vibetyping. The LLM writes the code, and Frank reads all of it and owns the design. Frank argues that LLMs type code well but pick poor abstractions. Quality depends on how a human used the AI, not on whether they used it.",
+  "article": {
+    "keyPoints": [
+      "The five levels are vibezero, vibereview, vibetyping, vibejunior and vibefull, and one project can use different levels for different parts.",
+      "For ordinary backend or frontend code in late 2026, the author sees almost no reason to type code by hand.",
+      "LLMs often choose wrong abstractions and over-engineer false corner cases, so code nobody reads builds tech debt fast.",
+      "In Frank's process the LLM proposes a design before the author shares one, then the author reviews its code and writes the commit message by hand.",
+      "Fresh LLM sessions on different models then review the commit with only the commit message as context.",
+      "An LLM cut the author's Montray app from an estimated 15 to 20 days of work to 2 to 4 days, which is why it got finished."
+    ],
+    "whyItMatters": "Read the original for the full step-by-step workflow and the vibe level the author picks for production code, tests, dev tools and throwaway scripts. It also has the author's examples of community AI policies, such as Foundry's 90% human-written rule, which the author calls the wrong measure."
+  },
+  "comments": {
+    "overview": "The thread was mostly friendly and practical. Many readers placed themselves on the scale or proposed levels it lacked. The sharpest arguments were about whether you can own code you never read, and whether unreviewed AI tests are safe.",
+    "themes": [
+      {
+        "title": "Unread AI tests and work pressure",
+        "synthesis": "One commenter said leadership pushes them toward vibefull whether they want it or not. A reply suggested asking whether a risk matters to the customer, and gave tautological AI unit tests as a cheap, harmless example. Others pushed back. A test you have not read may not test what its name says, and bad tests can lead an agent to break production code later. Another reply said the boss makes the speed choice, but the engineer takes the blame.",
+        "quotes": [
+          {
+            "author": "bob1029",
+            "text": "I was struggling with AI code reviews until I realized that all the unit tests it wrote won't actually break production. It doesn't matter if half of them are tautological bullshit.",
+            "commentId": 50764382
+          },
+          {
+            "author": "jghn",
+            "text": "I've found that this is not true and have encountered too many situations where these tests wind up become the reason an agent did something wacky in production code down the road.",
+            "commentId": 50767374
+          }
+        ]
+      },
+      {
+        "title": "Can you own code you never read?",
+        "synthesis": "Several readers questioned the vibejunior level. A former manager of hundreds of engineers said a senior who does not read a junior's code is not their senior. A reply noted that the author had delegated review too, so the real question is how to trust what the machine reports. Another commenter compared AI code to libraries we use without reading. People trust libraries because a maintained, versioned ecosystem stands behind them, and LLM output has none. A spec-first developer said their process was as reliable as a compiler. A critic answered that it was still vibe coding.",
+        "quotes": [
+          {
+            "author": "spit2wind",
+            "text": "But if the rate of new, unread code exceeds the rate of actually reading and understanding, I struggle to see how anyone can meaningfully say they own or control the code base.",
+            "commentId": 50781887
+          },
+          {
+            "author": "hologramofham",
+            "text": "There's no reliable ecosystem around LLM generated code except whatever guardrails and tests you implement yourself.",
+            "commentId": 50769423
+          }
+        ]
+      },
+      {
+        "title": "Spec-first workflows instead of review",
+        "synthesis": "Some developers described putting their effort into the spec instead of the review. They write precise models and rules, ask the LLM to list gaps in the spec, and point it at good examples in a mature codebase. Others found greenfield work harder and suggested smaller sessions with reusable building blocks. Doubters reported agents that added panics or code in unwanted places, even on frontier models.",
+        "quotes": [
+          {
+            "author": "CodeWriter23",
+            "text": "The design now has to encompass all the boundaries that I may have left to be implementation decisions while typing code in the past.",
+            "commentId": 50765684
+          },
+          {
+            "author": "schneems",
+            "text": "It CAN be very smart. It can also be very dumb sometimes.  Problem is, without introspection you never know which you're getting.",
+            "commentId": 50769690
+          }
+        ]
+      },
+      {
+        "title": "The scale and its names",
+        "synthesis": "Many readers found the vocabulary useful for debates where people talk past each other. Others disliked the word \"vibe\" for work where you read every line, and some preferred \"agentic engineering\". Readers proposed missing levels, such as LLM search, copying from an LLM example, and smart autocomplete. One reader linked an older numbered scale. The author answered that the levels are anchors on a continuous range and that names are easier to remember than numbers.",
+        "quotes": [
+          {
+            "author": "glimshe",
+            "text": "Some who's simply \"vibereviewing\" may be very comfortable with LLM use, while someone else who's being forced by their boss to be \"vibefull\" may not. These two people could feel exactly the same about LLMs, but would still fight when discussing in public.",
+            "commentId": 50763901
+          },
+          {
+            "author": "kyle-rb",
+            "text": "If you're reviewing all the code, then you're not relying on vibes, so \"vibetyping\" makes no sense to me.",
+            "commentId": 50765834
+          }
+        ]
+      },
+      {
+        "title": "Speed, skill and who can ship",
+        "synthesis": "A Korean freelancer said project timelines have roughly halved, so they cannot compete without AI code. They also said writing less code has weakened their ability to read it. An opponent answered that clients trust you to know what can go wrong, and vibe-coded systems cannot answer that. Others warned that cheap code invites feature sprawl. One reader described retro-computing hobbyists who are not developers but know enough to vibe code safely.",
+        "quotes": [
+          {
+            "author": "skydhash",
+            "text": "The main issue is that vibe-coded systems have no answer to \"what can goes wrong\" and have no remediation for anything.",
+            "commentId": 50765180
+          },
+          {
+            "author": "liampulles",
+            "text": "How do we avoid building an everything app, that's okay at a bunch of things but great at nothing? What crutch do I have to fall back on to push back against silly ideas?",
+            "commentId": 50772483
+          }
+        ]
+      }
+    ],
+    "consensus": "Most commenters agreed that how much you read should match the stakes. Throwaway tools and home projects can be vibefull. Long-lived production code needs a human who understands the design.",
+    "dissent": "A minority said even vibetyping erodes your own skill and wanted AI kept away from the keyboard. Others said modern models make reading most code unnecessary.",
+    "contrarian": {
+      "author": "4bpp",
+      "text": "This strikes me as similar to Gell-Mann amnesia (the older observation that people judge news reports to be incompetent and untruthful in areas of their expertise, but never let it affect their general trust for the news on topics outside of them).",
+      "commentId": 50769051,
+      "why": "The author trusts LLM code but rejects LLM prose, so the author's line may follow what the author cares about, not what LLMs do well."
+    }
+  },
+  "digestedAt": "2026-12-19T12:58:50.000Z"
+}

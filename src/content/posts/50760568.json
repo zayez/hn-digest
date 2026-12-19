@@ -1,0 +1,102 @@
+{
+  "hnId": 50760568,
+  "title": "Visited Links Are Purple",
+  "url": "https://dbushell.com/2026/11/16/visited-links/",
+  "domain": "dbushell.com",
+  "kind": "article",
+  "author": "surprisetalk",
+  "postedAt": "2026-12-04T13:40:08.000Z",
+  "points": 211,
+  "commentCount": 121,
+  "readingMinutes": 2,
+  "tldr": "Web developer David Bushell has started styling visited links on the Bushell blog, turning them from blue to purple. Bushell notes that Wikipedia, MDN and GOV.UK still mark visited links. WCAG 2.2 does not require the distinction. It also allows a low-contrast color difference between visited and unvisited links, because browser privacy rules limit visited styles.",
+  "article": {
+    "keyPoints": [
+      "Bushell realized the blog had never styled visited links and could not say why.",
+      "Bushell found that Wikipedia, MDN and the GOV.UK design system still style visited links, and BBC News turns them grey.",
+      "Visited links are now purple in the main body copy, but not in the large headings of the blog index.",
+      "WCAG 2.2 has no rule that visited links must look different from unvisited ones.",
+      "SC 1.4.1 says a color-only difference between visited and unvisited links is not a failure, even below 3:1 contrast.",
+      "Bushell judges a stronger visual marker would hurt readability, so blue and purple is enough."
+    ],
+    "whyItMatters": "The post takes two minutes and is mostly a personal decision. Front-end developers get the exact WCAG exception text and a pointer to Chromium's 2025 visited-link partitioning. The last section promotes the Bubbles RSS aggregator and has nothing to do with links."
+  },
+  "comments": {
+    "overview": "The thread is friendly and nostalgic, and splits on whether visited styling still helps anyone. A large subthread explained how :visited leaks browsing history and how browsers fight that. Other branches complained about designers breaking links, and one long side fight argued about the author's banner for Ladybird browser users.",
+    "themes": [
+      {
+        "title": "Useful on aggregators and docs, noise elsewhere",
+        "synthesis": "Supporters say visited styling helps when reading many linked pages over days, on docs sites, Wikipedia and HN's own front page. Skeptics say history does not sync across browsers and machines, a six-month-old visit is not a useful signal, and tabs replaced the need. A middle view holds that it depends on the page. Visited marks help on an index or link aggregator, and barely matter for links inside a blog post.",
+        "quotes": [
+          {
+            "author": "nicbou",
+            "text": "Imagine reading a bunch of interlinked pages over days or weeks. It becomes valuable to know that you've already visited and read the linked page.",
+            "commentId": 50792772
+          },
+          {
+            "author": "Retr0id",
+            "text": "If I open a math article and the introductory paragraph is entirely blue, I know I probably need to come back later once I've levelled up a bit.",
+            "commentId": 50794072
+          }
+        ]
+      },
+      {
+        "title": ":visited as a privacy leak",
+        "synthesis": "Commenters explained that sites once read link colors to learn which sites a visitor had seen. Browsers now lie to scripts about visited state, restrict :visited to color changes, and must render those styles in constant time to block timing attacks. One commenter showed that a color-blending trick by lcamtuf still works in Firefox but not in Chrome. Others objected that Chrome's per-site partitioning breaks the feature, since a link visited from another site no longer shows as visited.",
+        "quotes": [
+          {
+            "author": "int0x29",
+            "text": "This is one of the major reasons that any combined bits of CSS that can be applied to :visited must render in constant time and the unstyled rendering time must be the same.  If not you can measure the difference.",
+            "commentId": 50793012
+          },
+          {
+            "author": "socalgal2",
+            "text": "As for Chrome's partitioning, that's a poor experience for the user. I want to know if I've already visited a link regardless of which site I visited it from.",
+            "commentId": 50791899
+          }
+        ]
+      },
+      {
+        "title": "Stop breaking how links work",
+        "synthesis": "Many commenters used the post to list link habits they hate. These include black links with no underline, click handlers in place of real anchors, and blocked middle-click. Others named forced new tabs, scroll position lost on going back, and hidden scrollbars. One commenter pointed out that text-underline-offset fixes ugly underlines. Others argued that underlines add noise on link-heavy pages, and Wikipedia dropped them around 2005. The shared rule was to let the browser do its default job.",
+        "quotes": [
+          {
+            "author": "sham1",
+            "text": "I can't tell why people do this, the browsers already give you hyperlinks in a fairly accessible way for free, there should be no reason not to use that capability.",
+            "commentId": 50791849
+          },
+          {
+            "author": "carlosjobim",
+            "text": "Web designers stopped underlining links because the line was ugly and misconfigured by browsers. With the offset, underlines look really nice.",
+            "commentId": 50792197
+          }
+        ]
+      },
+      {
+        "title": "Color blindness",
+        "synthesis": "Color-blind readers disagreed with each other. One mildly red-green color-blind commenter sees blue and purple easily, while another with deuteranomaly cannot and recolors visited links red with an extension. A third said color-coded meaning fails about 10% of men. Replies pointed out that Mosaic first used a dashed underline for visited links, and that user stylesheets let readers add their own marker.",
+        "quotes": [
+          {
+            "author": "kps",
+            "text": "So even if you can't distinguish blue from purple, you can distinguish solid underline from dashed underline.",
+            "commentId": 50795726
+          },
+          {
+            "author": "nftu",
+            "text": "Also mildly red-green colorblind (deuteranomaly), and I have a *very* difficult time telling them apart. I use an extension to change visited links to red for that reason.",
+            "commentId": 50795527
+          }
+        ]
+      }
+    ],
+    "consensus": "Most commenters want links that look like links and behave the browser's default way. Visited styling is clearly useful on link lists such as HN and on Wikipedia.",
+    "dissent": "A steady minority finds visited colors useless or annoying. Browsing history differs per device, an old visit says nothing about whether the page was read, and tabs already track what is open.",
+    "contrarian": {
+      "author": "crazygringo",
+      "text": "And the fact that I visited a particular link six months ago and so it's purple is just pointless noise, because it has nothing to do with being recent.",
+      "commentId": 50796762,
+      "why": "It names the real flaw in the feature. Visited state never expires, so the color records old history instead of what the reader needs now."
+    }
+  },
+  "digestedAt": "2026-12-19T12:58:44.000Z"
+}

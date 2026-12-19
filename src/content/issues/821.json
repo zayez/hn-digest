@@ -1,0 +1,129 @@
+{
+  "number": 821,
+  "date": "2026-12-11",
+  "url": "https://buttondown.com/hacker-newsletter/archive/821/",
+  "posts": [
+    {
+      "post": "50783703",
+      "section": "Design",
+      "tier": "dontSkip",
+      "reason": "Names eight recurring visual and copy smells in LLM-generated interfaces, each with a cause, a fix and a closing audit checklist, and the large thread debates whether explaining the why helps agents follow it."
+    },
+    {
+      "post": "50763084",
+      "section": "Code",
+      "tier": "dontSkip",
+      "reason": "Lays out a spectrum of how much of the code a model writes, argues for designing with the model while reading and owning every line, and walks through that workflow step by step, with experienced engineers in the thread sharing concrete review practices."
+    },
+    {
+      "post": "50760374",
+      "section": "Working",
+      "tier": "dontSkip",
+      "reason": "A data-driven essay asking why working hours stopped falling while productivity rose, comparing the US with other rich countries and with union membership through BLS, EPI and OECD figures, and a huge thread disputes the framing."
+    },
+    {
+      "post": "50826306",
+      "section": "Favorites",
+      "tier": "worthYourTime",
+      "reason": "A long, heavily sourced argument that companies should pick more conservative post-quantum algorithms than the NSA recommends, built on the history of NSA standards work and the Dual_EC backdoor."
+    },
+    {
+      "post": "50778049",
+      "section": "Design",
+      "tier": "worthYourTime",
+      "reason": "An open-source design system for safety-critical maritime and industrial operator screens, and the thread, with commenters from industrial, aviation and design work, argues over label-value-unit layout and whether low contrast suits expert operators."
+    },
+    {
+      "post": "50820868",
+      "section": "Ask HN",
+      "tier": "worthYourTime",
+      "reason": "A thread of concrete recommendations for learning to write clear prose for engineers and stakeholders, from Zinsser and plain-language guidelines to practice habits, with experienced writers adding substance."
+    },
+    {
+      "post": "50787024",
+      "section": "Data",
+      "tier": "ifYouHaveAMinute",
+      "reason": "A long profile of how SQLite's small team keeps a decades-long commitment through full MC/DC test coverage, size discipline and tightly supervised agents, though commenters suspect the article itself was machine-written."
+    },
+    {
+      "post": "50790707",
+      "section": "Code",
+      "tier": "ifYouHaveAMinute",
+      "reason": "Argues that coding agents make bounded performance work cheap enough to do routinely, backed by the author's own small, admittedly non-rigorous experiments on a regex engine, ripgrep and a game AI."
+    },
+    {
+      "post": "50760568",
+      "section": "Design",
+      "tier": "ifYouHaveAMinute",
+      "reason": "A short case for keeping visited links purple in body copy, citing WCAG 1.4.1 and precedent from Wikipedia, MDN and GOV.UK, with a thread split on whether the distinction still helps."
+    },
+    {
+      "post": "50808749",
+      "section": "Ask HN",
+      "tier": "ifYouHaveAMinute",
+      "reason": "A developer describes burning out under AI-driven change and a long, mostly supportive thread offers concrete coping advice, such as keeping work from defining identity and structuring time off."
+    },
+    {
+      "post": "50747426",
+      "section": "Favorites",
+      "tier": "ifYouHaveAMinute",
+      "reason": "Trains a transformer that identifies chess players from move timings alone, with fair-test rules, ablations and cross-site experiments, and the author answers questions in the thread."
+    }
+  ],
+  "nearMisses": [
+    {
+      "title": "The bitter lesson ate your AI factory",
+      "section": "Favorites",
+      "domain": "zmievsa.org",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "hnId": 50727922
+    },
+    {
+      "title": "Is learning a waste of time?",
+      "section": "Ask HN",
+      "hnId": 50797973
+    },
+    {
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "section": "Code",
+      "domain": "github.com",
+      "url": "https://github.com/google/anneal",
+      "hnId": 50818064
+    },
+    {
+      "title": "Visualizing code helps a lot",
+      "section": "Code",
+      "domain": "robimoller.com",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "hnId": 50843876
+    },
+    {
+      "title": "Science fiction for people who hate science fiction",
+      "section": "Books",
+      "domain": "classicsofsciencefiction.com",
+      "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+      "hnId": 50777858
+    },
+    {
+      "title": "AI adoption is an org design problem",
+      "section": "Working",
+      "domain": "cottageindustry.ai",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "hnId": 50733215
+    },
+    {
+      "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
+      "section": "Learn",
+      "domain": "sciencealert.com",
+      "url": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
+      "hnId": 50831834
+    },
+    {
+      "title": "Programming Vehicles in Games",
+      "section": "Watching",
+      "domain": "wassimulator.com",
+      "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+      "hnId": 50837498
+    }
+  ]
+}

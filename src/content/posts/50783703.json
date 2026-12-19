@@ -1,0 +1,118 @@
+{
+  "hnId": 50783703,
+  "title": "LLM UI smells and how to avoid them",
+  "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "domain": "gist.github.com",
+  "kind": "article",
+  "author": "supermatt",
+  "postedAt": "2026-12-06T13:36:11.000Z",
+  "points": 1167,
+  "commentCount": 369,
+  "readingMinutes": 7,
+  "tldr": "A guide written for coding agents lists the UI habits that mark an interface as LLM-made. Its test comes from film: every flourish needs a motive, like showing state or directing attention. It catalogues eight smells, from monospace label stamps to pulsing status dots. Each smell comes with a cause and a fix.",
+  "article": {
+    "keyPoints": [
+      "The guide opens with a film-school rule that an unmotivated camera move is a director showing off. It applies the same test to UI. A flourish that does not show state or direct attention should be cut.",
+      "It gives three causes. Models converge on the average Tailwind and Dribbble page from 2019 to 2024. Hasty human raters reward output that looks high-effort. Prompt details leak into the copy.",
+      "Context leakage gets its own smell. A request to run code client-side turns into a \"100% Client-Side WebAssembly Processing\" header, and \"Built with Hugo\" ends up in a footer.",
+      "The visual smells start with tiny uppercase monospace \"eyebrow\" labels above headers and LIVE or VERIFIED badges on static pages. Others are indigo gradients with aurora blobs, cards nested in cards, and emoji on every heading.",
+      "Marketing copy is another smell, with verbs like Elevate, Supercharge and Unleash. The fix is literal copy, such as \"Assign bugs, track progress, and ship updates.\"",
+      "The last smell is the over-correction. Told to avoid purple, models drift to cream paper backgrounds, editorial serifs with JetBrains Mono, and terracotta accents. The closing rule is to delete any choice that exists only to show the creator could make it."
+    ],
+    "whyItMatters": "Anyone who builds interfaces with a coding agent can point the agent at the original as an audit pass. It has the full checklist table and the bad and good copy pairs this summary only samples. It has no screenshots, which many readers missed."
+  },
+  "comments": {
+    "overview": "The thread was big and mostly friendly to the guide's diagnosis. Many readers first attacked the gist itself as LLM-written and image-free. The author then explained it was never meant for human readers, and a moderator pinned that reply. The longest argument was about whether interfaces should be noticed at all, and whether chat agents will replace them.",
+    "themes": [
+      {
+        "title": "Context leakage is the worst smell",
+        "synthesis": "Commenters who build with agents named leaked prompt text as the smell they fight most. Examples were captions that restate a sorted table, a note that checkboxes stay checked, and labels that read like the model's instructions to itself. One reader framed the cause as the model lacking any sense of who a sentence is for. One dissent noted that \"processed locally\" can matter to users handling sensitive data.",
+        "quotes": [
+          {
+            "author": "parsimo2010",
+            "text": "I’ve told an LLM to keep a checkbox checked unless a user unchecks it and the LLM then adds a note on the UI “checkboxes stay checked until you uncheck them” and it is soooo frustrating. I told it to fix the UI state, and said nothing about a note.",
+            "commentId": 50784341
+          },
+          {
+            "author": "flowerthoughts",
+            "text": "Not having a \"me, you, them\" sense that separates instructions to \"you\" from information to \"them.\"",
+            "commentId": 50784690
+          }
+        ]
+      },
+      {
+        "title": "Should a UI be noticed at all?",
+        "synthesis": "The top reply argued that the ideal interface is one the user barely experiences. Supporters pointed to aviation's \"dark cockpit\" design, where normal state is boring and only problems light up. Others answered that games, fitness apps and brands use flourish on purpose, and that delight can be the function. That side settled on knowing the domain and audience over any universal rule.",
+        "quotes": [
+          {
+            "author": "sunrunner",
+            "text": "The modern interpretation of UX does seem to be that 'We must give the User an Experience (that they will remember)', while to me the ideal UX is the opposite: a User must rarely Experience anything.",
+            "commentId": 50784052
+          },
+          {
+            "author": "jjcm",
+            "text": "The only hard rule is know your domain and your audience. There's no single rule for UI/UX patterns that is always true.",
+            "commentId": 50788431
+          }
+        ]
+      },
+      {
+        "title": "The guide reads like LLM output",
+        "synthesis": "Dozens of comments called the gist AI slop, citing its title-case headings, lists and bold labels, and its lack of images. Others questioned the uncredited film quote, and one film-trained reader said the advice holds even if the quote is invented. The author confirmed the text was mostly generated from notes and meant only for agents. After that, several readers judged it useful for that purpose.",
+        "quotes": [
+          {
+            "author": "taylorfinley",
+            "text": "this is nearly 100% ai generated from a bunch of notes and feedback I gave my agents while building projects. I did a light edit pass on it.",
+            "commentId": 50785416
+          },
+          {
+            "author": "lomlobon",
+            "text": "This little article would really benefit from images.",
+            "commentId": 50784057
+          }
+        ]
+      },
+      {
+        "title": "Checklists versus direction",
+        "synthesis": "One reader ran the gist as an audit, and the agent caught smells the reader had missed. The author says its reasoning helps agents spot smells it never lists. Skeptics said a shared checklist only moves everyone to a new average. They argued the real fix is to tell the model the audience and tone first, or to iterate through several options. Several said they still review every UI change by hand.",
+        "quotes": [
+          {
+            "author": "crazygringo",
+            "text": "If you don't give it guidance on what aesthetic to choose, then yeah it's going to choose the generic purple/aurora and pulsing radar dots. Because they're popular.",
+            "commentId": 50785311
+          },
+          {
+            "author": "taylorfinley",
+            "text": "Using this gist I've seen agents identify things that aren't explicitly called out here but are symptoms of some of the causes called out in the gist.",
+            "commentId": 50789890
+          }
+        ]
+      },
+      {
+        "title": "Will agents replace bespoke UIs?",
+        "synthesis": "One commenter argued that line-of-business apps will give way to agents built on MCP extensions, with users shaping their own views. Opponents said ordinary users want stable screens they can see and click, and that a chat box hides what an app can do. A middle group wanted both, with a chat interface beside a button-based one.",
+        "quotes": [
+          {
+            "author": "troupo",
+            "text": "People don't want to talk to their computers for most tasks, and they don't want \"bespoke\" ever changing UIs.",
+            "commentId": 50787640
+          },
+          {
+            "author": "CharlieDigital",
+            "text": "Decades of research assumed and people still use Excel and PowerPoint because flexibility is king.",
+            "commentId": 50786188
+          }
+        ]
+      }
+    ],
+    "consensus": "The smells are real and easy to recognize, and context leakage in copy is the most common and most irritating one. Agents default to these patterns unless a person with taste steers them.",
+    "dissent": "Many said humans started these trends, with Apple and SaaS landing pages long before LLMs. Others said any style becomes slop once everyone uses it, so a list of banned looks only shifts the target.",
+    "contrarian": {
+      "author": "constantcrying",
+      "text": "If anyone remembers what the usual tech website/application looked like 5 years ago or so, they will understand that what AI is doing is creating a website which … would have been an incredibly strong signal that the project was done by competent developers, who put serious care into their product.",
+      "commentId": 50784857,
+      "why": "It treats slop as a signal that lost value through cheap copying, not as bad design, which explains why each fix becomes the next smell."
+    }
+  },
+  "digestedAt": "2026-12-19T12:58:54.000Z"
+}

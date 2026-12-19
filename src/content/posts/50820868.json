@@ -1,0 +1,104 @@
+{
+  "hnId": 50820868,
+  "title": "Ask HN: What are the best resources/examples for writing well?",
+  "kind": "discussion",
+  "author": "mobiuscog",
+  "postedAt": "2026-12-09T10:29:58.000Z",
+  "points": 435,
+  "commentCount": 245,
+  "tldr": "An Ask HN asks where to learn clear technical writing now that AI-generated text fills search results. The most recommended book is William Zinsser's On Writing Well. Joseph Williams' Style: Lessons in Clarity and Grace is the next most common pick, as a more systematic guide. Most commenters add that practice, hard cuts and a clear picture of the reader matter more than any book.",
+  "comments": {
+    "overview": "A warm, generous thread, mostly long lists of books, lectures and blogs. The arguments start where a recommendation meets a critic. Strunk and White, Stephen King and the claim that reading builds writing skill all draw fire. A smaller fight asks whether Claude's prose is bad at all.",
+    "themes": [
+      {
+        "title": "Which style books to trust",
+        "synthesis": "Zinsser's On Writing Well gets the most votes, praised for practical advice on cutting clutter. Williams' Style is the pick for readers who want principles instead of rules, and Pinker, Klinkenborg and McPhee come up often. The Elements of Style splits the thread: some keep their school copy, others cite the essay 50 Years of Stupid Grammar Advice or find Lanham's Revising Prose more useful. Stephen King's On Writing gets praise for habits and mockery for King's own prose.",
+        "quotes": [
+          {
+            "author": "jcalx",
+            "text": "Unlike a lot of prescriptive style guides, it offers guiding principles on what makes writing clearer for a reader, without presenting them as ironclad rules.",
+            "commentId": 50821894
+          },
+          {
+            "author": "avazhi",
+            "text": "Stephen King is a prolific author but the idea of taking writing advice from him will never not be funny to me.",
+            "commentId": 50832892
+          }
+        ]
+      },
+      {
+        "title": "Write for the reader's value",
+        "synthesis": "Many commenters say the core skill is knowing who reads the text and what they need. Larry McEnerney's lecture The Craft of Writing Effectively is the most shared link for this idea. Others offer the same lesson as empathy, as picking the two or three sentences a reader will remember, or as asking what made a concept hard to learn. One commenter notes that LLMs often assume context the prompter has but the reader lacks.",
+        "quotes": [
+          {
+            "author": "7373737373",
+            "text": "professional (scientific) writing is not for showing one's own understanding, like we are graded for in school, but for demonstrating the value of an idea FOR THE READER",
+            "commentId": 50826660
+          },
+          {
+            "author": "em500",
+            "text": "if you're fortunate enough to get some reader/listener's attention for 30-60min they will remember at most 2 or 3 sentences. First, figure out what you want those sentences to be.",
+            "commentId": 50821742
+          }
+        ]
+      },
+      {
+        "title": "Practice, cutting and an editor beat books",
+        "synthesis": "A large group says books about writing help less than writing a lot and deleting most of it. Their methods include drafting fast, returning a week later, cutting most of the draft and alternating writer and editor modes. Several say real feedback from an editor, copyeditor or tutor is the fastest teacher, and one veteran says to skip how-to books for 25 years. They disagree about reading: most call it essential, but one commenter ranks it a third-order factor at best.",
+        "quotes": [
+          {
+            "author": "topaz0",
+            "text": "Read good writing one thousand times more often than you read about good writing.",
+            "commentId": 50833473
+          },
+          {
+            "author": "cael450",
+            "text": "The key is to do something where you have to produce writing on a regular basis and there is someone reading it and providing feedback before the writing gets published.",
+            "commentId": 50827047
+          }
+        ]
+      },
+      {
+        "title": "Learn from good examples outside style guides",
+        "synthesis": "Commenters answer the request for examples with documents written to be used. They name old software manuals like Word 1.0 and Lotus 1-2-3, LEGO and IKEA instructions, the WWII manual Flight Thru Instruments and Julia Child's cookbooks. Others suggest Roger Ebert's reviews, legal complaints, math textbooks, standards documents, The Economist and Quanta Magazine. A technical writer reports that better docs cut support calls by 60%.",
+        "quotes": [
+          {
+            "author": "GarnetFloride",
+            "text": "I've been doing tech writing for 10 years and was able to decrease support calls by 60% and get our documentation so loved that in a customer satisfaction survey our docs were the second top thing of our strengths right after tech support.",
+            "commentId": 50831625
+          },
+          {
+            "author": "mannyv",
+            "text": "The manuals from the old days were really great at teaching you end-to-end.",
+            "commentId": 50826711
+          }
+        ]
+      },
+      {
+        "title": "Is AI prose actually bad?",
+        "synthesis": "Several commenters say AI text lists facts without connecting them into an argument. The original poster calls Claude's style an uncanny valley. Others push back: one finds Claude's writing clear, and another says many AI tells, like em dashes and bullet points, are techniques good writers were taught. Some people paste the advice in this thread into their Claude instructions, and one wants agent-written PR descriptions to read well.",
+        "quotes": [
+          {
+            "author": "codingdave",
+            "text": "It vomits out words, thoughts, facts without telling a story with them, as if just getting the words out is effective.",
+            "commentId": 50821319
+          },
+          {
+            "author": "Leftium",
+            "text": "Unfortunately the AI markers/tells are often actually techniques that good writers use (like em dashes.)",
+            "commentId": 50824354
+          }
+        ]
+      }
+    ],
+    "consensus": "Good writing comes from writing often, cutting without mercy and thinking hard about the reader. Zinsser's On Writing Well and Williams' Style are safe first books.",
+    "dissent": "A minority says the books matter little, and some say that wide reading does little for writing. Others reject the idea of one universal good style. Technical prose, fiction and business memos follow different rules, and a few find AI prose perfectly readable.",
+    "contrarian": {
+      "author": "brokegrammer",
+      "text": "The funny thing about AI written text is that it's more readable than human text, especially as a non-native English speaker.",
+      "commentId": 50833651,
+      "why": "The thread treats AI style as a defect, but plain, uniform prose may serve second-language readers better than the varied styles the thread praises."
+    }
+  },
+  "digestedAt": "2026-12-19T12:59:13.000Z"
+}

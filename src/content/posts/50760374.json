@@ -1,0 +1,118 @@
+{
+  "hnId": 50760374,
+  "title": "Why aren't we working less?",
+  "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+  "domain": "teodordermendzhiev.com",
+  "kind": "article",
+  "author": "tdermendjiev",
+  "postedAt": "2026-12-04T13:21:58.000Z",
+  "points": 373,
+  "commentCount": 525,
+  "readingMinutes": 11,
+  "tldr": "US output per hour has more than doubled since 1979, but American working hours stopped falling around 1980. Median pay rose only 13 to 30%, and most of the gap went to top earners and shareholders. Other rich countries cut hours through union deals and laws. The author blames a doubling of the global labor supply and asks whether AI will repeat it.",
+  "article": {
+    "keyPoints": [
+      "Keynes predicted a fifteen-hour week by 2030. Hours in rich countries fell by a third between 1870 and 1938, as workers took part of productivity gains as time.",
+      "US hours flattened after 1980 and fell only 7% in half a century, to 1,789 a year in 2023. Germany fell to 1,335 hours over the same period.",
+      "Nonfarm output per hour rose 138% since 1979. The median full-time worker's weekly earnings rose 13%. Bivens and Mishel find that about six-tenths of the gap went to the best-paid employees.",
+      "Labor's share of US income stayed between 62 and 66% from 1950 to 2000. It then fell to 56.8% by 2023. After-tax profits rose from about 6% to 10 to 12% of GDP, and S&P 500 firms paid out over 90% of earnings to shareholders.",
+      "Germany, France, Denmark and the Netherlands cut hours through negotiated deals and laws. Union membership fell almost everywhere, so the author looks one level lower, to the global labor supply.",
+      "Goodhart and Pradhan count a doubling of the labor supply available to rich countries between 1991 and 2018. The author argues that worker scarcity sets how much labor can demand, and institutions decide whether it comes as money or time."
+    ],
+    "whyItMatters": "The original has interactive charts and a source list for every number. Readers who want to check the data or follow the citations should open it. The AI section lists recent field studies with their exact effect sizes. It also says what the author has not checked, such as taxes and American preferences for income over leisure."
+  },
+  "comments": {
+    "overview": "The thread is large and heated, and mostly agrees that the gains did not reach workers. The longest argument was over whether competition makes long hours unavoidable unless a law stops it. A steady minority called the essay LLM-written slop and complained about its scroll-driven charts.",
+    "themes": [
+      {
+        "title": "Competition eats leisure unless a law stops it",
+        "synthesis": "The top comment says a firm that works 10 hours a week loses to one that works 40, so only legislation keeps hours down. Supporters called it a coordination problem and pointed to the Nordic sector-wide agreements. Critics demanded evidence, cited Gumroad, and argued that tired knowledge workers produce less per hour. One reply turned the logic around: if employers competed for workers, short-hour firms would win staff.",
+        "quotes": [
+          {
+            "author": "hyperpallium2",
+            "text": "Just to underline your point: a legislated 40-hour week prevents it being competed away; it creates a level playing field.",
+            "commentId": 50765486
+          },
+          {
+            "author": "thayne",
+            "text": "So if hours aren't going down, and pay isn't going up (much), then probably there isn't significant competition between employers for employees.",
+            "commentId": 50766039
+          }
+        ]
+      },
+      {
+        "title": "Part-time work is a cliff, not a dial",
+        "synthesis": "Several commenters said they would trade pay for time, but good jobs rarely allow it. Part-time roles often pay far less per hour and drop benefits. A few people did negotiate a 32-hour week, though one was let go just before the change began. Skeptics replied that most Americans would take a raise over shorter hours if offered the choice.",
+        "quotes": [
+          {
+            "author": "nonethewiser",
+            "text": "It's full time work and full pay and full benefits vs something like 67% of work, for 40% of the pay and no benefits. It's a terrible trade off.",
+            "commentId": 50761245
+          },
+          {
+            "author": "cwoolfe",
+            "text": "Working less is a choice many workers don't think they have; but you may be surprised what you can negotiate if you just ask. I've worked around 32 hours per week for most of my 15+ year career.",
+            "commentId": 50762573
+          }
+        ]
+      },
+      {
+        "title": "Housing and other scarce goods absorb the gains",
+        "synthesis": "Many argued that extra income goes straight into bidding wars for housing, schooling and healthcare. The two-income trap came up repeatedly. Once most couples have two earners, every family needs two to compete for homes. One commenter saw new childcare subsidies vanish into higher rents for the facilities. Others answered that consumer goods got much cheaper and that people chose bigger homes in richer suburbs.",
+        "quotes": [
+          {
+            "author": "vkou",
+            "text": "Prices for scarce supply-constrained goods (housing, education, healthcare) all rose way faster than 1:1.",
+            "commentId": 50763192
+          },
+          {
+            "author": "CalRobert",
+            "text": "If 10 people want 9 houses, the people will be forced to outbid each other for said homes.",
+            "commentId": 50760862
+          }
+        ]
+      },
+      {
+        "title": "Is work a burden or a source of meaning?",
+        "synthesis": "Some commenters said the rich work the most and that productive work is good for people. Others replied that the poorest also work the most, because they have no choice. A long sub-thread argued over BLS leisure data by income group. People who took years off said they were never bored. Others noted that loving your job is a privilege most people do not have.",
+        "quotes": [
+          {
+            "author": "RiverCrochet",
+            "text": "It's not \"the feeling of being productive\" that's good for the mind and soul, but the feeling of having control over your own life and destiny.",
+            "commentId": 50764223
+          },
+          {
+            "author": "bdnsn",
+            "text": "All people I've known who had a job that they loved have absolutely no idea what a privilege that is.",
+            "commentId": 50760998
+          }
+        ]
+      },
+      {
+        "title": "AI raises the workload, not the free time",
+        "synthesis": "Workers in software, banking and pharma said AI made them busier, because employers now expect several times the output. Others explained this with an endless backlog, since faster work simply pulls in the next task. One commenter said pay depends on how easy a worker is to replace, so the gains go to the top. These reports match the article's AI field studies.",
+        "quotes": [
+          {
+            "author": "epolanski",
+            "text": "I have never ever worked as much as I do now with AI, and so most of the people I know, because every company is arming for (imagined or real) competitors doing the same.",
+            "commentId": 50760952
+          },
+          {
+            "author": "glenngillen",
+            "text": "I've never worked anywhere that has at any point had an empty backlog.",
+            "commentId": 50763082
+          }
+        ]
+      }
+    ],
+    "consensus": "Most commenters agreed that productivity gains have not reached typical workers as shorter hours. They also agreed that shorter hours have historically come from organized pressure and law, not from the market on its own.",
+    "dissent": "A sizable minority said the 40-hour week reflects competition, human nature or real preferences for more income. Others attacked the essay itself as LLM-written, and one reader said they found about 18 overstated or loosely combined statistics in it.",
+    "contrarian": {
+      "author": "MostlyStable",
+      "text": "We are working about the same but spending significantly more time in \"leisure\" (retirement) than in the past, thanks to increased life expectancy. So that same working time is paying for a lot more non-working time.",
+      "commentId": 50763287,
+      "why": "It measures leisure over a lifetime instead of per week, and that view weakens the essay's premise that the gains bought no time."
+    }
+  },
+  "digestedAt": "2026-12-19T12:59:05.000Z"
+}

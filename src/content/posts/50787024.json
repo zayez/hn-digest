@@ -1,0 +1,70 @@
+{
+  "hnId": 50787024,
+  "title": "The Last Human Release of SQLite",
+  "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+  "domain": "hackernoon.com",
+  "kind": "article",
+  "author": "gok",
+  "postedAt": "2026-12-06T19:50:02.000Z",
+  "points": 114,
+  "commentCount": 11,
+  "readingMinutes": 23,
+  "tldr": "SQLite creator D. Richard Hipp says version 3.54.1 is the last release written entirely by humans. Since October 2026, AI-generated bug reports have reached as many as forty a day. Hipp's small team now fixes them with tightly supervised AI agents. Hipp credits SQLite's 100% MC/DC test suite for making that pace safe.",
+  "article": {
+    "keyPoints": [
+      "From mid-October 2026, AI-found bug reports reached ten to twenty a day, and sometimes over forty, against three or four before.",
+      "Many of the reports are false, because the AI misread the documentation, yet each one still needs analysis.",
+      "SQLite started in 2000 as a serverless database for Navy damage-control software that failed whenever its Informix server went down.",
+      "After a year of 60-hour weeks to reach 100% MC/DC test coverage, the Android crash reports stopped.",
+      "Hipp says full coverage and a 30-second test run let the team trust that a fix adds no new bugs.",
+      "Agents now propose patches and tests under close review on disposable cloud servers, because open-loop runs produced \"a ball of mud\"."
+    ],
+    "whyItMatters": "Read the original for Hipp's own words on feature regrets, the Airbus support deal behind the 2050 commitment, and why Hipp rejects a Rust rewrite. It is a long profile, and the summary keeps only the AI and testing thread. The profile also covers Hipp's business model and doubts about working until 2050."
+  },
+  "comments": {
+    "overview": "The small thread was warm toward Hipp and the article. The one real argument was whether the profile itself shows the marks of AI writing. Commenters saw that as ironic for a story about the last human-written SQLite release.",
+    "themes": [
+      {
+        "title": "Is the profile itself AI-written?",
+        "synthesis": "One commenter quoted the torpedo line and called it an obvious AI tell, which they found perverse in this article. Another asked if hunting for such tells gets tiring, and two replies said the tells stand out without any search. One reader still enjoyed the article but worried an author who let a model write might cut other corners. Another reader saw no AI marks at all and found it pleasant to read.",
+        "quotes": [
+          {
+            "author": "gjm11",
+            "text": "Not so much because it might be full of AI confabulations -- the models have got better at that lately -- as because if the author couldn't be bothered to write the text themself, I wonder what other corners they might have cut.",
+            "commentId": 50789997
+          },
+          {
+            "author": "abrookewood",
+            "text": "I'm normally pretty switched on to that, but didn't get that impression with this. I thought it was actually quite pleasant to read.",
+            "commentId": 50790302
+          }
+        ]
+      },
+      {
+        "title": "Praise for the slow, deliberate approach",
+        "synthesis": "Several readers liked Hipp's way of building software more than the article's AI news. They named Hipp's testing setup and rejection of Silicon Valley startup habits. One reader called the long piece worth reading for both the SQLite history and the AI material.",
+        "quotes": [
+          {
+            "author": "master_shubham",
+            "text": "I liked this article more for the fact that it goes against the traditional (Silicon Valley) culture of running startups that are blindly followed by people. It also shows the fruitfulness of deliberate design.",
+            "commentId": 50840488
+          }
+        ]
+      },
+      {
+        "title": "Why a HackerNoon post was vouched",
+        "synthesis": "HN had shadowbanned the HackerNoon domain, so the post needed a vouch to show up. A commenter vouched for it because more than ten separate users with long HN histories had submitted it. That commenter also judged it more careful than most HackerNoon posts.",
+        "quotes": [
+          {
+            "author": "minimaxir",
+            "text": "this post appears to have more effort and care than most HackerNoon posts (the domain itself was shadowbanned for awhile now for good reason)",
+            "commentId": 50787131
+          }
+        ]
+      }
+    ],
+    "consensus": "Most commenters found the article worth reading and admired how Hipp builds and tests SQLite.",
+    "dissent": "Several readers said the profile reads as AI-written, and one said that hurt their trust in its details."
+  },
+  "digestedAt": "2026-12-19T12:58:49.000Z"
+}

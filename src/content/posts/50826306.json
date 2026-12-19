@@ -1,0 +1,118 @@
+{
+  "hnId": 50826306,
+  "title": "The internet needs new locks. Don't let NSA pick them",
+  "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+  "domain": "soghoian.net",
+  "kind": "article",
+  "author": "charlieok",
+  "postedAt": "2026-12-09T18:16:47.000Z",
+  "points": 1320,
+  "commentCount": 555,
+  "readingMinutes": 17,
+  "tldr": "AI labs have found weaknesses in deployed elliptic-curve cryptography, and the world now has to replace it. Christopher Soghoian argues the replacements should be the most conservative options available, because AI will keep finding breaks. Soghoian says NSA's approved list is not the safest guide, pointing to its sabotage record and its habit of warning only through hints.",
+  "article": {
+    "keyPoints": [
+      "NSA's December 2 advisory approves only elliptic curves of 384 bits or more, which cryptographers read as a sign that 256-bit curves are broken. Chrome will stop trusting certificates on the most common 256-bit curve on March 15, 2027.",
+      "At NSA's request, Google, OpenAI and Anthropic paused AI cryptography research. Soghoian predicts researchers will move to open-weight Chinese models, which would hand Chinese firms valuable expertise.",
+      "If AI makes big codebreaking advances yearly instead of once a decade, adequate safety margins no longer hold. Soghoian argues for a larger 'crumple zone' of the most robust algorithms, even at some cost in speed.",
+      "NSA has hidden warnings before, quietly dropping 256-bit curves in 2015. It also planted a backdoor in the Dual_EC_DRBG standard, which Chinese hackers later used to decrypt Juniper VPN traffic.",
+      "For key exchange NSA picked ML-KEM, which rests on structured lattice math. Soghoian prefers FrodoKEM, which avoids that structure and has backing from the German, French and Dutch cybersecurity agencies, though its keys are about 14 times larger.",
+      "For signatures NSA left out hash-based SLH-DSA, the safest option. Soghoian urges European agencies to publish their own list with bigger margins than NSA's."
+    ],
+    "whyItMatters": "Engineers and security leads choosing post-quantum algorithms now should read it for the case against defaulting to NSA's list. The original also has the full Dual_EC and Juniper history and the sourcing behind each claim."
+  },
+  "comments": {
+    "overview": "The thread ran hot and sprawled. Its largest subthread argued about cash, crime and crypto-currency with little connection to the article. The on-topic debate was about whether ML-KEM skepticism has any expert support, whether NSA deserves trust, and whether anything is really broken.",
+    "themes": [
+      {
+        "title": "Do real cryptographers doubt ML-KEM?",
+        "synthesis": "Several commenters noted that Soghoian is a policy expert, not a cryptographer. tptacek said the cryptographers they talk to dismiss ML-KEM skepticism, and argued that ML-KEM is easier to implement safely than elliptic curves. Matthew Green, a cryptographer, answered with open doubt about that confidence and linked earlier warnings of their own about asymmetric cryptography. Others said experts agree on leaving 256-bit curves but not on what comes next, and that the real objection is to ML-KEM without a hybrid partner.",
+        "quotes": [
+          {
+            "author": "tptacek",
+            "text": "But I'd also like to know which cryptographers he's talked to that have trust issues with MLKEM. I'm on Slacks with a bunch of them, and all of them roll their eyes at MLKEM-skepticism.",
+            "commentId": 50827530
+          },
+          {
+            "author": "matthewdgreen",
+            "text": "Lord, give me the confidence of your Slack cryptographers.",
+            "commentId": 50829385
+          }
+        ]
+      },
+      {
+        "title": "Can NSA's advice be trusted?",
+        "synthesis": "Defenders cited DES, where NSA's secret S-box changes made the cipher stronger against differential cryptanalysis. One commenter argued that AI ends NSA's assumption that only it can use a backdoor, so planting one now is self-defeating. Critics replied that a spy agency does not reform after a scandal, and that its curves fail the SafeCurves criteria. Others said public cryptanalysis is what earns trust, though one reply listed many NIST standards that never went through a contest.",
+        "quotes": [
+          {
+            "author": "dualvariable",
+            "text": "The Dual_EC_DRBG fiasco is why the NSA is likely to be more trustworthy right about now, and we're more likely to get the DES S-boxes than the Dual_EC_DRBG backdoor.",
+            "commentId": 50832883
+          },
+          {
+            "author": "NewsaHackO",
+            "text": "If anything, they just learned they can not be as sloppy and need to implement more sophisticated methods.",
+            "commentId": 50834758
+          }
+        ]
+      },
+      {
+        "title": "Bitcoin as a canary for broken curves",
+        "synthesis": "One commenter called Bitcoin's secp256k1 curve the best canary possible, since a break would empty wallets in public. Replies doubted it. An agency or AI lab with a break would not reveal it by raiding wallets, and a thief would short Bitcoin or drain abandoned wallets quietly. Others noted that a safe secp256k1 says nothing about the curves the rest of the internet uses.",
+        "quotes": [
+          {
+            "author": "wat10000",
+            "text": "If the NSA or a similar agency breaks it, they're not going to waste their time and burn their secret by raiding Bitcoin.",
+            "commentId": 50828207
+          },
+          {
+            "author": "barnabee",
+            "text": "All the encryption the rest of the modern world relies on could be broken (perhaps by design) and bitcoin *might* still be fine.",
+            "commentId": 50829888
+          }
+        ]
+      },
+      {
+        "title": "Why not just use the biggest keys?",
+        "synthesis": "One commenter asked why the advice moves only to 384 bits instead of the largest keys available. Replies explained the costs. P-384 is three times slower than P-256, and post-quantum keys no longer fit a VPN handshake in one 1,500-byte packet. Smart cards also run on very little power. On signatures, commenters agreed that SLH-DSA suits software signing but argued over whether its size rules it out for SSH.",
+        "quotes": [
+          {
+            "author": "radlad",
+            "text": "Larger PQ keys and signatures make this infeasible. That means these programs now need to retain unauthenticated state before the handshake is complete.",
+            "commentId": 50827494
+          },
+          {
+            "author": "adrian_b",
+            "text": "On the other hand, SLH-DSA is a good choice for signing documents or software packages, where the size is much less important than long-term security.",
+            "commentId": 50828759
+          }
+        ]
+      },
+      {
+        "title": "Doubts about the break and the article",
+        "synthesis": "A group of commenters doubted that anything is broken. They noted that no proof is public and that the claims come from AI companies with an incentive to cause panic. Others objected to the article's style, and tptacek judged it LLM-edited. tptacek also faulted Soghoian for bringing Anthropic's lattice attack into an argument about ML-KEM. Many others simply praised the pun in the title.",
+        "quotes": [
+          {
+            "author": "Goto80",
+            "text": "Two AI companies with a huge pile of debt claim they have found something, but these companies have a history of spreading FUD and lies. The NSA possesses such a history, too.",
+            "commentId": 50838161
+          },
+          {
+            "author": "tptacek",
+            "text": "I doubt very much he can tell a real story about how the galactic QC attack Ant published is going to impact MLKEM. First do no harm, Christopher.",
+            "commentId": 50827117
+          }
+        ]
+      }
+    ],
+    "consensus": "Most commenters accepted that 256-bit curves must be retired and that hybrid schemes are the sensible step for now. They also agreed that nobody outside NSA and the labs knows exactly what is broken.",
+    "dissent": "Experienced practitioners such as tptacek rejected the article's case against ML-KEM. They called lattices well studied and said the author, not being a cryptographer, should not spread doubt about it.",
+    "contrarian": {
+      "author": "nullc",
+      "text": "One should assume that major states can just issue certs, and can do so while making it look like it was some kind of hack.",
+      "commentId": 50829201,
+      "why": "It notes that for websites the certificate authority system caps security against states, so ever-larger keys add little there."
+    }
+  },
+  "digestedAt": "2026-12-19T12:59:55.000Z"
+}

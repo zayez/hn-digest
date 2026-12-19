@@ -1,0 +1,91 @@
+{
+  "hnId": 50790707,
+  "title": "There's no reason for software to be slow anymore",
+  "url": "https://danluu.com/no-slow/",
+  "domain": "danluu.com",
+  "kind": "article",
+  "author": "HowardLien",
+  "postedAt": "2026-12-07T03:37:13.000Z",
+  "points": 73,
+  "commentCount": 35,
+  "readingMinutes": 20,
+  "tldr": "Coding agents have cut the cost of performance work by orders of magnitude. The author argues that optimizations once worth doing only at huge scale now take minutes of human time. Optimizing for one specific workload is now cheap too. Anyone who uses LLMs reasonably well should be able to ship software with decent performance.",
+  "article": {
+    "keyPoints": [
+      "An agent added a background native-code compiler to ripgrep in minutes of human time. On realistic holdout queries, this gave about a 7% speedup.",
+      "With no game AI background, the author built an Azul AI that the author says is the strongest in the world. It wins mostly on optimizations like multithreading, worth about 100 Elo per doubling of speed.",
+      "Optimizations used to cost days to verify, and agents cut that human time by 1000x or more. Many more small or uncertain optimizations are now worth trying.",
+      "On Anthropic's performance take-home, Claude beat a skilled performance engineer's result. The engineer said some of its ideas were ones they would never try without weeks of work.",
+      "Tuning the regex engine to the author's own ripgrep queries took two minutes to launch. After one pass it was 2% faster than standard ripgrep on held-out queries.",
+      "Agents still make bad choices and are poor at experimental design. A human must set up benchmarks and catch wrong changes."
+    ],
+    "whyItMatters": "Read the original for the numbers and the appendix on how Codex runs ripgrep. That appendix shows p50 patterns of 55 characters and queries that run for hours. The post is quick and non-rigorous by the author's own account, so treat the results as anecdotes."
+  },
+  "comments": {
+    "overview": "The thread is small and skeptical of the headline. Few commenters disputed that agents can optimize code. Most argued that slow software comes from defaults, architecture and business choices that cheap optimization does not touch.",
+    "themes": [
+      {
+        "title": "Agents optimize only when pushed",
+        "synthesis": "One Rust developer said an LLM's first fix for a write regression was to switch allocators, not to remove about 100k page faults. They have to ask for performance in every diff and know the principles themselves. Another developer cut endpoint latency by 1.5 seconds at p90 with agent help. They fixed classic N+1 queries they once had to fight for time to fix.",
+        "quotes": [
+          {
+            "author": "drbawb",
+            "text": "So, no, my experience has not been that optimization is 'solved' or 'free.' - I have to advocate for it EVERY diff.",
+            "commentId": 50798127
+          },
+          {
+            "author": "systemnate",
+            "text": "There was a lot of low hanging fruit via N+1 queries and the such. Stuff I've fixed many times in the past, but usually had to \"fight\" to get the time to work on it.",
+            "commentId": 50795641
+          }
+        ]
+      },
+      {
+        "title": "Slowness is a design and business choice",
+        "synthesis": "Commenters listed slow software that no engineering speedup reaches. Their examples were microservices adopted for their own sake, the Windows 11 start menu, the ChatGPT desktop app and websites full of tag manager scripts. The common point is that these products are slow because someone chose so or nobody owns the problem.",
+        "quotes": [
+          {
+            "author": "whynotmaybe",
+            "text": "Reminds me so much of a past discussion where \"they\" decided to implement micro-services and when I asked why, the answer was \"because we want to have micro-services\".",
+            "commentId": 50796928
+          },
+          {
+            "author": "Schlagbohrer",
+            "text": "It's a top end gaming PC and Windows can't load the start menu in less than 3 seconds!",
+            "commentId": 50797437
+          }
+        ]
+      },
+      {
+        "title": "Complexity limits and constant factors",
+        "synthesis": "One commenter argued that some games, like Path of Exile, are slow because the computation grows exponentially. Others pushed back hard. One said a hundred damage formulas fit easily in a 16ms frame, and another pointed to Factorio. A side argument held that a 2x constant-factor gain still matters in a game, even if the big-O does not change.",
+        "quotes": [
+          {
+            "author": "Cpoll",
+            "text": "A skill collides with 100 enemies, and it goes through a hundred formulae to figure out damage? That sounds like a lot, but it should easily come under 16ms on modest hardware.",
+            "commentId": 50803163
+          },
+          {
+            "author": "xyzsparetimexyz",
+            "text": "it's a video game. 2x is going from 20fps to 40fps. That's significant for low end PCs and laptops.",
+            "commentId": 50796865
+          }
+        ]
+      },
+      {
+        "title": "Games as an easy target",
+        "synthesis": "One commenter took the article's side for games. They said modders with Claude subscriptions now rewrite emulators and patch drivers. Speed is a goal that is easy to check, so they see no excuse for a game to launch with poor performance.",
+        "quotes": [
+          {
+            "author": "anon7000",
+            "text": "It’s like a purely technical goal. It’s not like AI generated art assets or UIs or gameplay. It’s just “does it run fast”",
+            "commentId": 50806519
+          }
+        ]
+      }
+    ],
+    "consensus": "Agents make performance work cheaper. They still need a human who knows what good performance looks like and who asks for it.",
+    "dissent": "Commenters said most slow software is not slow for lack of engineering effort. Architecture fads, ad scripts and product decisions cause it, and cheap optimization does not change those incentives."
+  },
+  "digestedAt": "2026-12-19T12:58:52.000Z"
+}

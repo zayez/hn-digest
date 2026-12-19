@@ -1,0 +1,113 @@
+{
+  "hnId": 50747426,
+  "title": "Fingerprinting Chess Players by Their Move Timings",
+  "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+  "domain": "healeycodes.com",
+  "kind": "article",
+  "author": "healeycodes",
+  "postedAt": "2026-12-03T15:40:53.000Z",
+  "points": 168,
+  "commentCount": 59,
+  "readingMinutes": 21,
+  "tldr": "A small transformer can pick out a titled chess player from 1,490 unseen candidates using 20 blitz games. Clock timings alone find the right player 34.1% of the time. Moves plus clock reach 75.5%. Late in a game, the clock carries more identity than the moves do.",
+  "article": {
+    "keyPoints": [
+      "The model turns each move into numbers, runs a 3-layer transformer over one game, and averages 20 games into one fingerprint per player.",
+      "The test enrols on earlier games and identifies on later ones, because a random split raised the combined score from 73% to 90% through same-day games.",
+      "Order matters in the clock, since shuffled think times identify 9.9% of players and think times in real order identify 23.4%.",
+      "By moves 31 to 45, the clock identifies 5.3% of players, about five times the 0.9% that moves identify.",
+      "After a loss, the next game's timing drifts from the player's usual fingerprint even though the moves do not.",
+      "A random delay of 0 to 0.3 s per move costs about 6 seconds a game and cuts clock-only identification from 45.2% to 3.4%."
+    ],
+    "whyItMatters": "Worth reading for anyone doing behavioral biometrics or careful ML evaluation. The original has the interactive charts, the slowest-thinking opening positions, the cross-site Lichess and Chess.com matching, and the compact PyTorch code for the featurizer, encoder, loss and test."
+  },
+  "comments": {
+    "overview": "A small, friendly thread. Most commenters compared the result to other behavioral fingerprints in games, telegraphy and keystrokes. A smaller group argued about privacy, cheat detection and a few points of method.",
+    "themes": [
+      {
+        "title": "Other games leak identity the same way",
+        "synthesis": "Commenters said StarCraft fans unmasked famous players on alt accounts from their control-group habits. League of Legends fans did the same with pros on new regional servers. The author said StarCraft 2 identification can pass 99% and Counter-Strike 96%, because replay files record how a player carries out a decision. They see chess clock times as the same kind of signal.",
+        "quotes": [
+          {
+            "author": "healeycodes",
+            "text": "Video game demos allow much stronger fingerprinting because they capture the _execution_ of a decision (not just the decision itself) which is partly why clock time helps so much with chess fingerprinting.",
+            "commentId": 50752687
+          },
+          {
+            "author": "Lapra",
+            "text": "In Starcraft, people could identify famous players playing on alt accounts purely by the patterns of their control-group usage.",
+            "commentId": 50752567
+          }
+        ]
+      },
+      {
+        "title": "The telegraph operator's fist",
+        "synthesis": "Several people linked the idea to the \"fist\" of a Morse operator, the rhythm that let listeners in the Second World War tell operators apart. One commenter cited keystroke-dynamics research as the modern form. Others said websites and banks already track scrolling and text selection as part of fraud checks.",
+        "quotes": [
+          {
+            "author": "goodmythical",
+            "text": "One can differentiate operators by the speed and cadence of their transmission.",
+            "commentId": 50755007
+          },
+          {
+            "author": "ivell",
+            "text": "This is part of usual fraud checks by banks.",
+            "commentId": 50760458
+          }
+        ]
+      },
+      {
+        "title": "Why a chess player would hide",
+        "synthesis": "One commenter proposed a script that randomizes move timing, which the article's own numbers support. Another asked why anyone would bother. The replies gave two reasons. Top players use anonymous accounts so rivals cannot see which openings they are preparing, and amateurs scout each other too. A wider privacy point followed: harmless signals such as gait or typing can be joined into a full profile.",
+        "quotes": [
+          {
+            "author": "lyu07282",
+            "text": "It's actually a huuuuge issue for professional chess players because knowing the training they do before a big match gives the opponent a big advantage in high-level chess. Like which openings they learned to refute.",
+            "commentId": 50756119
+          },
+          {
+            "author": "pizzly",
+            "text": "No privacy means all these data points (which by themselves may be harmless) get stitched together to infer your health, routines, relationships, and mental state.",
+            "commentId": 50755385
+          }
+        ]
+      },
+      {
+        "title": "Catching bots and cheaters",
+        "synthesis": "Some readers saw a use in detection. Bots behave identically, and a cheater's fingerprint might drift from their own baseline during the games where they cheat. One commenter wondered if this could have tested the Niemann suspicions. A skeptic replied that a bot could copy one recorded human and add noise.",
+        "quotes": [
+          {
+            "author": "jtw36jtw36",
+            "text": "Maybe a fingerprint is defined for every player on the platform, and then if they deviate from their fingerprint significantly enough over a few games, they get flagged?",
+            "commentId": 50763668
+          },
+          {
+            "author": "omgwtfbyobbq",
+            "text": "Why not just train/configure the bot based on a recording of a person and add a little randomness?",
+            "commentId": 50755681
+          }
+        ]
+      },
+      {
+        "title": "Questions about method",
+        "synthesis": "A few readers probed the findings. One asked how much a transformer gains over plain multinomial logistic regression. Another asked if the slower reply after an opponent's long think is just both players facing a hard position. Others asked whether rating changes explain how fast a fingerprint fades, and one blamed the Lichess and Chess.com gap on different premove behavior.",
+        "quotes": [
+          {
+            "author": "kqr",
+            "text": "I've done similar things (not in chess, though) but settled on a plain multinomial logistic regression. I wonder how much performance improves by using the more complicated machine learning model.",
+            "commentId": 50761231
+          }
+        ]
+      }
+    ],
+    "consensus": "Behavioral timing is a strong identifier, and commenters were not surprised it works in chess after seeing it in StarCraft, Morse code and keystrokes.",
+    "dissent": "A minority doubted the practical stakes or the method. They asked why an amateur would hide their timing, whether a simpler model would do as well, and whether bots could fake a human profile.",
+    "contrarian": {
+      "author": "kqr",
+      "text": "It's entirely unsurprising if that number is not corrected for situation complexity. Both players are likely to slow down in a complex situation.",
+      "commentId": 50761213,
+      "why": "It names a confound behind the tempo-copying finding, which other commenters explained with chess intuition instead."
+    }
+  },
+  "digestedAt": "2026-12-19T12:58:49Z"
+}

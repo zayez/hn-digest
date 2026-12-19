@@ -1,0 +1,113 @@
+{
+  "hnId": 50808749,
+  "title": "Ask HN: I'm burned out",
+  "kind": "discussion",
+  "author": "allanmacgregor",
+  "postedAt": "2026-12-08T14:25:02.000Z",
+  "points": 1172,
+  "commentCount": 661,
+  "tldr": "A developer in their 40s says AI coding tools let them build more than ever. They also feel more burned out than at any point in their career. Getting anyone to notice what they build feels harder, so the building feels pointless. The most common answer was to stop tying identity to work, build for yourself or people nearby, and rest.",
+  "article": {
+    "keyPoints": [
+      "The poster says they are excited about what agentic coding and frontier models make possible. They also say they have never been this burned out in their career.",
+      "They feel they cannot keep up. There are too many changes and too many ideas to explore, and their attention is spread thin.",
+      "Their ability to create has gone up. Getting what they build in front of people, and getting distribution, feels harder than ever.",
+      "They ask what the point of good software is if nobody pays attention. In their view everyone is saturated with new things, good and bad."
+    ],
+    "whyItMatters": "The post is five short paragraphs, and the thread is the reason to open it. It collects hundreds of firsthand accounts from developers, managers and founders. They describe burning out, quitting, retraining or finding a way to keep working with agents."
+  },
+  "comments": {
+    "overview": "The thread was warm and confessional, and it ran long. Most replies were people saying they feel the same and sharing what helped. One argument was whether the standard burnout advice works when your income is under threat. Another was whether AI changed the work or only its pace. A long side thread under the top comment turned into a debate about meaning and mortality.",
+    "themes": [
+      {
+        "title": "Keep work in a box",
+        "synthesis": "The top comment set the tone. Burnout eased when the commenter stopped letting work define who they were, and many agreed. One therapist's model called self-worth a set of pillars, so losing a job knocks out one pillar and not the whole base. Pushback was sharp. Some said 40 or more hours a week is a big part of life, and pretending otherwise is self-deception. Others said identity outside work does not pay a mortgage or keep a family housed.",
+        "quotes": [
+          {
+            "author": "retrac98",
+            "text": "The solution for me was to realize that work is only a small part of who I am, and building software products is just one of many skills I have.",
+            "commentId": 50811007
+          },
+          {
+            "author": "sph",
+            "text": "You spend at least 40 hours a week at work, the best 40 hours of your week. Telling yourself it’s just a small part of your life is lying to yourself and you better hope you never wake up to realise that.",
+            "commentId": 50820329
+          }
+        ]
+      },
+      {
+        "title": "Less effort, less reward",
+        "synthesis": "Several commenters framed burnout as effort that no longer pays back. One cited Hobfoll's Conservation of Resources theory, and another compared it to learned helplessness. By this account AI did not add hours. It removed the rewarding parts, such as solving the puzzle, writing code and getting credit. What remains is reviewing agent output, QA and micro-decisions. A middle manager and several engineers added that recognition dropped because bosses assume the model did the work.",
+        "quotes": [
+          {
+            "author": "maebert",
+            "text": "The AI burnout that most people are feeling shows this: the amount of work we have to put in actually shrank in many cases. However the work became a lot less rewarding for many of us.",
+            "commentId": 50817156
+          },
+          {
+            "author": "nkcodes",
+            "text": "All that's left for me is reviewing Claude's creativity and doing QA on whatever is coming out which is so fucking exhausting.",
+            "commentId": 50827288
+          }
+        ]
+      },
+      {
+        "title": "Agents as a slot machine",
+        "synthesis": "Many described the agent workflow itself as draining. People run several sessions at once, feel guilty about unused token quotas, and check agents from their phones after hours. One former founder called building with AI a dopamine injector that nearly cost them their marriage. The common fix was to work on one or two things at a time and stop when the agent gets ahead of your understanding. A few said they shut the agents off and go back to textbooks or hardware.",
+        "quotes": [
+          {
+            "author": "fathermarz",
+            "text": "I would get the rush of seeing my thing being built it near real time and then the drop would happen after it was built (now what). I would immediately move on to the next idea and up and down I went.",
+            "commentId": 50833911
+          },
+          {
+            "author": "estruyf",
+            "text": "Running more sessions in parallel didn't mean more got done; it meant more things were sitting there waiting. One or two at a time, finished, is underrated.",
+            "commentId": 50835939
+          }
+        ]
+      },
+      {
+        "title": "Everyone else has a replicator too",
+        "synthesis": "Many agreed with the poster's point about distribution. A two-person startup watched similar vibe-coded tools appear on its subreddit daily. An indie developer said their game, four years in the making, got no feedback anywhere. The most popular advice was to build for yourself, or for one local group you can meet in person. Others said to learn marketing or find clients first. A minority was blunt. If AI wrote it, the software is not amazing, and anyone can make the same thing.",
+        "quotes": [
+          {
+            "author": "UncleOxidant",
+            "text": "But now in the topically relevant subreddit, someone posts a similar vibe-coded thing just about everyday. If we had a window, it's closed now due to AI - but then again we couldn't have gotten this far this fast without AI.",
+            "commentId": 50816515
+          },
+          {
+            "author": "vintagedave",
+            "text": "Instead, connected in person, through that local group of people who need something, we have an audience of people who want us to build something and they may buy it.",
+            "commentId": 50810769
+          }
+        ]
+      },
+      {
+        "title": "Fear of the job market, and leaving it",
+        "synthesis": "Under the burnout talk sat economic fear. Laid-off developers described months of rejections, and some said they had put off buying a house or having kids. Several had already left or were planning to. They named trucking, nursing, mechatronics sold on Etsy, and warehouse work. A few warned that the next career may be automated too. One new trucker said a few years of a lower-paid job beats staying on a sinking ship.",
+        "quotes": [
+          {
+            "author": "irjustin",
+            "text": "What was once a pyramid where the top aged out and the younger stepped up is gone. Today it's a diamond and there are so many who have been laid off and can't get back in.",
+            "commentId": 50820780
+          },
+          {
+            "author": "lewiscollard",
+            "text": "This absolutely beats the alternative of locking myself to a sinking ship because the lifeboats don't look very comfortable.",
+            "commentId": 50825262
+          }
+        ]
+      }
+    ],
+    "consensus": "The poster is not alone, and many said so. Most agreed that recovery starts away from the screen, with exercise, nature, family and analog hobbies. Most also agreed that you do not have to keep up with every AI release.",
+    "dissent": "Many said the advice to care less is a luxury. It works for people with savings, senior networks or paid-off houses. Juniors, sole breadwinners and laid-off developers face a real income threat that calm cannot fix. Some also argued the poster was depressed or overwhelmed, not burned out. The poster said they were not depressed, only lost.",
+    "contrarian": {
+      "author": "Buttons840",
+      "text": "You can do more. Managers expect more. You have more responsibility and demands. You don't have any additional agency though. Burnout is the result.",
+      "commentId": 50811678,
+      "why": "It names the cause most replies skipped. Developers gained capacity but no say in what gets built, and the usual advice to do the minimum and go home quietly admits it."
+    }
+  },
+  "digestedAt": "2026-12-19T13:00:09.000Z"
+}

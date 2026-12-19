@@ -1,0 +1,119 @@
+{
+  "hnId": 50778049,
+  "title": "OpenBridge, a modern standard for industrial UIs",
+  "url": "https://www.openbridge.no",
+  "domain": "openbridge.no",
+  "kind": "article",
+  "author": "starkparker",
+  "postedAt": "2026-12-05T21:31:51.000Z",
+  "points": 543,
+  "commentCount": 129,
+  "readingMinutes": 5,
+  "tldr": "OpenBridge is an open-source design system for ship bridges and other industrial workplaces. It ships a Figma library, coded web components and an icon set. Norwegian and EU research projects have funded it since 2017. Its makers say one consistent interface cuts training costs and operator error.",
+  "article": {
+    "keyPoints": [
+      "OpenBridge presents itself as an open-source design system and guideline for interfaces in maritime and industrial workplaces.",
+      "Designers get a Figma component library. Developers get coded components on GitHub and in Storybook.",
+      "A dedicated icon set targets industrial HMI, with functional and semantic icons drawn for maritime use.",
+      "The system grew out of research projects since 2017, funded by the Research Council of Norway and the EU.",
+      "The makers claim standard interfaces lower training, development and procurement costs. They also claim consistency reduces human error.",
+      "The guideline aligns with existing maritime standards, so that interfaces built with it can pass approval."
+    ],
+    "whyItMatters": "The landing page is a pitch. Designers of control-room or vessel software should open the live demo and the Storybook to judge the components, the brightness modes and the code themselves."
+  },
+  "articleNote": "Landing page; key points describe the product as presented.",
+  "comments": {
+    "overview": "A busy and split thread. Many commenters judged the demo from the outside and called it low in contrast, hard to read or broken on phones. Others pushed back that the project comes from a funded research lab and that its users are trained operators. Most of the argument was about how much a trained user needs labels, units and contrast.",
+    "themes": [
+      {
+        "title": "Do experts need labels and units?",
+        "synthesis": "One commenter with industrial design experience attacked the demo's widgets for splitting numbers from tiny units. They argued for a label, then the value, then the unit, as people say it. Many replies disagreed. Operators look at the same screen all day, and pilots fly displays that show no units at all. They answered that cockpits drop units only where the size of a number already tells you what it is.",
+        "quotes": [
+          {
+            "author": "mopsi",
+            "text": "Placing different indications with similar magnitudes next to each other, with minimal visual differentiation, is not a good idea. People WILL misread them in stressful situations and act upon wrong information.",
+            "commentId": 50784085
+          },
+          {
+            "author": "t0mas88",
+            "text": "Ships are close to airplanes in the sense that everyone operating them will have extensive training. If you look at the same numbers in the same place every day, you don't need to waste space on units.",
+            "commentId": 50786738
+          }
+        ]
+      },
+      {
+        "title": "Contrast versus night vision",
+        "synthesis": "Critics called the grey-on-grey look unsafe and compared it badly with high-contrast cockpit standards like ARINC 661. Defenders said a bridge at night must stay dark so the crew can see outside. Others pointed out that the demo has night, dusk, day and bright modes, as the ECDIS display standard expects. Some critics still said ship bridges are often bright, and that many places require contrast adjustment by law.",
+        "quotes": [
+          {
+            "author": "Animats",
+            "text": "Most marine instruments are very high contrast. They have to be readable in conditions from bright sunlight to storms at night. The OpenBridge user interface is for a desktop in an office.",
+            "commentId": 50780397
+          },
+          {
+            "author": "rkagerer",
+            "text": "Ships tend to dim their bridge illumination at night, sometimes using muted red light similar to flashlights astronomers use.",
+            "commentId": 50782730
+          }
+        ]
+      },
+      {
+        "title": "Armchair critics or a real gap?",
+        "synthesis": "The top comment reminded the thread that a design school lab with research and industry funding built this to maritime standards. A reply said credentials do not settle quality, so the substance still needs arguing. Several commenters with industrial experience doubted the designers had ever watched operators work. Another, who has built similar systems, said critics were judging default component states, not a real product.",
+        "quotes": [
+          {
+            "author": "jcranmer",
+            "text": "It honestly looks like a user interface designed by UI designers whose knowledge of SCADA systems is \"I read the Wikipedia page on SCADA\" and have not seen one work in progress",
+            "commentId": 50781085
+          },
+          {
+            "author": "bythreads",
+            "text": "90% of the comments in the negative here fail to realize they are not looking at an implementation but a \"default state\" of composed components.",
+            "commentId": 50787865
+          }
+        ]
+      },
+      {
+        "title": "Screens for display, knobs for control",
+        "synthesis": "One commenter recalled a US Navy collision in which an on-screen control made it unclear which console was in charge. Others agreed that screens are good for showing information and bad for control. Wet hands and frozen systems make touch input risky at sea. One reader noted that OpenBridge covers mainly the display side, so physical controls can still sit beside it.",
+        "quotes": [
+          {
+            "author": "structural",
+            "text": "One of the issues has always been that these panes are great for displaying information and terrible for control.",
+            "commentId": 50779435
+          },
+          {
+            "author": "detourdog",
+            "text": "Touch UIs don’t work when wet and the physical feedback of a knob let’s one know that at least the knob is turned.",
+            "commentId": 50783620
+          }
+        ]
+      },
+      {
+        "title": "How open, and how well built",
+        "synthesis": "Several readers complained that most links lead to Figma, which asked them to sign in. Others pointed to the web components on GitHub. They are AGPL and become Apache 2.0 after 180 days. Web developers liked that the components use Lit. Many also found the site and components broken on phones and touch screens.",
+        "quotes": [
+          {
+            "author": "jeroenhd",
+            "text": "AGPL, and after 180 days Apache 2.0 (interesting model, probably to scare off the corpo freeloaders), so more than open enough.",
+            "commentId": 50779604
+          },
+          {
+            "author": "hunterloftis",
+            "text": "Even if touch device use is not a high priority, being totally broken on touch devices indicates misalignment with the modern web.",
+            "commentId": 50779933
+          }
+        ]
+      }
+    ],
+    "consensus": "Most agreed that interfaces for trained operators follow different rules from consumer apps. Most also agreed that the four lighting modes are a good idea. Several readers planned to copy them in ordinary web apps.",
+    "dissent": "A large group judged the visual design too low in contrast and too trendy for safety-critical use. They pointed to cockpit standards as the better model.",
+    "contrarian": {
+      "author": "moonlighter",
+      "text": "If they'd hypothetically standardize on OpenBridge, an important (to the vendor) differentiator wouldn't exist anymore. So, I don't see any incentive for the major players to adopt that.",
+      "commentId": 50779264,
+      "why": "Others argued about pixels. This commenter saw that big marine vendors sell their own interface as a feature, so a shared standard hurts them."
+    }
+  },
+  "digestedAt": "2026-12-19T12:59:02.000Z"
+}
