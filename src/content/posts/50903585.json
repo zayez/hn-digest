@@ -1,0 +1,78 @@
+{
+  "hnId": 50903585,
+  "title": "Principles of Loop Engineering",
+  "url": "https://jonathannen.com/principles-of-loop-engineering/",
+  "domain": "jonathannen.com",
+  "kind": "article",
+  "author": "goatley",
+  "postedAt": "2026-12-15T11:35:41.000Z",
+  "points": 588,
+  "commentCount": 399,
+  "readingMinutes": 11,
+  "tldr": "Jon Williams lists nine rules for AI agent loops that write, check and fix code without a human in each step. Each loop needs one measurable goal, a cap on open PRs, and a kill switch. Williams merges about 100 PRs a day this way. Throughput grows with the share of PRs that merge automatically, not with more human review.",
+  "article": {
+    "keyPoints": [
+      "A loop needs a measurable goal and a set tolerance for regression, with the ability to test, measure and revert changes.",
+      "Each loop stops at a limit of open PRs, because a queue of 500 unreviewed PRs only invites merge conflicts.",
+      "Throughput equals review capacity divided by one minus the automerge ratio. One day, 77 hand merges and 23% automerge gave 100 PRs.",
+      "Each output has one owning loop, so two agents do not undo each other's changes. For code, Williams pauses a loop when merge conflicts pass a threshold.",
+      "Agent instructions live in the repo, and a separate supervisor loop rewrites them, so one fix improves every later change.",
+      "Fast feedback keeps loops stable. Williams cut CI from ten minutes to ninety seconds. PRs graded C or worse fell from 33% in September to 8% in November."
+    ],
+    "whyItMatters": "Engineers who already run agents on a schedule get concrete numbers and mechanisms here. These include the throughput formula, the cold-read grader that compares a diff to its PR description, and lint errors written as prompts. The summary leaves out the Pyn examples, such as the agent that watches PostHog session recordings and fixes the bugs it sees."
+  },
+  "comments": {
+    "overview": "The thread is large and mostly skeptical, and much of it barely touches the article. Commenters argued over whether better models make structured loops unnecessary and whether code quality matters when agents write the code. One long side fight was about what TDD really is. Williams replied several times with details on CI speed, tooling and PR numbers.",
+    "themes": [
+      {
+        "title": "Do better models make loops unnecessary?",
+        "synthesis": "The top comment says frontier models now handle long tasks alone, and a detailed instruction file replaced the commenter's complex setup. Others answered that an app described in one paragraph is generic by definition, so it proves little. Some see loop design as work the next model will make obsolete, a version of the bitter lesson. A few replied that structure that helped weak models should still help strong ones.",
+        "quotes": [
+          { "author": "jrflo", "text": "The frontier models are just inherently good at long-horizon tasks. I realized that many of my convoluted harnesses can just be replaced by a detailed set of instructions.", "commentId": 50905623 },
+          { "author": "resonious", "text": "It's like working on software algorithms back in the 1980s and 90s; you make a big breakthrough, then it doesn't work on the next chip, which is fast enough to solve your problem without clever software.", "commentId": 50913534 }
+        ]
+      },
+      {
+        "title": "Does code quality matter if agents write the code?",
+        "synthesis": "One camp argues that much of what people call quality is only human readability, so working, tested code is good code. The other camp says architecture removes whole classes of bugs and keeps code changeable, and bloat also costs the model context. Critics also note that one-shot apps tend to be sloppy and that no new foundational software has come from them. Several commenters split the difference. Models do well on small, well-scoped tasks and badly on large designs.",
+        "quotes": [
+          { "author": "jrflo", "text": "Many of the things people deem \"code quality\" is actually just \"human legibility\", which I'm arguing won't matter anymore.", "commentId": 50905878 },
+          { "author": "solarwindy", "text": "If we characterise agentic engineering as a process of sampling token space, then the bad version sits on a *tiny*, high-entropy, bug-free island, surrounded by uncountably more broken implementations.", "commentId": 50907205 }
+        ]
+      },
+      {
+        "title": "TDD and tests as the feedback signal",
+        "synthesis": "A comment comparing loops to Kaizen started the thread's longest fight, about whether TDD helps and what it even means. One side says tests written first lock in guesses made with the least information. The other says refactoring and changing tests were always part of TDD. For agents, several commenters treat tests mainly as regression tripwires. Others warn that an agent writing its own tests can skip the test for the requirement it dropped.",
+        "quotes": [
+          { "author": "bensyverson", "text": "For me, TDD use in agentic coding is not about reasoning, it's about regression—creating tripwires based on current expectations.", "commentId": 50908153 },
+          { "author": "haraldwegner", "text": "The catch: the agent writes the tests as well. Everything is green, but the test for the one requirement it dropped doesn't exist.", "commentId": 50905177 }
+        ]
+      },
+      {
+        "title": "Software factories in practice",
+        "synthesis": "A SaaS builder running a ticket-to-PR factory reported months of edge cases before it became usable. The same builder said it now fixes its own bugs from Datadog, logs and Slack. Lab terms of service limit factory use of subscription plans. Others described failures. One team shipped thousands of empty PRs, and a solo builder ended up maintaining the machine more than doing the work. A few see the factory as waterfall rebuilt, and some suggest cheap models doing the work under a frontier model that reviews it.",
+        "quotes": [
+          { "author": "ttul", "text": "The reality was that I spend most of my time battling a billion edge cases that kept stopping production along the way. It turns out that one of the key things developers do all day is deal with tiny edge cases, one iteration at a time.", "commentId": 50906903 },
+          { "author": "cjonas", "text": "Triage agents would misdiagnose a problem or create a horrible \"solution\" and then it would get passed down and implemented like gospel.", "commentId": 50908889 }
+        ]
+      },
+      {
+        "title": "Old ideas under a new name",
+        "synthesis": "Many short comments call loop engineering a rename of cybernetics, control theory, Kaizen or Agile. Some suspect the post is LLM-written, citing the PR formula, and Williams replied that the post was not machine-written. Others see a push to make teams spend more tokens before prices rise. A related point is that agents run longer without feedback, which looks more like waterfall than Agile.",
+        "quotes": [
+          { "author": "dofm", "text": "it coincidentally builds a process that uses more and more tokens for an inevitable future where they aren't bundled anymore and they've got you by the word stems.", "commentId": 50903711 },
+          { "author": "jimbokun", "text": "Now we are designing agentic processes emphasizing agents running for as long as possible without getting any feedback.", "commentId": 50907053 }
+        ]
+      }
+    ],
+    "consensus": "Most commenters agree that agents need good checks and a clear goal, and that human review is still the bottleneck. Many also say the hard part is knowing what to build, not writing the code.",
+    "dissent": "A large group rejects the framing itself. To them, autonomous loops waste tokens, produce code nobody understands, and repackage old process ideas. They prefer one developer working closely with an agent, which some say gives a 2 to 5x speedup without a loss in quality.",
+    "contrarian": {
+      "author": "t9tokenbudget",
+      "text": "Translated to an agent loop, if your checker can only distinguish pass/fail, it cannot steer among the dozen different ways the work can be wrong — it just retries and hopes the next sample lands elsewhere. That argues for spending loop budget on richer, more specific failure signals before adding iterations.",
+      "commentId": 50905991,
+      "why": "Where others dismissed loops as renamed cybernetics, this comment takes one cybernetics law and turns it into a concrete design rule for agent checks."
+    }
+  },
+  "digestedAt": "2026-12-19T13:17:38.000Z"
+}

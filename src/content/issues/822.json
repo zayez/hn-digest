@@ -1,0 +1,121 @@
+{
+  "number": 822,
+  "date": "2026-12-18",
+  "url": "https://buttondown.com/hacker-newsletter/archive/822/",
+  "posts": [
+    {
+      "post": "50903585",
+      "section": "Code",
+      "tier": "dontSkip",
+      "reason": "Nine practitioner principles for running autonomous coding loops, from capping open PRs as backpressure to giving each loop one owner and a kill switch, backed by the author's own throughput and CI numbers, while the thread argues whether elaborate harnesses still pay off as models improve."
+    },
+    {
+      "post": "50906074",
+      "section": "Ask HN",
+      "tier": "dontSkip",
+      "reason": "A junior developer's worry about skill atrophy under coding agents draws experienced engineers into concrete advice (learn the layers below, read books, use models as Socratic tutors) and a real argument over whether writing code by hand still builds understanding."
+    },
+    {
+      "post": "50861500",
+      "section": "Favorites",
+      "tier": "worthYourTime",
+      "reason": "A former Foreign Service officer explains how diplomats build a slow, accurate picture of a country through cables and proxies rather than dramatic stories, with concrete examples and the 2002 Iraq WMD assessment as the failure case."
+    },
+    {
+      "post": "50932572",
+      "section": "Design",
+      "tier": "worthYourTime",
+      "reason": "A long, evidence-heavy essay that rejects the 'cycles of taste' defence of modern architecture, using preference surveys, depreciation and vintage-premium price data and redevelopment history, and a lively thread adds cost-disease explanations and examples from European cities."
+    },
+    {
+      "post": "50926093",
+      "section": "Favorites",
+      "tier": "worthYourTime",
+      "reason": "Walks step by step through evolving a personal coding font against a simulated model of the author's astigmatism, scored by a small character-recognition network, and the thread adds an optics expert's critique and other accessible fonts."
+    },
+    {
+      "post": "50865101",
+      "section": "Design",
+      "tier": "ifYouHaveAMinute",
+      "reason": "A small agent skill for less generic generated interfaces, shown with before-and-after screens, and the thread is the better half: practitioners trade concrete prompting tactics such as grounding agents in a design system and reusable components."
+    },
+    {
+      "post": "50852005",
+      "section": "Favorites",
+      "tier": "ifYouHaveAMinute",
+      "reason": "An investigative post on a US bill that could sweep in Chinese open-weight models and their derivatives, laying out itemized campaign-finance filings and lobbying behind it, while the thread disputes how far the bill would really reach."
+    },
+    {
+      "post": "50908326",
+      "section": "Ask HN",
+      "tier": "ifYouHaveAMinute",
+      "reason": "A simple observation, that teams build many small internal tools with AI but rarely use each other's, opens a thread of first-hand reports on shared versus personal tools, data correctness and The Mythical Man-Month."
+    },
+    {
+      "post": "50859459",
+      "section": "Favorites",
+      "tier": "ifYouHaveAMinute",
+      "reason": "A blind reader's short request that publishers ship plain text or Markdown next to PDFs, and a practical thread explains why PDFs lack semantic structure and what PDF/UA and HTML alternatives offer."
+    },
+    {
+      "post": "50859662",
+      "section": "Learn",
+      "tier": "ifYouHaveAMinute",
+      "reason": "A metascience investigation that finds about 380 papers whose 'data' look like default-seeded random number generator output, with the screening method, hit rates by journal and country, worked cases and open-source code."
+    }
+  ],
+  "nearMisses": [
+    {
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "section": "Favorites",
+      "domain": "news.ycombinator",
+      "hnId": 50927980
+    },
+    {
+      "title": "How do you deal with AI anxiety?",
+      "section": "Ask HN",
+      "hnId": 50890747
+    },
+    {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "section": "Data",
+      "domain": "danshapiro.com",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "hnId": 50863065
+    },
+    {
+      "title": "Ask HN: What are your favorite niche books?",
+      "section": "Books",
+      "domain": "news.ycombinator",
+      "hnId": 50865757
+    },
+    {
+      "title": "Bumbition – An alternative route to success in life",
+      "section": "Working",
+      "domain": "noahpinion.blog",
+      "url": "https://www.noahpinion.blog/p/bumbition",
+      "hnId": 50932152
+    },
+    {
+      "title": "I Miss My Humans",
+      "section": "Working",
+      "domain": "parand.com",
+      "url": "https://www.parand.com/i-miss-my-humans.html",
+      "hnId": 50938432
+    },
+    {
+      "title": "What Is Entropy? A Measure of Just How Little We Know",
+      "section": "Learn",
+      "domain": "quantamagazine.org",
+      "url": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/",
+      "hnId": 50873899
+    },
+    {
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "section": "Startup News",
+      "domain": "status.hashicorp.com",
+      "url": "https://status.hashicorp.com/",
+      "hnId": 50889233
+    }
+  ]
+}

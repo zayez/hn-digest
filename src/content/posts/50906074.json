@@ -1,0 +1,64 @@
+{
+  "hnId": 50906074,
+  "title": "Ask HN: How do I stop getting dumber",
+  "kind": "discussion",
+  "author": "akapadia4",
+  "postedAt": "2026-12-15T15:26:14.000Z",
+  "points": 680,
+  "commentCount": 468,
+  "tldr": "A junior developer ships much more with AI agents but retains little and skims the agent logs. How can they keep learning? The most common answer is to do some of the hard work yourself, without the AI. Many also said to use the AI as a tutor that quizzes you instead of one that writes the code.",
+  "comments": {
+    "overview": "A big, mostly sympathetic thread with a steady stream of practical tips. Under the tips ran a sharper argument about whether coding skill still matters at all. Another argument was about whether employers leave juniors any time to learn.",
+    "themes": [
+      {
+        "title": "Learning needs struggle",
+        "synthesis": "The largest group held that real learning comes only from effort, and that reading AI output or playing with AI-built explainers gives a feeling of understanding without the skill. Several cited spaced repetition and testing yourself after a week as the way to check whether anything stuck. A side debate asked whether long books, a good teacher or hands-on practice works best. Most agreed that a textbook counts only if you do its exercises.",
+        "quotes": [
+          { "author": "bocytron", "text": "In my opinion, playing with interactive explainers is understanding, but not really learning. You learn by practicing every day, in real life: that's how you build up a skill.", "commentId": 50907253 },
+          { "author": "freefaler", "text": "If I don't test myself, reproduce/rephrase what I learned, then I don't see lasting benefits, it's just an easy way to lie to myself that \"I'm learning\"", "commentId": 50908223 }
+        ]
+      },
+      {
+        "title": "Make the AI the tutor, not the worker",
+        "synthesis": "Many commenters use the same models to teach themselves. They name Jane Street's Socratic tutor skill, Claude Code's learning output style, AI-built exercise sets with tests, and prompts that forbid the model from giving answers. The common rule is to write more than you read: state your understanding first and let the model critique it. Skeptics said an AI tutor is a thin copy of a human one. They also said learning starts only when the tutor is gone.",
+        "quotes": [
+          { "author": "semitones", "text": "The most important thing here is, that you need to spend around 80-90% of your time writing your understanding or phrasing your question, and around 10-20% of your time reading the responses. This flips the interaction into an *active* (rather than passive) one", "commentId": 50908393 },
+          { "author": "genghisjahn", "text": "I got tired of not knowing this, so I had claude code make 17 exercises, easier to harder with tests that had to pass.  I'm slowly working through that and using the go spec to answer questions instead of asking claude", "commentId": 50907347 }
+        ]
+      },
+      {
+        "title": "Keep some coding by hand",
+        "synthesis": "A popular prescription was a fixed slice of AI-free work: personal projects, Advent of Code, textbook problems, or 30 minutes a day of hand coding. Some do this on work time and refuse to spend their evenings on it. Others keep the agent out of commits, PRs and their own shell to stay engaged. Pushback said toy projects cannot teach what real customers and changing requirements teach. One reply said 10% of your time spent the old way means learning at 10% of the old rate.",
+        "quotes": [
+          { "author": "iainctduncan", "text": "Anyone saying they can keep their coding chops up and continue learning to program better while only LLM-coding is kidding themselves. Reading something will never, ever be the same as *doing* something.", "commentId": 50906760 },
+          { "author": "jmfldn", "text": "Why should I spend my free time maintaining work skills that the work itself is eroding?", "commentId": 50911197 }
+        ]
+      },
+      {
+        "title": "Does coding skill still matter?",
+        "synthesis": "A sizable camp said the junior is worrying about the wrong skill. They argued that code is becoming like machine code after compilers, and that system design, product sense and talking to stakeholders now matter more. Opponents answered that abstractions leak and that business logic lives in the code. They added that verifying AI output now costs far more than generating it. Several veterans said they can no longer write assembly and do not miss it, while others still drop to it for performance work.",
+        "quotes": [
+          { "author": "selcuka", "text": "Both statements are correct, but the point is, we are heading for a future where nobody will need to understand the code. Only the output will matter.", "commentId": 50913006 },
+          { "author": "intended", "text": "Disagree - in the “olden” days, the cost of generation and verification were closer than they are today.", "commentId": 50916032 }
+        ]
+      },
+      {
+        "title": "Employers leave no time to learn",
+        "synthesis": "A bitter strand said the advice assumes a freedom many juniors lack. Commenters described companies that track AI usage, expect output at agent speed and fire people who slow down to check. One wrote, in a manager's voice, that nobody pays juniors to learn and that they must do it on their own time. A few managers disagreed and said they expect juniors to understand what they push.",
+        "quotes": [
+          { "author": "bluerooibos", "text": "Being curious requires time to do so.  When you're being asked to use AI to ship more and more, there's very little time left to understand what you're shipping at any real level of depth.", "commentId": 50911034 },
+          { "author": "throw-the-towel", "text": "some workplaces are now stuck in a Red Queen race where you don't have the time to be careful, you have to keep up with the rest of slop pushers. (Got me fired last month; of course that may just be a skill issue on my part.)", "commentId": 50906944 }
+        ]
+      }
+    ],
+    "consensus": "You learn only what you work through yourself. Worrying about it is a good sign. Stay curious, do hard things with some friction, and use the AI to question and test you.",
+    "dissent": "A strong minority said hand coding is becoming irrelevant and the junior should invest in design, product and people skills. A separate group said that under current workplace pressure, the advice to slow down and learn is not a real option.",
+    "contrarian": {
+      "author": "swatcoder",
+      "text": "The trap that most juniors fall into is that they just take a ticket, figure out the easiest way to do it, push the diff, and update the ticket status. Whether they do that little bit in middle or an agent does it doesn't really matter if that's all that's being done.",
+      "commentId": 50906779,
+      "why": "It says the problem is older than AI. Closing tickets without thinking ahead never taught juniors much, and the agent only makes that visible."
+    }
+  },
+  "digestedAt": "2026-12-19T13:17:27.000Z"
+}

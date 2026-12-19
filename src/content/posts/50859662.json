@@ -1,0 +1,77 @@
+{
+  "hnId": 50859662,
+  "title": "Detecting unreported random number generation in scientific papers",
+  "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+  "domain": "moreisdifferent.blog",
+  "kind": "article",
+  "author": "RachelF",
+  "postedAt": "2026-12-11T21:40:53.000Z",
+  "points": 531,
+  "commentCount": 172,
+  "readingMinutes": 23,
+  "tldr": "Some published papers present output from seeded random number generators as measured data. Dan Elton screened about eight million open-access papers on Europe PMC and flagged 423 with such data presented as real. The method regenerates sequences from common generators and seeds, such as NumPy with seed 42, and matches them against tables, supplements and vector figures. Elton estimates thousands more cases exist, and Elton has open-sourced the detector.",
+  "article": {
+    "keyPoints": [
+      "An anonymous PubPeer comment showed that points in a 2026 Nature Biomedical Engineering figure match NumPy output after np.random.seed(42), to three decimal places.",
+      "Elton's GPU code compares data extracted from tables, supplementary files and PDF vector graphics with precomputed sequences from many generators and seeds. An AI model then screens out innocent uses such as plot jitter or disclosed simulations.",
+      "The run took 8 to 9 days on one RTX 5090 and found about 5 hits per 100,000 papers. Elton personally reviewed 34 flagged cases, and the AI screener was right in 33.",
+      "Elton's case studies include a meta-analysis whose 40-row study table came from seed 42. Frontiers retracted it within days. A Mediterranean-diet trial used summary statistics as generator inputs, and its Zenodo data was labeled synthetic.",
+      "Elton asks readers not to judge a Nature Communications biosensor paper yet. Its supplementary data matches MATLAB's default generator, but the plotted figures may still be real.",
+      "A Fermi estimate puts detectable cases at about 0.025% of papers, or roughly 16,500 across OpenAlex's 66 million open-access PDFs. Findings with Python and seed 42 have grown since about 2022. Elton thinks people ask coding agents to generate synthetic data."
+    ],
+    "whyItMatters": "Research-integrity people and anyone who wants to run the open-source detector should read the original. It has the reproduction code for each case, the charts of generators, seeds and journals, and the screening process in detail."
+  },
+  "comments": {
+    "overview": "The thread was angry at the fraud and cynical about whether anything follows from catching it. The largest subthread argued over a proposal to retract every paper that cites a retracted one. A second group criticized Elton for citing Claude on points the accusations depend on.",
+    "themes": [
+      {
+        "title": "Should citing a retracted paper mean retraction?",
+        "synthesis": "The top comment proposed auto-retracting fake-data papers and any paper that cites a retracted one. Nearly everyone rejected the second idea: most citations are background, contrast or reviewer requests, so a retraction says little about the citing paper. Commenters preferred marking retracted references in bibliographies. A side argument over how rare negative citations are ended when one commenter showed that 31% of papers in the cited study had at least one.",
+        "quotes": [
+          { "author": "fabian2k", "text": "A paper might cite something like 50-100 sources. Some of them are for important results that support the new paper or are the base for some conclusions. But most of them are for other stuff like background in the introduction or various facts the new paper mentions, but that wouldn't invalidate its results if they were false.", "commentId": 50864777 },
+          { "author": "freehorse", "text": "In particular, in the article you cited, out of the 15,731 articles in the meta-analysis, 4,888 contained a negative citation, ie 31%, which in my view makes negative citations a not uncommon occurrence at all in science", "commentId": 50867580 }
+        ]
+      },
+      {
+        "title": "Institutions don't punish fraud",
+        "synthesis": "mike_hearn argued at length that universities, journals and funders ignore fraud, so detection tools change nothing. mike_hearn gave up their own LLM-based fraud hunting for that reason. Others proposed funding bans, lifetime publishing bans or ending tenure. Klaus23 thought media pressure can make institutions fold. mike_hearn also blamed Chinese medical fraud on promotion rules that tie doctors' careers to publication counts.",
+        "quotes": [
+          { "author": "mike_hearn", "text": "Even in the rare cases when they do, \"folding\" looks like merely marking a paper as retracted or - in very rare cases - firing the researcher, who will then be immediately hired into another role doing the same thing, quite often at the same institution.", "commentId": 50865363 },
+          { "author": "wrp", "text": "The system rewards those who play the game well, and part of that is pursuing publication quotas and grants regardless of research validity.", "commentId": 50865980 }
+        ]
+      },
+      {
+        "title": "Leaning on Claude weakens the case",
+        "synthesis": "Several readers disliked how often Elton wrote of asking Claude. The sharpest complaint was about the biosensor case, where Claude alone ruled out the RNG fitting the data by chance. Defenders said the attribution was honest and the matched data stands without Claude. Another commenter did a rough count of degrees of freedom and concluded that a 50-point match is far beyond chance.",
+        "quotes": [
+          { "author": "geoduck14", "text": "This is the exact point that should be investigated deeper, *this* is where the analysis should be.", "commentId": 50866279 },
+          { "author": "20k", "text": "You should be actually verifying if this is true when you're accusing people directly of research fraud", "commentId": 50866035 }
+        ]
+      },
+      {
+        "title": "Only the laziest fakers get caught",
+        "synthesis": "Commenters agreed the method finds only fixed, well-known seeds, so the real rate is higher. A timestamp seed, a cryptographic generator or a raster figure would defeat it. Others noted that 624 consecutive Mersenne Twister outputs reveal its state without guessing the seed. Some took comfort that dishonest data stays on record for better tools to find later.",
+        "quotes": [
+          { "author": "hannob", "text": "It only catches the papers using common RNGs with a detectable pattern. Anyone smart enough to use a cryptographically secure RNG when faking data cannot be detected like that.", "commentId": 50863167 },
+          { "author": "jsw97", "text": "We may not have the tools or ingenuity to find you yet, but someday we may. The data never goes away.", "commentId": 50862152 }
+        ]
+      },
+      {
+        "title": "Require code and data",
+        "synthesis": "Some wanted journals to treat a paper without public code and data as nonexistent. Others said published code still hides non-reproducible results, and fakers can upload fake data alongside it. Privacy law limits sharing medical data, though one commenter said US rules allow sharing once data is de-identified.",
+        "quotes": [
+          { "author": "igsomething", "text": "Modifying the values slightly, or generating new samples via PRNG within the specs, would yield results that didn't match the conclusion at all.", "commentId": 50864489 }
+        ]
+      }
+    ],
+    "consensus": "Presenting generator output as data is fraud, and the detector finds only the clumsiest cases. Automatic checks at submission would help.",
+    "dissent": "A minority found the article's rigor wanting, citing its reliance on Claude and the few overlay plots. mike_hearn and others argued the exercise is pointless because institutions never act.",
+    "contrarian": {
+      "author": "directevolve",
+      "text": "However, this particular data fabrication method may turn out to be biased toward specific fields or claims or impact tiers. I’d want to see if different fraud methods all cluster in specific fields or networks before becoming confident that the field/network is uniquely enriched in fraud.",
+      "commentId": 50868535,
+      "why": "The thread treated per-country and per-journal hit rates as a fraud ranking, but one crude method may only show who fakes data this way."
+    }
+  },
+  "digestedAt": "2026-12-19T13:17:01.000Z"
+}

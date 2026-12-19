@@ -1,0 +1,108 @@
+{
+  "hnId": 50859459,
+  "title": "A kind thing more people should do",
+  "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+  "domain": "unturnedhovel.bearblog.dev",
+  "kind": "article",
+  "author": "lioeters",
+  "postedAt": "2026-12-11T21:23:24.000Z",
+  "points": 261,
+  "commentCount": 81,
+  "readingMinutes": 2,
+  "tldr": "A tabletop RPG blogger who was born blind thanks two creators for a Braille edition of the game DURF. The author expects to lose their sight again someday. Tabletop RPGs lean hard on visual design, which shuts out visually impaired players. The author asks publishers for plain-text or Markdown editions without art, because PDFs work badly with screen readers.",
+  "article": {
+    "keyPoints": [
+      "The author was born blind with congenital nystagmus and learned Braille at a school for the blind.",
+      "Surgeries gave the author limited sight from about age six. A brain injury in high school then reset the coping habits the author's brain had built for nystagmus.",
+      "The author expects to lose their vision again and is studying Braille now to prepare for that.",
+      "The author calls the tabletop RPG hobby very hostile to people with poor sight, because it prizes visual design and art.",
+      "The author's standing request is Markdown or text files and art-free editions, since PDFs are hard to navigate with a screen reader.",
+      "Emiel Boven and Jennifer Chin's Braille transcription of DURF shows that creators can do much more. The author says it is the only RPG release that ever brought them to tears."
+    ],
+    "whyItMatters": "The post is short and personal. RPG and indie game publishers get a direct, low-cost request from a player who is losing access to the hobby. The summary cannot carry its tone."
+  },
+  "comments": {
+    "overview": "A warm thread that one of the Braille transcribers joined. Most of it moved from tabletop games to web accessibility. The longest argument was whether AI should make sites accessible for blind users, or help developers build accessible sites in the first place.",
+    "themes": [
+      {
+        "title": "AI on the reader's side or the builder's side",
+        "synthesis": "One commenter proposed that blind users run an AI agent to read and operate any page, so sites need not comply with WCAG. Others pushed back hard. Inference costs money that disabled people often lack, and a summary is not the real content. Several said AI makes it cheap for developers to write accessible code once, so there is no excuse left.",
+        "quotes": [
+          {
+            "author": "Tadpole9181",
+            "text": "In what world does it make more sense for hundreds of millions of people to pay for and require inference for every interaction they ever make on a computer instead of the developers just using the AIs to write websites correctly a single time?",
+            "commentId": 50862843
+          },
+          {
+            "author": "rickydroll",
+            "text": "People who are disabled are far less likely to have jobs, (23% versus 65% of their respective populations), frequently on starvation-level SSDI, and they got no spare money for tokens.",
+            "commentId": 50872200
+          }
+        ]
+      },
+      {
+        "title": "Do coding agents produce accessible code?",
+        "synthesis": "Reports split. Some said agents skip accessibility unless told, because they learned from decades of inaccessible code. Others said their AI-built sites score 100 on accessibility audits, or that an LLM audit found gaps they had missed. The shared advice was to put an explicit WCAG target in the agent's instructions and still test with people.",
+        "quotes": [
+          {
+            "author": "DicIfTEx",
+            "text": "In my experience of using multiple models, they *never* make things accessible by default. … They've been trained on, and reproduce the average of, decades of inaccessible code.",
+            "commentId": 50863534
+          },
+          {
+            "author": "qingcharles",
+            "text": "The sites I've been building for clients lately with AI have all got 100/100 scores for a11y without even prompting for it.",
+            "commentId": 50871550
+          }
+        ]
+      },
+      {
+        "title": "Why PDFs fail screen readers",
+        "synthesis": "The top thread explained the author's PDF complaint. A PDF holds drawing instructions with no semantic structure or text flow, so a screen reader must guess the reading order. Commenters noted the PDF/UA accessibility standard exists but most tools leave it off. The practical fix was to write in Markdown and generate the PDF and HTML from it.",
+        "quotes": [
+          {
+            "author": "thayne",
+            "text": "It is basically just instructions of how to draw on a page. And there isn't any text flow either. Every line of text is its own object, with no explicit link to other text objects.",
+            "commentId": 50862678
+          }
+        ]
+      },
+      {
+        "title": "Accessibility is cheap if planned early",
+        "synthesis": "Several commenters argued the cost is low. The common failures are missing labels, poor color contrast and broken keyboard access, and each has a quick check. Others added that building it in from the start costs little, while adding it later is expensive.",
+        "quotes": [
+          {
+            "author": "fuussssip",
+            "text": "The most significant barriers are typically missing or incorrect labels. Labelling your shit is not hard.",
+            "commentId": 50865990
+          },
+          {
+            "author": "GarnetFloride",
+            "text": "If you design in accessibility in at the beginning. It’s essentially free.",
+            "commentId": 50862708
+          }
+        ]
+      },
+      {
+        "title": "Braille and text-first games",
+        "synthesis": "Jennifer Chin, one of the transcribers, said the Braille work began as practice on CC-licensed TTRPG content. A Braille 3D-printing project said Braille books are very expensive and few blind people read Braille. Others pointed to text adventures, audio-only games and the Interactive Fiction Database as games that already work with screen readers.",
+        "quotes": [
+          {
+            "author": "ramity",
+            "text": "A very small fraction of the blind population can read braille. Even so, I argue that market is extremely underserved. Blind people very rarely own the books they read.",
+            "commentId": 50866689
+          }
+        ]
+      }
+    ],
+    "consensus": "Accessibility is mostly neglected because developers and publishers never think about it. Plain text and structured markup help blind readers far more than polished visual formats.",
+    "dissent": "A minority held that AI on the user's side already solves the problem. In their view, making every site comply is a waste of money for few users.",
+    "contrarian": {
+      "author": "komali2",
+      "text": "The vast majority of businesses in Taiwan operate out of spaces genuinely too tiny to facilitate a wheelchair accessible bathroom, without basically nuking the available kitchen space or reducing table count to below an amount that allows for sufficient daily margin.",
+      "commentId": 50862825,
+      "why": "It supports accessibility rules but names a real case where strict enforcement would close most small businesses, a tradeoff the rest of the thread skipped."
+    }
+  },
+  "digestedAt": "2026-12-19T13:17:08.000Z"
+}

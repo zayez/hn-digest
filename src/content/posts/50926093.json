@@ -1,0 +1,118 @@
+{
+  "hnId": 50926093,
+  "title": "Evolving a Coding Font for Astigmatism",
+  "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+  "domain": "healeycodes.com",
+  "kind": "article",
+  "author": "evakhoury",
+  "postedAt": "2026-12-16T21:03:11.000Z",
+  "points": 288,
+  "commentCount": 78,
+  "readingMinutes": 8,
+  "tldr": "A developer with mild vertical astigmatism grew a personal coding font called Astigmo by optimization. A small neural network judged each candidate glyph through a simulated vertical blur. An agent-run evolution loop kept only fonts that scored better. The author still recommends Atkinson Hyperlegible Mono to other astigmatic readers.",
+  "article": {
+    "keyPoints": [
+      "The author models their astigmatism as a short, near-vertical streak, so vertical strokes survive the blur and horizontal strokes fade.",
+      "A small neural network, trained on 465 real fonts under that blur, tries to name the middle character of a three-character strip.",
+      "Each glyph is up to six pen strokes whose parameters gradient descent tunes against the reader's score, with penalties for specks, kinks and extra strokes.",
+      "Pure optimization from random strokes looked like a ransom note. A pull toward six favorite fonts fixed that, but the result looked like a blend of them.",
+      "Claude ran the evolution loop for about 10 hours and 243 children, and the author removed the pull halfway to let new shapes appear.",
+      "The author steered taste from their phone every few hours and fixed details like a short d stalk by hand outside the loop."
+    ],
+    "whyItMatters": "Read the original for the images. They show the blur model, the scored strips, the stroke layout and how glyphs change over the run. It also has a short, practical lesson on where a human should sit in an agent's loop."
+  },
+  "comments": {
+    "overview": "The thread is friendly but skeptical. Many commenters joked about the sideways sofa posture. Several astigmatic readers said Astigmo was harder for them to read, and the more technical replies debated whether software can undo optical blur at all.",
+    "themes": [
+      {
+        "title": "Can software undo the blur?",
+        "synthesis": "One commenter asked whether an inverse sharpening filter, built from a prescription, could cancel the blur. Replies said the inverse kernel needs negative values, which costs most of the contrast or creates ringing. One commenter tried it and found it works for a camera's blur but not for their own eyes. Others hoped eye-tracked headsets with OLED panels could make it practical.",
+        "quotes": [
+          {
+            "author": "GrantMoyer",
+            "text": "I've tried deconvolving images for optical blur. It's pretty easy for a camera's blur — practically just a disk blur — but it basically didn't work at all for my eyes.",
+            "commentId": 50945260
+          },
+          {
+            "author": "gsliepen",
+            "text": "A grey background will decrease the contrast by a large amount, so it might not be worth it.",
+            "commentId": 50943812
+          }
+        ]
+      },
+      {
+        "title": "Astigmatism is personal, and the font did not work for others",
+        "synthesis": "Several readers with astigmatism said Astigmo was harder to read than normal fonts. Others said it felt noisy or uncomfortable. Commenters pointed out that axis and strength differ per eye, so one tuned font cannot serve everyone. Some proposed a generator that builds a font from each reader's own blur, including irregular cases like keratoconus.",
+        "quotes": [
+          {
+            "author": "caymanjim",
+            "text": "As someone with pretty bad astigmatism, I find this font far, far harder to read than any normal font.",
+            "commentId": 50947254
+          },
+          {
+            "author": "voiprodrigo",
+            "text": "So, what would be really potentially amazing would be to take this concept a step further and create some sort of an engine to generate an individually tailored font, that anyone could use to generate the best possible font for their own astigmatism, regular or irregular.",
+            "commentId": 50946480
+          }
+        ]
+      },
+      {
+        "title": "Correct the eye instead",
+        "synthesis": "A long comment argued for toric soft contact lenses, because glasses correct poorly when the eyes look off-axis. One reply noted that toric lenses are weighted and would rotate when the author lies on one side. Others reported dry eyes with contacts, or worse results than glasses. Some keep light glasses for lying down, and one used a finger pinhole when their glasses broke.",
+        "quotes": [
+          {
+            "author": "r4t4t4k",
+            "text": "The weight in each lens would rotate them 90deg, in the body position he described, probably making his vision even worse than non-toric lenses.",
+            "commentId": 50948322
+          },
+          {
+            "author": "thequux",
+            "text": "In the end, the best technique I found for dealing with it was making a pinhole with my fingers and looking through it; reducing aperture reduces *all* aberrations",
+            "commentId": 50939943
+          }
+        ]
+      },
+      {
+        "title": "What already helps on screen",
+        "synthesis": "Commenters shared setups that work for them. Atkinson Hyperlegible got the most praise, and one commenter made a narrower fork of the mono version. Others named Hack with Solarized Dark, Monaco without anti-aliasing, DejaVu Sans Mono, larger fonts and light themes. A few blamed halation in dark mode and said low contrast helps, even against WCAG guidance.",
+        "quotes": [
+          {
+            "author": "axetheone",
+            "text": "In order to minimize blurry text a sensible default approach would be: 1) Wear astigmatism correcting glasses (obvious...) 2) Favor integer scaling 3) On lower-density screens disable font anti-aliasing in as many apps as possible 4) Use fonts that work without anti-aliasing like Monaco, Arial, Verdana, etc.",
+            "commentId": 50939460
+          },
+          {
+            "author": "ValentineC",
+            "text": "I found that low contrast helps a lot, but I need to occasionally fight the WCAG AA contrast \"best practices\".",
+            "commentId": 50946851
+          }
+        ]
+      },
+      {
+        "title": "The sofa posture",
+        "synthesis": "The author's sideways working position drew more replies than any single font detail, most of them jokes. Some commenters claimed lying on one side can cause or worsen astigmatism. Others asked for a source and called eye-care advice folklore. The author explained that the laptop's back rests against the sofa to push back on the typing.",
+        "quotes": [
+          {
+            "author": "jasonpeacock",
+            "text": "I felt a great disturbance in the Force, as if millions of Ergonomic Assessors suddenly cried out in terror.",
+            "commentId": 50938149
+          },
+          {
+            "author": "healeycodes",
+            "text": "The back of the laptop needs to be against something hard (like the sofa) so it pushes back a bit.",
+            "commentId": 50950105
+          }
+        ]
+      }
+    ],
+    "consensus": "Commenters liked the project as an experiment. They agreed that astigmatism differs too much between people for one font to fit all, and that proper correction or a proven font like Atkinson Hyperlegible is the practical choice.",
+    "dissent": "Some astigmatic readers found Astigmo harder to read, not easier. Others doubted the premise, saying good glasses or contacts make a special font unnecessary.",
+    "contrarian": {
+      "author": "parasti",
+      "text": "I've wanted an astigmatism filter forever, one that cancels out the single-eye double vision on the entire screen (I've never really viewed mine as a smear but as multiple images overlapping).",
+      "commentId": 50938088,
+      "why": "It questions the article's blur model itself, since some astigmatic eyes see overlapping copies instead of a streak."
+    }
+  },
+  "digestedAt": "2026-12-19T13:16:56.000Z"
+}

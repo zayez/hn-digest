@@ -1,0 +1,104 @@
+{
+  "hnId": 50908326,
+  "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+  "kind": "discussion",
+  "author": "ex-aws-dude",
+  "postedAt": "2026-12-15T18:02:09.000Z",
+  "points": 430,
+  "commentCount": 344,
+  "tldr": "The poster sees coworkers demo many AI-built internal tools, yet each person only uses their own. Most commenters see the same pattern. Building a personal tool now takes minutes. Making one that others will adopt still takes design, documentation, support and long-term ownership.",
+  "comments": {
+    "overview": "A large, mostly calm thread of firsthand reports. A long tail of one-line answers splits between \"no, I build my own\" and \"yes, one or two\". The most detailed comments explain why sharing stays expensive. A side debate asks whether software is still a product at all.",
+    "themes": [
+      {
+        "title": "A tool for others is still a different job",
+        "synthesis": "The top comment says a shared tool needs an interface, documentation, error handling and a support line. That makes it at least three times harder than a personal one. AI makes the code cheaper, but it leaves that extra work in place. One commenter frames it as coordination cost against duplication cost, where AI cut only duplication. A team that builds blessed internal tools with AI agrees: the hard part is requirements and rollout, and that work looks more like a product manager's job.",
+        "quotes": [
+          {
+            "author": "ineptech",
+            "text": "Whether to share a tool or keep it to yourself is a trade-off between the cost of coordination and the cost of duplication, and what vibe coding did is make one of those cheaper but not the other one.",
+            "commentId": 50911385
+          },
+          {
+            "author": "libraryofbabel",
+            "text": "This is not about the time to manifest code into being (that is easy either way), it's all about figuring out requirements and how the tool fits into the organization",
+            "commentId": 50911860
+          }
+        ]
+      },
+      {
+        "title": "Personal, disposable software is fine",
+        "synthesis": "Many commenters do not see a problem. They treat tools as throwaway and fitted to one person's workflow, closer to a bashrc than a product. Instead of adopting a coworker's tool, they point their agent at it, copy the ideas, and rebuild. A side thread argued over whether apps are now like meeting notes. Skeptics answered that people still pay for software that just works, and that the last 10% is what costs money.",
+        "quotes": [
+          {
+            "author": "spiffytech",
+            "text": "For tools with a clear \"done\", using someone's tool as a starting point for your own is now cheaper than agreeing on how you both want a single tool to work.",
+            "commentId": 50911100
+          },
+          {
+            "author": "segbrk",
+            "text": "Not only do you get the exact features you want, but you have the _context_ that got you there, so your agent is primed to fix bugs or make improvements. The context is more valuable than the code.",
+            "commentId": 50910766
+          }
+        ]
+      },
+      {
+        "title": "The tools that get used have an owner",
+        "synthesis": "The success stories share a pattern. Someone keeps maintaining the tool, takes feedback, and treats users like customers. Other cases had several contributors, a roadmap, or a team that designed the tool together. Commenters set simple adoption tests. Has the builder used it for a month, and will they still fix bugs? One engineer shared a tool and found that supporting its users cost them part of the time it saved them.",
+        "quotes": [
+          {
+            "author": "erulabs",
+            "text": "we probably launch 2 tools for every 1 that survives, the ones that survive are very useful but they only survive because >1 person contributes.",
+            "commentId": 50909000
+          },
+          {
+            "author": "absoluteunit1",
+            "text": "If a coworker whips something out and then never checks a bug report, improved the product, etc why would I commit time to using it if they won't do so in working on it",
+            "commentId": 50917361
+          }
+        ]
+      },
+      {
+        "title": "Shared backends, personal front-ends",
+        "synthesis": "Several commenters say the duplication matters when tools report the same numbers. Different dashboards give different results, and managers end up enforcing one source of truth. A common proposal is to centralize data, APIs, auth and MCP servers, then let each person build their own client on top. Others run internal registries or hosting platforms. One commenter said a registry makes the problem worse, because rejected tools just go unregistered. Several founders promoted their own hosting platforms in the thread.",
+        "quotes": [
+          {
+            "author": "onion2k",
+            "text": "everyone was coding their own tool and using it to say things about what was happening, and no one's numbers were the same.",
+            "commentId": 50911048
+          },
+          {
+            "author": "__MatrixMan__",
+            "text": "We maintain API's for each other, we make clients for ourselves.",
+            "commentId": 50915430
+          }
+        ]
+      },
+      {
+        "title": "Trust, breakage and security",
+        "synthesis": "Skeptics describe coworkers' tools that fail to build, use 90% CPU, hardcode the creator's home path, or change their UI every week. Because nobody followed a normal review process, readers cannot tell which assumptions a tool makes. Others worry about unvetted dependencies on every laptop and about shadow IT holding company data. A few refuse to run vibe-coded tools at all.",
+        "quotes": [
+          {
+            "author": "zmmmmm",
+            "text": "You just don't know what assumptions were baked in, because none of the usual process was executed around them.",
+            "commentId": 50912771
+          },
+          {
+            "author": "ActionHank",
+            "text": "I don't want to be the beta tester for your vibe-and-forget side project.",
+            "commentId": 50910144
+          }
+        ]
+      }
+    ],
+    "consensus": "AI made building a tool cheap, but it did not make sharing one cheap. Adoption still depends on someone owning the tool, supporting it, and fitting it to how other people work.",
+    "dissent": "A minority reports heavy use of coworkers' tools, from embedded developer clients to a Harvest clone the whole team adopted. They credit builders who care about quality, and agents that can read and reuse code for the user.",
+    "contrarian": {
+      "author": "dvdhsu",
+      "text": "The fact is that the majority of people in a business have the similar needs, and there actually is NOT a long tail of apps that people want.",
+      "commentId": 50910910,
+      "why": "The thread blames personal workflows for the duplication. This internal-tools vendor sees most people rebuild the same dashboards, so much of the waste is avoidable."
+    }
+  },
+  "digestedAt": "2026-12-19T13:17:08.000Z"
+}

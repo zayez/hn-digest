@@ -1,0 +1,119 @@
+{
+  "hnId": 50865101,
+  "title": "Show HN: No Slop UI",
+  "url": "https://no-slop-ui.dev/",
+  "domain": "no-slop-ui.dev",
+  "kind": "article",
+  "author": "LeoStehlik",
+  "postedAt": "2026-12-12T12:34:40.000Z",
+  "points": 221,
+  "commentCount": 146,
+  "readingMinutes": 2,
+  "tldr": "No Slop UI is a skill for Claude Code and Codex that holds one developer's repeated UI corrections. Agents load it so the developer stops asking for the same fixes. A before/after demo shows a release queue redesigned so the blocked release and its owner are visible at once. The site also offers a blind comparison against a rival skill, Taste Skill.",
+  "article": {
+    "keyPoints": [
+      "The author kept asking coding agents for the same fixes, such as keeping filters and putting the owner next to each release. The author wrote those requests down as a reusable skill.",
+      "In the demo at 1280 × 800, the card layout shows only three complete releases. The release the reader needs is fifth.",
+      "The redesigned table fits all eight releases on desktop. On a phone, the reader taps a row to read the review note.",
+      "The instructions work on a first draft or on an existing screen. The demo examples include the author's own edits.",
+      "A blind test gives the same shift planner to No Slop UI and Taste Skill, and the reader guesses which skill made which layout.",
+      "The skill installs with `npx skills` or OpenClaw and needs Node.js 22.20 or newer. The author uses it on their notes app WrenLore and on a mining dashboard."
+    ],
+    "whyItMatters": "Developers who build UIs with agents and lack a designer can open the GitHub design notes and review checklist to see the actual rules. The page itself is a short demo, and the HN thread treats it as a test case of the problem it claims to fix."
+  },
+  "articleNote": "Landing page; key points describe the product as presented.",
+  "comments": {
+    "overview": "The thread was friendly in tone but blunt in verdict. Many commenters said the \"after\" demo and the site's copy still look like slop. The author took each hit with good humor and promised fixes. The useful parts were concrete slop tells and alternative tactics: style references, design systems, and generating images before code.",
+    "themes": [
+      {
+        "title": "The demo and the site still look like slop",
+        "synthesis": "The most common reaction was that both the before and after screens look AI-made. Several people also said the page copy reads as AI writing. Critics named specific defects: icons and text out of alignment, a doubled \"Release queue\" title, and a stock AI name, Maya Chen. One commenter argued that spotting these flaws takes a trained eye and the vocabulary to describe them to an agent. The author agreed and said they should have edited the copy themselves.",
+        "quotes": [
+          {
+            "author": "VladVladikoff",
+            "text": "It’s the alignment that kills me. It seems engineers who vibe code AI user interfaces are just blind to it and don’t notice.",
+            "commentId": 50872976
+          },
+          {
+            "author": "memjay",
+            "text": "You might not have to write them yourself anymore but you have to notice them and then have the vocabulary to tell the agent what is going wrong. Just an “it looks off” doesn’t help in most cases.",
+            "commentId": 50888491
+          }
+        ]
+      },
+      {
+        "title": "Slop is anything with no reason to be there",
+        "synthesis": "Commenters pointed at redundant copy in the \"after\" screen, such as \"8 open releases\" printed above a visible count of 8. Others listed more tells: question headlines that assume context the reader lacks, cards inside cards, prompt text leaking into the UI, and middle dots used in place of components. One commenter warned that editing a useless element is a trap, because the element should be deleted. The author said they would add a deletion pass to the skill.",
+        "quotes": [
+          {
+            "author": "docheinestages",
+            "text": "Slop is not just the color purple. It's anything that's there on the UI for no reason.",
+            "commentId": 50869810
+          },
+          {
+            "author": "alehlopeh",
+            "text": "I even catch myself, when I find one, thinking I just need to change what it says there, or maybe move it somewhere else, but it’s a trap. That element has no business being there.",
+            "commentId": 50871081
+          }
+        ]
+      },
+      {
+        "title": "Start from an image model",
+        "synthesis": "jjcm ran the skill against a plain model and their own product, Linen, which designs with image models before an agent writes code. Their finding was that the skill removes elements well but does not add good ones back, so its output becomes plain. jjcm also said recent models no longer make most of the old mistakes. Others reported that generating images first works much better. A critic replied that image-model output has its own slop style, dense with decorative lines.",
+        "quotes": [
+          {
+            "author": "jjcm",
+            "text": "A trend I see with them is the skills are great for removing elements, but not with adding ones back in that aren't slop, which tends to steer the results to more simplistic outputs.",
+            "commentId": 50870639
+          },
+          {
+            "author": "rafram",
+            "text": "Way too dense, like the designer has a phobia of negative space, but not dense with content - instead, all empty space is stuffed with useless trinkets and doodads.",
+            "commentId": 50871324
+          }
+        ]
+      },
+      {
+        "title": "Point the agent at a known style",
+        "synthesis": "The top thread suggested asking for a Windows 95 interface first and a modern theme such as KDE Breeze second. Others named Apple's Human Interface Guidelines, 2014 Bootstrap, and plain early-web pages with blue links. A second camp said to use a finished design system like IBM Carbon and to write user stories first. Skeptics replied that a design system alone does not stop slop, and that shadcn makes it worse. One commenter noted that style transfer only works for references the model has seen often.",
+        "quotes": [
+          {
+            "author": "ada-h00k",
+            "text": "For professional software I usually just tell my agent to make the program look like software for Windows 95. Then, as a second request, I have them apply a modern theme, such as KDE Plasma's Breeze.",
+            "commentId": 50869602
+          },
+          {
+            "author": "docheinestages",
+            "text": "I don't think it's sufficient to just ask the LLM to use a design system. It could still end up producing slop a number of different ways, such as using text (with the middle dot character) instead of components.",
+            "commentId": 50869903
+          }
+        ]
+      },
+      {
+        "title": "Is a skill worth having",
+        "synthesis": "One commenter asked why anyone needs a skill when a couple of sentences can describe a UI. Replies said a short prompt leaves gaps that the model fills with the same bad habits. One developer said their own guidelines ended up close to this skill. A user reported that the skill improved a Qwen4 UI by fixing contrast and spacing and by switching to system fonts.",
+        "quotes": [
+          {
+            "author": "srdjanr",
+            "text": "In my experience, if you only give it a few sentences, the result will have a lot of telltale signs of AI slop, and it's usually the same few things.",
+            "commentId": 50871411
+          },
+          {
+            "author": "accrual",
+            "text": "I found the default UI Qwen made wasn't terrible but this skill did help clean it up - specifically, fixed some low contrast choices, standardized spacing, and switched to system fonts.",
+            "commentId": 50900422
+          }
+        ]
+      }
+    ],
+    "consensus": "Agents fall into the same UI habits, and writing down fixes helps. This demo, though, has not escaped those habits. Redundant text and misaligned details are the clearest signs.",
+    "dissent": "A few commenters said the skill does help, especially with smaller or older models. Others doubted that a skill is needed when a style reference or design system does the job.",
+    "contrarian": {
+      "author": "VladVladikoff",
+      "text": "The problem with bad vibe coded interfaces can’t be fixed with a list of “what not to do”. The problem is a lack of vision about what the design should be.",
+      "commentId": 50872976,
+      "why": "Most critics listed defects to add to the list, but this comment says a list of bans cannot produce a good design at all."
+    }
+  },
+  "digestedAt": "2026-12-19T13:16:52.000Z"
+}

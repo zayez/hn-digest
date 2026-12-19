@@ -1,0 +1,113 @@
+{
+  "hnId": 50932572,
+  "title": "Our buildings have grown uglier",
+  "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+  "domain": "worksinprogress.news",
+  "kind": "article",
+  "author": "ersinesen",
+  "postedAt": "2026-12-17T08:09:41.000Z",
+  "points": 135,
+  "commentCount": 153,
+  "readingMinutes": 21,
+  "tldr": "Samuel Hughes argues that buildings really have grown uglier. Hughes rejects the idea that every generation simply dislikes its own architecture. House prices show that people now pay large premiums for old buildings. Before the twentieth century, old houses lost value like any worn-out goods and were torn down.",
+  "article": {
+    "keyPoints": [
+      "Surveys find that 60 to 90 percent of Europeans and Americans prefer pre-1914 buildings to post-1945 ones. The 'cycles of taste' theory says this is only nostalgia, and our grandchildren will love today's buildings.",
+      "Hughes says the old critics who attacked their own era's buildings mostly hated the recent past. Pugin, Ruskin, Vasari and Voltaire all believed architecture was improving in their own time.",
+      "Elite writing is weak evidence of popular taste. Studies of a 'design disconnect' find that architecture students rank buildings almost opposite to other students by the end of their degrees.",
+      "Old buildings should be worth less, since they need more maintenance and fit modern life badly. A house from 1900 should have lost 72 percent of its structure value at a conservative 1 percent a year.",
+      "Instead, prices follow a U shape. After controls for size and centrality, prewar British homes are worth 19 percent more than post-1990 ones. In Chicago, 1920s homes carry a 72.8 percent premium over 2000s ones.",
+      "In the past, owners routinely demolished old stock or refaced it to look new, as London's Great Estates did. Old buildings survived mainly in towns that declined economically, so today's love of ordinary old buildings is new."
+    ],
+    "whyItMatters": "Read the original for the evidence the summary compresses. It has the quotations from five centuries of critics, the country-by-country price studies, and the history of London's estate redevelopment. Anyone who has heard 'every era hates its own buildings' gets a direct, data-based answer to it."
+  },
+  "comments": {
+    "overview": "The thread mostly accepted that new buildings look worse and argued about why. Commenters pointed to labor costs, building codes, survivorship bias, financing and elite taste. Few engaged with the article's price data, and several repeated the survivorship argument the article had already tried to answer.",
+    "themes": [
+      {
+        "title": "Labor costs and Baumol's cost disease",
+        "synthesis": "The most common explanation was cost. Skilled masons and craftsmen once worked for very little, and today they earn as much as office workers, so ornament and brickwork are priced out. Others pushed back that factory-made ornament and CNC tooling are cheap, and that many modernist glass buildings cost more than classical ones. A side argument held that rising land prices, not construction, make houses expensive, which a German commenter disputed with recent cost data.",
+        "quotes": [
+          {
+            "author": "ThePhysicist",
+            "text": "These houses were possible because in the late 19th and early 20th century there was an abundance of cheap labor, i.e. masons and other craftsmen that essentially worked for pennies and would barely scrape by.",
+            "commentId": 50933571
+          },
+          {
+            "author": "modo_mario",
+            "text": "Adding traditional elements, ornamentation isn't that much more expensive. It's never been easier to make it in bulk.",
+            "commentId": 50935097
+          }
+        ]
+      },
+      {
+        "title": "Building codes and zoning",
+        "synthesis": "Several commenters blamed regulation. Codes, stormwater rules and approval processes add fixed costs and push developers toward a few pre-approved designs. Single-staircase apartment buildings, common in prized old neighborhoods, are illegal in most of the US. A northeast US commenter disagreed, saying anyone can legally build an old-style box and the real barrier is the cost of old techniques.",
+        "quotes": [
+          {
+            "author": "cucumber3732842",
+            "text": "And once you account for all that mandatory expense there's no money left to \"waste\" on things like choosing style over material and labor efficiency.",
+            "commentId": 50933981
+          },
+          {
+            "author": "raddan",
+            "text": "But for the most part, if your construction method is structurally sound, you can build the box any way you want, and make it look however you like, subject to setback and height limits. The primary reason old methods are not used (eg timber frame, masonry, etc) is cost.",
+            "commentId": 50934924
+          }
+        ]
+      },
+      {
+        "title": "Survivorship bias",
+        "synthesis": "A steady group argued that we only see the old buildings good enough to survive, while slums and shacks were torn down. Others answered that old photos and whole surviving towns contradict this. They noted that towns often survived because they were too poor to rebuild, not because their buildings were better. One reply linked photos of demolished Savannah housing to show the lost stock did differ.",
+        "quotes": [
+          {
+            "author": "Al-Khwarizmi",
+            "text": "While of course survivorship bias plays some role, we have plenty of old photos, as well as fully surviving historical neighborhoods and towns, that provide strong evidence that it's not the main cause.",
+            "commentId": 50932995
+          },
+          {
+            "author": "guardiandemon",
+            "text": "Even the ugliest modern building is a veritable palace compared to what the average person lived in as recently as the 1960s...",
+            "commentId": 50947152
+          }
+        ]
+      },
+      {
+        "title": "Capitalism, financing and taste",
+        "synthesis": "A claim that 'late stage capitalism' makes everything ugly drew a rebuttal that 1800s capitalism was harsher and that markets reward beauty elsewhere. Another commenter asked why the rich, who pay millions for Victorian homes, never commission new ones in the same style. Other explanations were standardized financing, elites with poor architectural taste, and modernist architects who treat beauty as a non-goal.",
+        "quotes": [
+          {
+            "author": "Al-Khwarizmi",
+            "text": "If rich people are willing to shell out millions for a Victorian or Art Nouveau building, designed for other people and times and often in an inconvenient location, why don't they have a custom one built?",
+            "commentId": 50933181
+          },
+          {
+            "author": "yobbo",
+            "text": "Rather it's because standard components like cladding, window geometries, mouldings, and so on have been arbitrarily \"standardised\" by the \"modern school of architecture\" to favour this look and feel.",
+            "commentId": 50934693
+          }
+        ]
+      },
+      {
+        "title": "Ugly but more housing",
+        "synthesis": "Some commenters framed plain buildings as the price of housing everyone. The Soviet example came up often. Khrushchev's cheap panel blocks look worse than Stalin's showpieces but housed millions who had lived in barracks and dugouts. A resident of a Latvian Khrushchyovka said it is livable after renovation, apart from poor insulation.",
+        "quotes": [
+          {
+            "author": "vidarh",
+            "text": "For all of his many failures, Khrushchev at least tried to address the housing crisis, and the result looks horrifically ugly when you compare it to the grand Stalinist display buildings, but what you don't see of the Stalinist era is the conditions everyone who didn't get a flat in the nice buildings lived in before that.",
+            "commentId": 50933833
+          }
+        ]
+      }
+    ],
+    "consensus": "Most commenters agreed that ordinary new buildings look worse than old ones. They also agreed the cause is mainly economic and regulatory, not a trick of taste.",
+    "dissent": "A minority rejected the premise. They said beauty is subjective, the article chose the ugly Aylesbury Estate as its example, and good modern buildings exist. Others said survivorship bias explains most of the gap.",
+    "contrarian": {
+      "author": "directevolve",
+      "text": "But I don't see people talk about the fact that the expensive architecture performed important practical roles in the past, and that new technologies and policies have made architecture an obsolete method for conveying information to the public.",
+      "commentId": 50948406,
+      "why": "It treats ornament as an old signal of power and soundness, now replaced by deposit insurance, democracy and telecoms, so its loss is partly a gain."
+    }
+  },
+  "digestedAt": "2026-12-19T13:16:52.000Z"
+}

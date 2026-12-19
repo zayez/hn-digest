@@ -1,0 +1,118 @@
+{
+  "hnId": 50852005,
+  "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+  "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+  "domain": "impidev.substack.com",
+  "kind": "article",
+  "author": "theorchid",
+  "postedAt": "2026-12-11T12:28:05.000Z",
+  "points": 2110,
+  "commentCount": 1024,
+  "readingMinutes": 5,
+  "tldr": "The TRACE Act would make Hugging Face and GitHub register users of AI models from China and other countries of concern. The author argues it reaches everyday open models like Qwen and all their fine-tunes and quantizations. Both sponsors have documented ties to Anthropic through employee donations, a $40 million advocacy group and committee testimony. The article shows no direct evidence that Amodei shaped the bill.",
+  "article": {
+    "keyPoints": [
+      "Representatives Josh Gottheimer and John Moolenaar announced the TRACE Act on December 9 as a response to Chinese hackers using AI. Their press release names Hugging Face and GitHub as platforms that must register users of covered models and tools.",
+      "Covered models come from a 'foreign entity of concern', a test that includes ordinary Chinese commercial developers. Fine-tunes, distillations, merges and quantizations of those models stay covered.",
+      "Chinese labs make most of the Hugging Face Hub's most-liked open models, and Qwen has more than 180,000 derivatives. Qwen GGUF files drew 39.6 million monthly downloads, against 20.8 million for Gemma and 7.5 million for Llama.",
+      "FEC filings show people reporting Anthropic as their employer gave $14,000 to Gottheimer's campaign and $31,750 to Moolenaar's. Anthropic gave $40 million to Public First Action, which ran ads praising Gottheimer and named Moolenaar for planned ads.",
+      "Anthropic co-founder Jack Clark asked Moolenaar's China committee in June 2025 for export restrictions on certain model weights. Anthropic's announcement barred its Public First Action money from use in candidate elections.",
+      "The author argues that friction around Chinese models would push some users toward hosted services like Anthropic's. The author asks both lawmakers to publish who wrote the bill's language and what evidence ties registration to the attacks."
+    ],
+    "whyItMatters": "People who build on Qwen, DeepSeek or Kimi derivatives should read it for how far the bill's definitions reach. The original lists every donation with its FEC filing number and links the ad archive. Read it knowing the title promises more than the evidence delivers."
+  },
+  "comments": {
+    "overview": "The thread was long and hostile to Anthropic. Its largest subthread barely touched the bill and argued whether open models now match the frontier and whether cheap subscriptions are subsidized. Smaller groups asked whether the article proves its headline, what the bill actually covers, and whether open models are a safety risk.",
+    "themes": [
+      {
+        "title": "Are open models good enough to threaten the labs?",
+        "synthesis": "The top comment claimed open Chinese models now match the frontier of six months ago at a tenth of the cost. Heavy users replied that $200 subscriptions beat open models on cost per task. Others said those plans are subsidized and will get worse once competition goes. A long fight broke out over running Qwen Flash Next on a $200 GPU, with experienced local users calling the claim false. Several argued that cheap closed-model pricing exists only because open models compete with it.",
+        "quotes": [
+          {
+            "author": "Aurornis",
+            "text": "But I have to say that the claims of them being equal to frontier models from 6 months ago are not true at all. Some times when I watch the thinking traces I want to facepalm with how bad it can be.",
+            "commentId": 50854493
+          },
+          {
+            "author": "rurp",
+            "text": "If Anthropic successfully cripples open models and keeps a strong market position I'll be shocked if they don't dramatically worsen their offerings.",
+            "commentId": 50859486
+          }
+        ]
+      },
+      {
+        "title": "Regulatory capture",
+        "synthesis": "Many commenters read the bill as Anthropic trying to protect a business that open models undercut. A commenter who briefed Senate staffers said they were negative on the idea, but that Democrats on the Hill see Amodei as 'one of theirs'. Others compared Amodei to Bill Gates fighting Linux, or to SBF playing the reasonable CEO who asks for rules. A few argued Anthropic sincerely believes in the safety case. Calls to cancel Claude subscriptions and donate to the EFF ran through the thread.",
+        "quotes": [
+          {
+            "author": "jon37",
+            "text": "The rhetoric about \"AI safety\", racing to build \"aligned\" AGI before other people build \"misaligned\" AGI, as well as any feigned concern about China, is a fig leaf; what Anthropic wants is an LLM monopoly.",
+            "commentId": 50854225
+          },
+          {
+            "author": "beloch",
+            "text": "To sum up, someone we can't trust is pointing the figure at someone else we can't trust, and the finger-pointer has a lot to gain if we toss the finger-pointee out the door.",
+            "commentId": 50860392
+          }
+        ]
+      },
+      {
+        "title": "What the bill covers and whether it can work",
+        "synthesis": "One commenter read the bill text and found it covers only models from foreign entities of concern and their derivatives, not US models. Many said hosting outside the US, ModelScope or torrents would make it pointless against Chinese hackers. Others argued the real target is companies, which would retreat to approved closed models to stay compliant. A defender called registration mild friction, like buying a gun. Critics answered that it builds a list, and that the US does not even register guns.",
+        "quotes": [
+          {
+            "author": "throw10920",
+            "text": "It does not affect US-produced/derived models at all, and realistically won't affect any models aside from those made by the PRC.",
+            "commentId": 50862686
+          },
+          {
+            "author": "insane_dreamer",
+            "text": "So the goal of this bill and similar efforts would be to make _companies_ worried that building out on OSS models will get them into trouble or be non-compliant, and therefore fall back on the \"safe\" approved foundation models.",
+            "commentId": 50855190
+          }
+        ]
+      },
+      {
+        "title": "Does the article prove its headline?",
+        "synthesis": "Several commenters said the evidence is thin for the title's claim. The $7,000 donations are the legal maximum and small next to the campaigns' budgets, and Public First Action spent nothing on either campaign. Others noted that Amodei appears only in the headline and one paragraph. Defenders replied that this is how lobbying works, out in the open because it is legal. One commenter called the post AI-written and its rise on HN suspicious.",
+        "quotes": [
+          {
+            "author": "Aurornis",
+            "text": "But the only two places Amodei shows up in this article are the headline, and in a brief section about Gottheimer sending a letter to Amodei.",
+            "commentId": 50853911
+          },
+          {
+            "author": "ram1500natrluvr",
+            "text": "These are completely outside of what people usually consider problematic or corrupting.",
+            "commentId": 50855536
+          }
+        ]
+      },
+      {
+        "title": "The safety case against open weights",
+        "synthesis": "A minority argued that open models with safeguards removed could help with cyberattacks or bioweapons, so some friction is reasonable. Opponents replied that the knowledge is already public and that the defense is hardening systems. A former chemist said Sarin cannot be made from household chemicals. A cancer researcher said Fable refuses all their work, which makes open models the only safe fallback. Others pointed out that the worst incidents so far came from closed labs.",
+        "quotes": [
+          {
+            "author": "philipkglass",
+            "text": "I was a chemist before I transitioned to software development. I can tell you that there is no way to make Sarin by combining household chemicals.",
+            "commentId": 50856278
+          },
+          {
+            "author": "kidel001",
+            "text": "Because I work on cancer biology, Claude Fable blocks every request I make. It's unusable.",
+            "commentId": 50855333
+          }
+        ]
+      }
+    ],
+    "consensus": "Most commenters agreed the bill is easy to evade through foreign hosting or torrents. They also agreed that closed labs gain from any friction on open models, whatever the stated reason.",
+    "dissent": "A minority said the article overreaches, since the donations are small and legal and nothing ties Amodei to the bill's text. Others defended some limits on very capable open models for safety reasons.",
+    "contrarian": {
+      "author": "ram1500natrluvr",
+      "text": "There's a sort of irony at play with this extreme concern over Anthropic pulling the strings. We've just had 2 years of a complete lack of AI regulation of any sort from the federal government, due to how NVIDIA and co played along with Trump's record-breaking corruption.",
+      "commentId": 50855536,
+      "why": "It sets the thread's outrage against a much larger influence campaign that went the other way and got far less scrutiny."
+    }
+  },
+  "digestedAt": "2026-12-19T13:17:16.000Z"
+}
